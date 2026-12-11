@@ -1,0 +1,129 @@
+{
+  "angle": "Cierre que lleva la historia a la decisión de compra: el paciente pone sus manos, R-TOUCH pone la terapia y la clínica suma un servicio, más casos y un motivo para que la elijan; todo empuja a solicitar la demo.",
+  "slides": [
+    {
+      "slide": 3,
+      "options": [
+        {
+          "headline": "Sus manos trabajan.\nTu consulta crece.",
+          "support": null,
+          "points": [
+            { "title": "Un servicio nuevo que ofrecer", "text": "Agrega la rehabilitación robótica de mano y brazo a tu oferta." },
+            { "title": "Casos que hoy derivas", "text": "Atiende en tu consulta casos neurológicos de mano y brazo." },
+            { "title": "Más alcance por terapeuta", "text": "El equipo guía el movimiento mientras tú diriges la sesión." }
+          ],
+          "rationale": "Continúa el relato (las manos del paciente trabajan) y lo convierte en crecimiento para la consulta, la razón para pedir la demo.",
+          "claims": [
+            {
+              "claim": "Agrega la rehabilitación robótica de mano y brazo a tu oferta.",
+              "location": "diapositiva 3",
+              "source": "data/web/r-touch.md · btlnet.com · Soft Robotic Glove for Hand Rehabilitation",
+              "approval": "manufacturer_description"
+            },
+            {
+              "claim": "Atiende en tu consulta casos neurológicos de mano y brazo.",
+              "location": "diapositiva 3",
+              "source": "data/web/r-touch.md · btlnet.es · FAQ ¿Quién es un candidato ideal para R-Touch?",
+              "approval": "manufacturer_description"
+            },
+            {
+              "claim": "El equipo guía el movimiento mientras tú diriges la sesión.",
+              "location": "diapositiva 3",
+              "source": "data/web/r-touch.md · btlnet.com · Highest Level of Precision (guiding each finger’s movement; customizable parameters)",
+              "approval": "manufacturer_description"
+            }
+          ]
+        },
+        {
+          "headline": "Tu paciente pone las manos.\nTú pones la respuesta.",
+          "support": null,
+          "points": [
+            { "title": "Respuesta para más casos", "text": "Ictus, espasticidad, lesión medular y parálisis cerebral infantil." },
+            { "title": "De la cama a la mesa", "text": "Acompaña a tu paciente desde la etapa temprana hasta la avanzada." },
+            { "title": "Avance que se ve", "text": "Reportes de cada sesión para mostrar el progreso al paciente." }
+          ],
+          "rationale": "Cierra el juego de palabras del gancho (\"pero sí las de tu paciente\") y deja a la clínica como quien tiene la respuesta.",
+          "claims": [
+            {
+              "claim": "Ictus, espasticidad, lesión medular y parálisis cerebral infantil.",
+              "location": "diapositiva 3",
+              "source": "data/web/r-touch.md · btlnet.com · Rehabilitation For A Broad Range Of Patients / btlnet.es · FAQ ¿Quién es un candidato ideal para R-Touch?",
+              "approval": "manufacturer_description"
+            },
+            {
+              "claim": "Acompaña a tu paciente desde la etapa temprana hasta la avanzada.",
+              "location": "diapositiva 3",
+              "source": "data/web/r-touch.md · btlnet.es · Movilización de manos (desde las primeras etapas, incluso en pacientes postrados en cama; en etapas avanzadas, objetos reales)",
+              "approval": "manufacturer_description"
+            },
+            {
+              "claim": "Reportes de cada sesión para mostrar el progreso al paciente.",
+              "location": "diapositiva 3",
+              "source": "data/web/r-touch.md · btlnet.com · All performance data is automatically recorded in detailed reports for progress tracking",
+              "approval": "manufacturer_description"
+            }
+          ]
+        },
+        {
+          "headline": "Lo que tu consulta gana\nal decir: \"tenemos R-TOUCH\"",
+          "support": null,
+          "points": [
+            { "title": "Un motivo para elegirte", "text": "Tecnología robótica de BTL que tus pacientes pueden ver y probar." },
+            { "title": "Pacientes motivados", "text": "Ejercicios interactivos que los mantienen activos sesión a sesión." },
+            { "title": "Tu tiempo, mejor usado", "text": "Manos libres para supervisar y ajustar cada ejercicio." }
+          ],
+          "rationale": "Pone al dueño de la clínica en el momento de ofrecer el servicio; tres razones de compra que llevan directo a la demo.",
+          "claims": [
+            {
+              "claim": "Tecnología robótica de BTL.",
+              "location": "diapositiva 3",
+              "source": "data/web/r-touch.md · btlnet.com · Soft Robotic Glove for Hand Rehabilitation",
+              "approval": "manufacturer_description"
+            },
+            {
+              "claim": "Ejercicios interactivos que los mantienen activos sesión a sesión.",
+              "location": "diapositiva 3",
+              "source": "data/web/r-touch.md · btlnet.com · ensuring maximum engagement / Interactive exercises keep them engaged and motivated",
+              "approval": "manufacturer_description"
+            },
+            {
+              "claim": "Manos libres para supervisar y ajustar cada ejercicio.",
+              "location": "diapositiva 3",
+              "source": "data/web/r-touch.md · btlnet.com · Highest Level of Precision (guiding each finger’s movement; fully customizable parameters)",
+              "approval": "manufacturer_description"
+            }
+          ]
+        },
+        {
+          "headline": "Hoy es su día.\nMañana, tu nuevo servicio.",
+          "support": null,
+          "points": [
+            { "title": "Listo para niños y adultos", "text": "Guantes de varios tamaños: un equipo para toda tu consulta." },
+            { "title": "A la medida de cada caso", "text": "Rango, posición y velocidad según cada paciente, desde el inicio." },
+            { "title": "Míralo en acción", "text": "Conoce cómo trabaja R-TOUCH con tu equipo antes de decidir." }
+          ],
+          "rationale": "Vuelve a la fecha para cerrar el relato y convierte el día conmemorado en una decisión para la clínica; el último punto prepara el CTA de la demo.",
+          "claims": [
+            {
+              "claim": "Guantes de varios tamaños: un equipo para toda tu consulta.",
+              "location": "diapositiva 3",
+              "source": "data/web/r-touch.md · btlnet.com · Suitable for Children and Adults / Pediatric patients (multiple glove sizes)",
+              "approval": "manufacturer_description"
+            },
+            {
+              "claim": "Rango, posición y velocidad según cada paciente.",
+              "location": "diapositiva 3",
+              "source": "data/web/r-touch.md · btlnet.com · Fully customizable movement parameters",
+              "approval": "manufacturer_description"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "Las ventajas buscan la decisión de compra sin prometer ingresos, número de pacientes ni resultados clínicos. \"Tu consulta crece\", \"Casos que hoy derivas\" y \"Un motivo para elegirte\" son argumentos comerciales de REACH, no datos de BTL.",
+    "R-TOUCH está pendiente de revisión y sin approved_claims: los datos del equipo salen de las páginas oficiales de BTL como descripción del fabricante.",
+    "R-TOUCH no tiene fotos ni logo oficiales en el repositorio: en el paso de estilo hay que adjuntarlos o usar los que la app extraiga de las páginas de BTL; si falta el logo de producto, se avisará."
+  ]
+}

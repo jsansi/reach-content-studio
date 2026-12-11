@@ -1,0 +1,115 @@
+{
+  "angle": "Continúa el gancho \"Esta terapia no necesita tus manos. Pero sí las de tu paciente.\": R-TOUCH guía el movimiento y pone las manos de la persona con discapacidad a trabajar en tareas reales de su día a día.",
+  "slides": [
+    {
+      "slide": 2,
+      "options": [
+        {
+          "headline": "R-TOUCH pone a trabajar\nlas manos de tu paciente",
+          "support": "El guante robótico guía cada dedo y deja la palma libre: tu paciente practica con objetos reales de su día a día.",
+          "points": [
+            { "title": "Palma libre para agarrar", "text": "Toma y suelta objetos reales durante la sesión." },
+            { "title": "Tareas con sentido", "text": "Practica gestos de la vida diaria, no solo ejercicios." },
+            { "title": "Tú supervisas", "text": "El equipo guía el movimiento; tú ajustas la terapia." }
+          ],
+          "rationale": "Resuelve el gancho literalmente: tus manos quedan libres y las del paciente trabajan, con la autonomía diaria como ventaja para las personas del día conmemorado.",
+          "claims": [
+            {
+              "claim": "El guante robótico guía cada dedo y deja la palma libre: tu paciente practica con objetos reales de su día a día.",
+              "location": "diapositiva 2",
+              "source": "data/web/r-touch.md · btlnet.com · Highest Level of Precision / Stroke patients (soft robotic glove that leaves the palm free for grasping … practice meaningful tasks with real objects)",
+              "approval": "manufacturer_description"
+            },
+            {
+              "claim": "Toma y suelta objetos reales durante la sesión.",
+              "location": "diapositiva 2",
+              "source": "data/web/r-touch.md · btlnet.es · Movilización de manos (diferentes tipos de pinzas; manipulan objetos reales)",
+              "approval": "manufacturer_description"
+            },
+            {
+              "claim": "Practica gestos de la vida diaria, no solo ejercicios.",
+              "location": "diapositiva 2",
+              "source": "data/web/r-touch.md · btlnet.com · Stroke patients (practice meaningful tasks with real objects)",
+              "approval": "manufacturer_description"
+            },
+            {
+              "claim": "El equipo guía el movimiento; tú ajustas la terapia.",
+              "location": "diapositiva 2",
+              "source": "data/web/r-touch.md · btlnet.com · Fully customizable movement parameters",
+              "approval": "manufacturer_description"
+            }
+          ]
+        },
+        {
+          "headline": "Sus manos hacen la terapia.\nR-TOUCH las acompaña.",
+          "support": "El guante robótico da solo la ayuda que hace falta: mueve los dedos cuando tu paciente aún no puede y le cede el control cuando ya puede hacerlo.",
+          "points": [],
+          "rationale": "Pone a la persona como protagonista de su propia terapia, que es la idea central del gancho elegido, y explica cómo ayuda R-TOUCH sin detalles técnicos.",
+          "claims": [
+            {
+              "claim": "El guante robótico da solo la ayuda que hace falta: mueve los dedos cuando tu paciente aún no puede y le cede el control cuando ya puede hacerlo.",
+              "location": "diapositiva 2",
+              "source": "data/web/r-touch.md · btlnet.com · passive, assistive, and active training / btlnet.es · Entrenamiento de manos asistido activamente (modifica el tratamiento solo cuando es necesario)",
+              "approval": "manufacturer_description"
+            }
+          ]
+        },
+        {
+          "headline": "Con R-TOUCH, sus dos\nmanos trabajan juntas",
+          "support": "En la terapia en espejo, el equipo reproduce en la mano afectada el movimiento de la mano sana, para practicar actividades con ambas manos.",
+          "points": [],
+          "rationale": "Responde con \"las manos de tu paciente\" en plural: la mano sana también participa, una ventaja concreta de R-TOUCH para personas con una mano afectada.",
+          "claims": [
+            {
+              "claim": "En la terapia en espejo, el equipo reproduce en la mano afectada el movimiento de la mano sana, para practicar actividades con ambas manos.",
+              "location": "diapositiva 2",
+              "source": "data/web/r-touch.md · btlnet.es · La 'terapia en espejo' / btlnet.com · mirror therapy for bilateral activation",
+              "approval": "manufacturer_description"
+            }
+          ]
+        },
+        {
+          "headline": "R-TOUCH: tu paciente\nen el centro de la terapia",
+          "support": "Entornos virtuales y objetos reales lo invitan a moverse por sí mismo en cada sesión, mientras tú supervisas.",
+          "points": [
+            { "title": "Niños y adultos", "text": "Se adapta a pacientes pediátricos y adultos." },
+            { "title": "Desde etapas tempranas", "text": "Puede usarse incluso con pacientes en cama." },
+            { "title": "Cada sesión registrada", "text": "Los datos de rendimiento quedan en reportes." }
+          ],
+          "rationale": "Amplía el gancho a todas las personas del día conmemorado (niños, adultos, desde las primeras etapas) con el paciente como protagonista.",
+          "claims": [
+            {
+              "claim": "Entornos virtuales y objetos reales lo invitan a moverse por sí mismo en cada sesión.",
+              "location": "diapositiva 2",
+              "source": "data/web/r-touch.md · btlnet.com · immersive virtual environments or real objects / btlnet.es · Entrenamiento de miembros superiores dirigido por el paciente",
+              "approval": "manufacturer_description"
+            },
+            {
+              "claim": "Se adapta a pacientes pediátricos y adultos.",
+              "location": "diapositiva 2",
+              "source": "data/web/r-touch.md · btlnet.com · Suitable for Children and Adults",
+              "approval": "manufacturer_description"
+            },
+            {
+              "claim": "Puede usarse incluso con pacientes en cama.",
+              "location": "diapositiva 2",
+              "source": "data/web/r-touch.md · btlnet.es · Movilización de manos (incluso en pacientes postrados en cama)",
+              "approval": "manufacturer_description"
+            },
+            {
+              "claim": "Los datos de rendimiento quedan en reportes.",
+              "location": "diapositiva 2",
+              "source": "data/web/r-touch.md · btlnet.com · All performance data is automatically recorded in detailed reports",
+              "approval": "manufacturer_description"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "Las cuatro opciones continúan el gancho elegido (\"Esta terapia no necesita tus manos. Pero sí las de tu paciente.\") sin repetirlo.",
+    "R-TOUCH está pendiente de revisión y sin approved_claims: todo sale de las páginas oficiales de BTL como descripción del fabricante. No se usó \"recuperar la independencia\" (regain independence) porque es una promesa de resultado.",
+    "R-TOUCH no tiene fotos ni logo oficiales en el repositorio: en el paso de estilo hay que adjuntarlos o usar los que la app extraiga de las páginas de BTL; si falta el logo de producto, se avisará."
+  ]
+}
