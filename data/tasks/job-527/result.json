@@ -1,0 +1,79 @@
+{
+  "angle": "En el Día Internacional de las Personas con Discapacidad, una situación cotidiana sin resolver en la mano del paciente abre la intriga; la diapositiva 2 revela R-TOUCH como la respuesta de la clínica.",
+  "slides": [
+    {
+      "slide": 1,
+      "options": [
+        {
+          "headline": "Ella pide\nuna sola cosa:\nvolver a\nfirmar sola.",
+          "support": "¿Tu consulta tiene una respuesta?",
+          "points": [],
+          "rationale": "La voz del paciente y una pregunta abierta para la clínica, como en la referencia que eligió Jaime; el equipo aparece recién en la diapositiva 2.",
+          "claims": []
+        },
+        {
+          "headline": "Lo intenta\ncada mañana.\nLa llave\nno gira.",
+          "support": "¿Qué le respondes cuando llega a tu consulta?",
+          "points": [],
+          "rationale": "Escena incompleta que genera tensión sin nombrar la causa ni el equipo; la diapositiva 2 responde.",
+          "claims": []
+        },
+        {
+          "headline": "Su mano\nse quedó\nen pausa.",
+          "support": "¿Tu consulta sabe qué hacer después?",
+          "points": [],
+          "rationale": "Frase corta y enigmática que deja la pregunta abierta; R-TOUCH es la respuesta en la diapositiva 2.",
+          "claims": []
+        },
+        {
+          "headline": "Esta terapia\nno necesita\ntus manos.",
+          "support": "Pero sí las de tu paciente.",
+          "points": [],
+          "rationale": "Intriga al profesional (¿qué terapia?) y anticipa la ventaja de trabajar con las manos libres sin revelar el equipo.",
+          "claims": [
+            {
+              "claim": "Esta terapia no necesita tus manos.",
+              "location": "diapositiva 1",
+              "source": "data/web/r-touch.md · btlnet.com · 5 finger actuators, precisely guiding each finger’s movement",
+              "approval": "manufacturer_description"
+            }
+          ]
+        },
+        {
+          "headline": "Nadie lo nota\nen la calle.\nÉl lo nota\nal vestirse.",
+          "support": "¿Tu consulta lo nota también?",
+          "points": [],
+          "rationale": "Habla de la discapacidad que no se ve, en línea con la fecha, y deja al profesional con la pregunta.",
+          "claims": []
+        },
+        {
+          "headline": "Tiene 7 años\ny su mano\nno lo sigue.",
+          "support": "¿Qué le ofrece tu consulta?",
+          "points": [],
+          "rationale": "Escena pediátrica que engancha sin revelar el equipo; la diapositiva 2 muestra que R-TOUCH sirve también para niños.",
+          "claims": []
+        },
+        {
+          "headline": "Hoy es su día.\nY aún no\npuede aplaudir.",
+          "support": "¿Qué le falta a su terapia?",
+          "points": [],
+          "rationale": "Usa la fecha como giro: aplaudir requiere dos manos; la respuesta (trabajo bilateral con R-TOUCH) llega en la diapositiva 2.",
+          "claims": []
+        },
+        {
+          "headline": "Lo que le falta\nno es\nvoluntad.",
+          "support": "Tu paciente lo intenta. ¿Y su terapia?",
+          "points": [],
+          "rationale": "Aparta la culpa del paciente y apunta a la terapia; deja la incógnita que resuelve la diapositiva 2.",
+          "claims": []
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "Esta ronda responde al comentario \"Más intriga, sin revelar el equipo\": ningún gancho nombra R-TOUCH, guantes ni robots; el equipo aparece en la diapositiva 2.",
+    "La fecha va en la pastilla de la diapositiva 1; la opción \"Hoy es su día…\" la usa además como giro del gancho.",
+    "Las escenas (firmar, la llave, vestirse, un niño de 7 años) son situaciones ilustrativas, no casos ni testimonios reales.",
+    "R-TOUCH está pendiente de revisión y sin approved_claims: ningún gancho promete un resultado clínico."
+  ]
+}

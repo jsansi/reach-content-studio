@@ -1,0 +1,75 @@
+{
+  "slides": [
+    {
+      "slide": 1,
+      "role": "hook",
+      "headline": "Esta terapia\nno necesita\ntus manos.",
+      "support": "Pero sí las de tu paciente.",
+      "points": [],
+      "claims": [
+        {
+          "claim": "Esta terapia no necesita tus manos.",
+          "location": "diapositiva 1",
+          "source": "data/web/r-touch.md · btlnet.com · 5 finger actuators, precisely guiding each finger’s movement",
+          "approval": "manufacturer_description"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "role": "equipo",
+      "headline": "R-TOUCH: la respuesta\npara su mano y su brazo",
+      "support": "BTL lo diseñó para restaurar el movimiento de mano y brazo en personas con secuelas de ictus, lesión medular o parálisis cerebral.",
+      "points": [],
+      "claims": [
+        {
+          "claim": "BTL lo diseñó para restaurar el movimiento de mano y brazo en personas con secuelas de ictus, lesión medular o parálisis cerebral.",
+          "location": "diapositiva 2",
+          "source": "data/web/r-touch.md · btlnet.com · R-TOUCH is a device for hand and arm motion restoration / btlnet.es · FAQ ¿Quién es un candidato ideal para R-Touch?",
+          "approval": "manufacturer_description"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "role": "ventajas",
+      "headline": "Sus manos trabajan.\nTu consulta crece.",
+      "support": null,
+      "points": [
+        {
+          "title": "Un servicio nuevo que ofrecer",
+          "text": "Agrega la rehabilitación robótica de mano y brazo a tu oferta."
+        },
+        {
+          "title": "Casos que hoy derivas",
+          "text": "Atiende en tu consulta casos neurológicos de mano y brazo."
+        },
+        {
+          "title": "Más alcance por terapeuta",
+          "text": "El equipo guía el movimiento mientras tú diriges la sesión."
+        }
+      ],
+      "claims": [
+        {
+          "claim": "Agrega la rehabilitación robótica de mano y brazo a tu oferta.",
+          "location": "diapositiva 3",
+          "source": "data/web/r-touch.md · btlnet.com · Soft Robotic Glove for Hand Rehabilitation",
+          "approval": "manufacturer_description"
+        },
+        {
+          "claim": "Atiende en tu consulta casos neurológicos de mano y brazo.",
+          "location": "diapositiva 3",
+          "source": "data/web/r-touch.md · btlnet.es · FAQ ¿Quién es un candidato ideal para R-Touch?",
+          "approval": "manufacturer_description"
+        },
+        {
+          "claim": "El equipo guía el movimiento mientras tú diriges la sesión.",
+          "location": "diapositiva 3",
+          "source": "data/web/r-touch.md · btlnet.com · Highest Level of Precision (guiding each finger’s movement; customizable parameters)",
+          "approval": "manufacturer_description"
+        }
+      ]
+    }
+  ],
+  "approved_at": "2026-12-03T05:07:31.316Z"
+}

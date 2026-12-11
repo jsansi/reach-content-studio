@@ -1,0 +1,92 @@
+{
+  "angle": "El Día Internacional de las Personas con Discapacidad habla de barreras y accesibilidad; la más cercana para muchos pacientes está en su propia mano, y R-TOUCH le da a la clínica cómo trabajarla.",
+  "slides": [
+    {
+      "slide": 1,
+      "options": [
+        {
+          "headline": "Hoy se habla\nde inclusión.\n¿Y mañana?",
+          "support": "Para muchos pacientes, la barrera empieza en su propia mano.",
+          "points": [],
+          "rationale": "Toma la fecha de frente y la vuelve un problema de todos los días; la diapositiva 2 muestra cómo trabajar esa barrera en la consulta.",
+          "claims": [
+            {
+              "claim": "Para muchos pacientes, la barrera empieza en su propia mano.",
+              "location": "diapositiva 1",
+              "source": "Afirmación general sobre la fecha y la rehabilitación de mano",
+              "approval": "general_statement"
+            }
+          ]
+        },
+        {
+          "headline": "Una rampa\nno abre\nun frasco.",
+          "support": "La accesibilidad también se trabaja en la consulta.",
+          "points": [],
+          "rationale": "Usa el símbolo más conocido de la accesibilidad para mostrar su límite; la mano es el siguiente paso y la diapositiva 2 lo resuelve.",
+          "claims": []
+        },
+        {
+          "headline": "La barrera\nmás cercana\ncabe en\nuna mano.",
+          "support": "¿Tu consulta tiene cómo trabajarla?",
+          "points": [],
+          "rationale": "Lleva el lenguaje de barreras del día a la escala de la mano; abre la pregunta que responde R-TOUCH.",
+          "claims": []
+        },
+        {
+          "headline": "Es 1 día\nal año.\nEn tu consulta,\nson 365.",
+          "support": "¿Con qué herramientas acompañas a esos pacientes?",
+          "points": [],
+          "rationale": "Contrasta la fecha con la realidad diaria del profesional; la diapositiva 2 presenta la herramienta.",
+          "claims": []
+        },
+        {
+          "headline": "Para un niño,\nincluir es\npoder jugar\ncon los demás.",
+          "support": "¿Y si su terapia también se sintiera como un juego?",
+          "points": [],
+          "rationale": "Mira la inclusión desde la infancia y conecta con los ejercicios interactivos y el uso pediátrico de R-TOUCH.",
+          "claims": [
+            {
+              "claim": "¿Y si su terapia también se sintiera como un juego?",
+              "location": "diapositiva 1",
+              "source": "data/web/r-touch.md · btlnet.com · Pediatric patients (interactive exercises) / btlnet.es · entorno gamificado",
+              "approval": "manufacturer_description"
+            }
+          ]
+        },
+        {
+          "headline": "Independencia\nse escribe\ncon las manos.",
+          "support": "¿Cómo la trabajas en tu consulta?",
+          "points": [],
+          "rationale": "Une el valor central del día (independencia) con la mano; la diapositiva 2 muestra el entrenamiento con tareas reales.",
+          "claims": []
+        },
+        {
+          "headline": "El ictus pasó.\nLa barrera\nse quedó\nen la mano.",
+          "support": "¿Qué le ofreces a ese paciente en tu consulta?",
+          "points": [],
+          "rationale": "Problema concreto y reconocible para el profesional; conecta la discapacidad con un paciente candidato de R-TOUCH.",
+          "claims": [
+            {
+              "claim": "El ictus pasó. La barrera se quedó en la mano.",
+              "location": "diapositiva 1",
+              "source": "Afirmación general; R-TOUCH indicado para pacientes tras un ictus según data/web/r-touch.md · btlnet.es · FAQ",
+              "approval": "general_statement"
+            }
+          ]
+        },
+        {
+          "headline": "El mundo\nestá hecho\npara dos\nmanos.",
+          "support": "¿Qué pasa cuando una no responde?",
+          "points": [],
+          "rationale": "Plantea la accesibilidad como un mundo pensado para dos manos; abre el camino a la terapia en espejo y el trabajo bilateral de R-TOUCH.",
+          "claims": []
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "Esta ronda responde al comentario de Jaime: cada gancho parte de la fecha (inclusión, accesibilidad, barreras, independencia) y la lleva a un problema de la consulta. La fecha completa va en la pastilla de la diapositiva 1.",
+    "No se incluyeron cifras sobre discapacidad (prevalencia, número de personas): no hay una fuente en el encargo que las respalde.",
+    "R-TOUCH está pendiente de revisión y sin approved_claims: ningún gancho promete un resultado clínico."
+  ]
+}

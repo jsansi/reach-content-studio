@@ -1,0 +1,350 @@
+{
+  "direction": "B",
+  "direction_name": "Macro del detalle",
+  "concept": "Lo que hace el trabajo: la portada muestra de muy cerca los dedos del guante y sus actuadores, sin nombrarlo, junto a \"no necesita tus manos\". La diapositiva 2 lo revela completo con el logo de R-TOUCH, y el cierre vuelve a un detalle: la mano del paciente sobre el soporte de brazo.",
+  "differentiation": "Fondos blancos y claros con fotos fundidas, sin ilustración protagonista: detalle → intriga → revelación. La continuidad es el propio equipo, visto cada vez desde otra distancia. Frente a A (escenas y azules) y C (números gigantes), B es la propuesta del objeto y la textura.",
+  "slides": [
+    {
+      "purpose": "Gancho: primerísimo plano de los dedos del guante, que salen del lienzo; no se nombra el equipo. El texto vive en franjas limpias.",
+      "background": "white",
+      "lightFrom": null,
+      "alt": "Pastilla \"3 de diciembre\", rótulo \"Día Internacional de las Personas con Discapacidad\", titular \"Esta terapia no necesita tus manos.\" y apoyo \"Pero sí las de tu paciente.\" Primer plano de los dedos de un guante robótico con sus actuadores, saliendo por el borde derecho, sobre fondo blanco. Logo BTL arriba a la derecha y \"Desliza\" abajo a la derecha.",
+      "nodes": [
+        {
+          "id": "n1",
+          "parent": null,
+          "type": "BtlLogo",
+          "props": "{\"placement\":\"top-right\"}",
+          "text": null
+        },
+        {
+          "id": "r1",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\":236,\"left\":\"m\",\"width\":892,\"gap\":16}",
+          "text": null
+        },
+        {
+          "id": "n2",
+          "parent": "r1",
+          "type": "DatePill",
+          "props": "{}",
+          "text": "3 de diciembre"
+        },
+        {
+          "id": "n3",
+          "parent": "r1",
+          "type": "Eyebrow",
+          "props": "{\"size\":30,\"weight\":\"regular\",\"tone\":\"accent\"}",
+          "text": "Día Internacional de las Personas con Discapacidad"
+        },
+        {
+          "id": "r2",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\":400,\"left\":\"m\",\"width\":892}",
+          "text": null
+        },
+        {
+          "id": "n4",
+          "parent": "r2",
+          "type": "Headline",
+          "props": "{\"px\":72,\"weight\":\"light\",\"as\":\"h1\"}",
+          "text": "Esta terapia no necesita\n**tus manos.**"
+        },
+        {
+          "id": "n5",
+          "parent": null,
+          "type": "ProductImage",
+          "props": "{\"src\":\"data/products/r-touch/R-TOUCH-guante.png\",\"alt\":\"Detalle de los dedos de un guante robótico con sus actuadores\",\"left\":120,\"top\":590,\"width\":1080,\"height\":580,\"objectPosition\":\"center 22%\",\"fade\":[\"bottom\"],\"fadeSize\":100}",
+          "text": null
+        },
+        {
+          "id": "r3",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\":1190,\"left\":\"m\",\"width\":620}",
+          "text": null
+        },
+        {
+          "id": "n6",
+          "parent": "r3",
+          "type": "Body",
+          "props": "{\"size\":\"l\",\"weight\":\"light\"}",
+          "text": "Pero sí las de tu paciente."
+        },
+        {
+          "id": "n7",
+          "parent": null,
+          "type": "SwipeCue",
+          "props": "{\"placement\":\"bottom-right\"}",
+          "text": "Desliza"
+        }
+      ]
+    },
+    {
+      "purpose": "Revelación: el guante completo aparece con el logo de R-TOUCH en una franja azul; arcos de movimiento marcan las yemas.",
+      "background": "light",
+      "lightFrom": "bottom-left",
+      "alt": "Titular \"R-TOUCH: la respuesta para su mano y su brazo\" y texto \"BTL lo diseñó para restaurar el movimiento de mano y brazo en personas con secuelas de ictus, lesión medular o parálisis cerebral.\". Debajo del texto, el logo de R-TOUCH. Franja superior azul profundo con el logo BTL, el logo de R-TOUCH, el titular y el texto. Abajo, sobre fondo claro, la foto oficial del guante robótico R-TOUCH completo, con arcos punteados que señalan el movimiento de las yemas. \"Desliza\" abajo a la derecha.",
+      "nodes": [
+        {
+          "id": "band",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\":0,\"left\":0,\"width\":1080,\"height\":780,\"surface\":\"deep\"}",
+          "text": null
+        },
+        {
+          "id": "n1",
+          "parent": "band",
+          "type": "BtlLogo",
+          "props": "{\"placement\":\"top-right\"}",
+          "text": null
+        },
+        {
+          "id": "r1",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\":236,\"left\":\"m\",\"width\":892,\"gap\":24,\"tone\":\"dark\"}",
+          "text": null
+        },
+        {
+          "id": "n2",
+          "parent": "r1",
+          "type": "Headline",
+          "props": "{\"size\":\"l\",\"weight\":\"light\",\"as\":\"h2\"}",
+          "text": "**R-TOUCH:** la respuesta\npara su mano y su brazo"
+        },
+        {
+          "id": "n3",
+          "parent": "r1",
+          "type": "Body",
+          "props": "{\"size\":\"s\",\"weight\":\"light\",\"maxWidth\":892}",
+          "text": "BTL lo diseñó para restaurar el movimiento de mano y brazo en personas con secuelas de ictus, lesión medular o parálisis cerebral."
+        },
+        {
+          "id": "rl",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\":640,\"left\":\"m\",\"width\":400,\"tone\":\"dark\"}",
+          "text": null
+        },
+        {
+          "id": "n4",
+          "parent": "rl",
+          "type": "ProductLogo",
+          "props": "{\"src\":\"data/products/r-touch/R-TOUCH-logo.png\",\"alt\":\"Logo de R-TOUCH\",\"width\":380}",
+          "text": null
+        },
+        {
+          "id": "n5",
+          "parent": null,
+          "type": "ProductImage",
+          "props": "{\"src\":\"data/products/r-touch/R-TOUCH-guante.png\",\"alt\":\"Guante robótico R-TOUCH completo\",\"left\":20,\"top\":800,\"width\":600,\"height\":446,\"objectPosition\":\"center\"}",
+          "text": null
+        },
+        {
+          "id": "ri",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\":780,\"left\":500,\"width\":220,\"height\":280}",
+          "text": null
+        },
+        {
+          "id": "n6",
+          "parent": "ri",
+          "type": "Illustration",
+          "props": "{\"svg\":\"<defs><filter id=\\\"maGlow\\\" x=\\\"-100%\\\" y=\\\"-100%\\\" width=\\\"300%\\\" height=\\\"300%\\\"><feGaussianBlur stdDeviation=\\\"9\\\"/></filter></defs><g fill=\\\"none\\\" stroke-linecap=\\\"round\\\"><path d=\\\"M 58.7,132.6 A 70 70 0 0 1 109.2,210.5\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"3\\\" stroke-dasharray=\\\"2 10\\\" opacity=\\\"0.95\\\"/><path d=\\\"M 69.4,94 A 110 110 0 0 1 148.8,216.4\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"3\\\" stroke-dasharray=\\\"2 10\\\" opacity=\\\"0.6\\\"/><path d=\\\"M 80.1,55.5 A 150 150 0 0 1 188.3,222.4\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"3\\\" stroke-dasharray=\\\"2 10\\\" opacity=\\\"0.35\\\"/></g><circle cx=\\\"40\\\" cy=\\\"200\\\" r=\\\"20\\\" fill=\\\"#96d2ff\\\" opacity=\\\"0.9\\\" filter=\\\"url(#maGlow)\\\"/><circle cx=\\\"40\\\" cy=\\\"200\\\" r=\\\"7\\\" fill=\\\"#00508c\\\"/>\",\"viewBox\":\"0 0 220 280\",\"width\":220,\"height\":280,\"title\":\"Arcos punteados del movimiento de las yemas\"}",
+          "text": null
+        },
+        {
+          "id": "sw",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"bottom\":\"m\",\"right\":\"m\",\"tone\":\"light\",\"direction\":\"row\",\"align\":\"end\"}",
+          "text": null
+        },
+        {
+          "id": "n7",
+          "parent": "sw",
+          "type": "SwipeCue",
+          "props": "{\"placement\":\"inline\"}",
+          "text": "Desliza"
+        }
+      ]
+    },
+    {
+      "purpose": "Cierre: otro detalle, la mano apoyada en el soporte de brazo, sale por la derecha; a la izquierda las tres ventajas y el CTA.",
+      "background": "white",
+      "lightFrom": null,
+      "alt": "Titular \"Sus manos trabajan. Tu consulta crece.\" Ventajas: \"Un servicio nuevo que ofrecer. Agrega la rehabilitación robótica de mano y brazo a tu oferta.\" \"Casos que hoy derivas. Atiende en tu consulta casos neurológicos de mano y brazo.\" \"Más alcance por terapeuta. El equipo guía el movimiento mientras tú diriges la sesión.\" Cierre \"Solicita tu demo\". A la derecha, saliendo del lienzo, el detalle oficial de un brazo apoyado en el soporte de R-TOUCH con la mano abierta. Logo BTL arriba a la derecha.",
+      "nodes": [
+        {
+          "id": "n1",
+          "parent": null,
+          "type": "BtlLogo",
+          "props": "{\"placement\":\"top-right\"}",
+          "text": null
+        },
+        {
+          "id": "r1",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\":236,\"left\":\"m\",\"width\":892}",
+          "text": null
+        },
+        {
+          "id": "n2",
+          "parent": "r1",
+          "type": "Headline",
+          "props": "{\"size\":\"l\",\"weight\":\"light\",\"as\":\"h2\"}",
+          "text": "**Sus manos trabajan.**\nTu consulta crece."
+        },
+        {
+          "id": "ra",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\":470,\"left\":\"m\",\"width\":470,\"gap\":40}",
+          "text": null
+        },
+        {
+          "id": "rap0",
+          "parent": "ra",
+          "type": "Stack",
+          "props": "{\"direction\":\"column\",\"gap\":8}",
+          "text": null
+        },
+        {
+          "id": "n3",
+          "parent": "rap0",
+          "type": "Body",
+          "props": "{\"size\":\"m\",\"weight\":\"semibold\",\"tone\":\"accent\"}",
+          "text": "Un servicio nuevo que ofrecer"
+        },
+        {
+          "id": "n4",
+          "parent": "rap0",
+          "type": "Body",
+          "props": "{\"size\":\"s\",\"weight\":\"light\"}",
+          "text": "Agrega la rehabilitación robótica de mano y brazo a tu oferta."
+        },
+        {
+          "id": "rap1",
+          "parent": "ra",
+          "type": "Stack",
+          "props": "{\"direction\":\"column\",\"gap\":8}",
+          "text": null
+        },
+        {
+          "id": "n5",
+          "parent": "rap1",
+          "type": "Body",
+          "props": "{\"size\":\"m\",\"weight\":\"semibold\",\"tone\":\"accent\"}",
+          "text": "Casos que hoy derivas"
+        },
+        {
+          "id": "n6",
+          "parent": "rap1",
+          "type": "Body",
+          "props": "{\"size\":\"s\",\"weight\":\"light\"}",
+          "text": "Atiende en tu consulta casos neurológicos de mano y brazo."
+        },
+        {
+          "id": "rap2",
+          "parent": "ra",
+          "type": "Stack",
+          "props": "{\"direction\":\"column\",\"gap\":8}",
+          "text": null
+        },
+        {
+          "id": "n7",
+          "parent": "rap2",
+          "type": "Body",
+          "props": "{\"size\":\"m\",\"weight\":\"semibold\",\"tone\":\"accent\"}",
+          "text": "Más alcance por terapeuta"
+        },
+        {
+          "id": "n8",
+          "parent": "rap2",
+          "type": "Body",
+          "props": "{\"size\":\"s\",\"weight\":\"light\"}",
+          "text": "El equipo guía el movimiento mientras tú diriges la sesión."
+        },
+        {
+          "id": "n9",
+          "parent": null,
+          "type": "ProductImage",
+          "props": "{\"src\":\"data/products/r-touch/R-TOUCH-soporte-de-brazo.png\",\"alt\":\"Brazo apoyado en el soporte de R-TOUCH con la mano abierta\",\"left\":590,\"top\":470,\"width\":700,\"height\":650,\"objectPosition\":\"30% center\",\"fade\":[\"left\",\"top\",\"bottom\"],\"fadeSize\":110}",
+          "text": null
+        },
+        {
+          "id": "r3",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\":1170,\"left\":\"m\",\"width\":600}",
+          "text": null
+        },
+        {
+          "id": "n10",
+          "parent": "r3",
+          "type": "Body",
+          "props": "{\"px\":56,\"weight\":\"regular\",\"tone\":\"strong\"}",
+          "text": "Solicita tu demo"
+        }
+      ]
+    }
+  ],
+  "caption": "3 de diciembre, Día Internacional de las Personas con Discapacidad. Mira de cerca: cada dedo cuenta.\n\nR-TOUCH, el guante robótico de BTL, guía el movimiento de cada dedo y acompaña al paciente desde los primeros intentos hasta las tareas con objetos reales. Suma la rehabilitación robótica de mano y brazo a tu consulta.\n\nEscríbenos \"DEMO\" por mensaje directo.\n\n#DiaDeLasPersonasConDiscapacidad #Rehabilitacion #TerapiaDeMano #RTOUCH #BTLElSalvador",
+  "sources": [
+    "data/web/r-touch.md",
+    "https://www.btlnet.com/r-touch",
+    "https://www.btlnet.es/r-touch",
+    "knowledge/brand-guidelines/btl_corporate_identity.pdf"
+  ],
+  "claims": [
+    {
+      "claim": "Esta terapia no necesita tus manos.",
+      "location": "diapositiva 1",
+      "source": "data/web/r-touch.md · btlnet.com · 5 finger actuators, precisely guiding each finger’s movement",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "BTL lo diseñó para restaurar el movimiento de mano y brazo en personas con secuelas de ictus, lesión medular o parálisis cerebral.",
+      "location": "diapositiva 2",
+      "source": "data/web/r-touch.md · btlnet.com · R-TOUCH is a device for hand and arm motion restoration / btlnet.es · FAQ ¿Quién es un candidato ideal para R-Touch?",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "Agrega la rehabilitación robótica de mano y brazo a tu oferta.",
+      "location": "diapositiva 3",
+      "source": "data/web/r-touch.md · btlnet.com · Soft Robotic Glove for Hand Rehabilitation",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "Atiende en tu consulta casos neurológicos de mano y brazo.",
+      "location": "diapositiva 3",
+      "source": "data/web/r-touch.md · btlnet.es · FAQ ¿Quién es un candidato ideal para R-Touch?",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "El equipo guía el movimiento mientras tú diriges la sesión.",
+      "location": "diapositiva 3",
+      "source": "data/web/r-touch.md · btlnet.com · Highest Level of Precision (guiding each finger’s movement; customizable parameters)",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "3 de diciembre, Día Internacional de las Personas con Discapacidad",
+      "location": "diapositiva 1",
+      "source": "Fecha conmemorativa del brief",
+      "approval": "general_statement"
+    },
+    {
+      "claim": "R-TOUCH guía el movimiento de cada dedo y acompaña al paciente desde los primeros intentos hasta las tareas con objetos reales.",
+      "location": "caption",
+      "source": "data/web/r-touch.md · btlnet.com · Highest Level of Precision / Suitable for Children and Adults (from the very first attempts to activate movement) / btlnet.es · Movilización de manos",
+      "approval": "manufacturer_description"
+    }
+  ],
+  "direction_id": "macro-detalle"
+}

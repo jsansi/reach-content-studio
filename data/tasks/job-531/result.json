@@ -1,0 +1,109 @@
+{
+  "angle": "R-TOUCH como la respuesta de la clínica para las personas con discapacidad en mano y brazo: BTL lo diseñó para restaurar su movimiento y su funcionalidad en la vida diaria, siempre dicho con las palabras del fabricante.",
+  "slides": [
+    {
+      "slide": 2,
+      "options": [
+        {
+          "headline": "R-TOUCH: la respuesta\npara su mano y su brazo",
+          "support": "BTL lo diseñó para restaurar el movimiento de mano y brazo en personas con secuelas de ictus, lesión medular o parálisis cerebral.",
+          "points": [],
+          "rationale": "Presenta R-TOUCH como la solución al problema del gancho y nombra a las personas a las que BTL lo dirige, enlazando con la fecha.",
+          "claims": [
+            {
+              "claim": "BTL lo diseñó para restaurar el movimiento de mano y brazo en personas con secuelas de ictus, lesión medular o parálisis cerebral.",
+              "location": "diapositiva 2",
+              "source": "data/web/r-touch.md · btlnet.com · R-TOUCH is a device for hand and arm motion restoration / btlnet.es · FAQ ¿Quién es un candidato ideal para R-Touch?",
+              "approval": "manufacturer_description"
+            }
+          ]
+        },
+        {
+          "headline": "R-TOUCH entrena la mano\npara la vida real",
+          "support": "Según BTL, promueve la funcionalidad en la vida diaria: tu paciente entrena tomando y soltando objetos reales, no solo haciendo ejercicios.",
+          "points": [
+            { "title": "Objetos reales", "text": "Practica gestos que usará fuera de la consulta." },
+            { "title": "Mano y brazo a la vez", "text": "El brazo se apoya mientras la mano trabaja." },
+            { "title": "Desde la primera etapa", "text": "Hasta tareas complejas y precisas." }
+          ],
+          "rationale": "La solución se mide en la vida diaria de la persona, que es lo que conmemora la fecha; continúa el gancho de las manos del paciente.",
+          "claims": [
+            {
+              "claim": "Según BTL, promueve la funcionalidad en la vida diaria: tu paciente entrena tomando y soltando objetos reales.",
+              "location": "diapositiva 2",
+              "source": "data/web/r-touch.md · btlnet.com · Stroke patients (R-TOUCH promotes real-life functionality … practice meaningful tasks with real objects)",
+              "approval": "manufacturer_description"
+            },
+            {
+              "claim": "El brazo se apoya mientras la mano trabaja.",
+              "location": "diapositiva 2",
+              "source": "data/web/r-touch.md · btlnet.com · the arm is dynamically supported and precisely tracked by a motion sensor",
+              "approval": "manufacturer_description"
+            },
+            {
+              "claim": "Desde la primera etapa hasta tareas complejas y precisas.",
+              "location": "diapositiva 2",
+              "source": "data/web/r-touch.md · btlnet.com · from the very first attempts to activate movement all the way to advanced training that builds precise and complex motor skills",
+              "approval": "manufacturer_description"
+            }
+          ]
+        },
+        {
+          "headline": "R-TOUCH ayuda a mejorar\nla coordinación de mano y brazo",
+          "support": "Según BTL, en niños con parálisis cerebral, con guantes de varios tamaños y ejercicios interactivos que los mantienen motivados.",
+          "points": [],
+          "rationale": "Muestra una mejora concreta que BTL atribuye al equipo y la lleva a la infancia, conectando con la fecha y con el gancho.",
+          "claims": [
+            {
+              "claim": "R-TOUCH ayuda a mejorar la coordinación de mano y brazo. Según BTL, en niños con parálisis cerebral.",
+              "location": "diapositiva 2",
+              "source": "data/web/r-touch.md · btlnet.com · Pediatric patients (R-TOUCH helps pediatric patients with cerebral palsy improve hand and arm coordination)",
+              "approval": "manufacturer_description"
+            },
+            {
+              "claim": "Con guantes de varios tamaños y ejercicios interactivos que los mantienen motivados.",
+              "location": "diapositiva 2",
+              "source": "data/web/r-touch.md · btlnet.com · Pediatric patients (multiple glove sizes … Interactive exercises keep them engaged and motivated)",
+              "approval": "manufacturer_description"
+            }
+          ]
+        },
+        {
+          "headline": "R-TOUCH también es para\npacientes con espasticidad",
+          "support": "Según BTL, sus modos de terapia personalizables y sus accesorios permiten usarlo de forma segura incluso en estos casos.",
+          "points": [
+            { "title": "Tras un ictus", "text": "Entrena la mano con tareas de la vida diaria." },
+            { "title": "Lesión medular", "text": "Indicado por BTL para pacientes neurológicos." },
+            { "title": "Parálisis cerebral", "text": "Guantes en varios tamaños para cada niño." }
+          ],
+          "rationale": "Resuelve el problema para quienes suelen quedar fuera de la terapia de mano, y muestra a quién ayuda el equipo, en línea con la fecha.",
+          "claims": [
+            {
+              "claim": "Según BTL, sus modos de terapia personalizables y sus accesorios permiten usarlo de forma segura incluso en estos casos.",
+              "location": "diapositiva 2",
+              "source": "data/web/r-touch.md · btlnet.com · Patients with spasticity",
+              "approval": "manufacturer_description"
+            },
+            {
+              "claim": "Tras un ictus · Lesión medular · Parálisis cerebral",
+              "location": "diapositiva 2",
+              "source": "data/web/r-touch.md · btlnet.es · FAQ ¿Quién es un candidato ideal para R-Touch? / btlnet.com · Rehabilitation For A Broad Range Of Patients",
+              "approval": "manufacturer_description"
+            },
+            {
+              "claim": "Guantes en varios tamaños para cada niño.",
+              "location": "diapositiva 2",
+              "source": "data/web/r-touch.md · btlnet.com · Pediatric patients (multiple glove sizes)",
+              "approval": "manufacturer_description"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "Jaime pidió mostrar cómo R-TOUCH ayuda a mejorar o solucionar el problema. Como R-TOUCH no tiene afirmaciones clínicas aprobadas, cada mejora se dice con las palabras de las páginas oficiales de BTL (\"BTL lo diseñó para…\", \"según BTL…\"), como en la publicación aprobada del Día del Hombre. Conviene que BTL confirme estas frases antes de publicar.",
+    "No se usaron los resultados de estudios (fuerza, coordinación y dolor en porcentajes), ni testimonios, ni \"la única rehabilitación robótica\", ni promesas como \"cura\" o \"recupera la independencia\".",
+    "R-TOUCH no tiene fotos ni logo oficiales en el repositorio: en el paso de estilo hay que adjuntarlos o usar los que la app extraiga de las páginas de BTL; si falta el logo de producto, se avisará."
+  ]
+}
