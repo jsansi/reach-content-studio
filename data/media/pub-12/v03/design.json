@@ -1,0 +1,652 @@
+{
+  "direction": "C",
+  "direction_name": "Científica y educativa",
+  "concept": "El carrusel como una ficha clínica: una retícula de filetes ordena cada estudio (titular, foto oficial, explicación en un módulo azul) y un esquema de tres círculos resume que corazón, presión y pulmones se evalúan en el mismo lugar.",
+  "differentiation": "Estructura modular con ModuleGrid en todas las diapositivas, módulos enterprise como soporte del texto y fotos pequeñas dentro de su celda. El hilo es una LightBand en la base que pasa de una diapositiva a otra; la portada la protagoniza la retícula con el esquema de tres estudios.",
+  "slides": [
+    {
+      "purpose": "Gancho en retícula: tres estudios que caben en la misma consulta.",
+      "background": "light",
+      "lightFrom": "bottom-left",
+      "alt": "Fondo claro con retícula de filetes finos. Tu paciente no debería salir de tu consulta para un estudio. Hay otra forma de atenderlo. Esquema de tres círculos unidos: corazón, onda de presión y pulmones.",
+      "nodes": [
+        {
+          "id": "logo",
+          "parent": null,
+          "type": "BtlLogo",
+          "props": "{\"placement\": \"top-right\"}",
+          "text": null
+        },
+        {
+          "id": "lb",
+          "parent": null,
+          "type": "LightBand",
+          "props": "{\"left\": -200, \"top\": 1110, \"width\": 1480, \"height\": 240, \"from\": \"left\", \"opacity\": 0.9}",
+          "text": null
+        },
+        {
+          "id": "r1",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\": 260, \"right\": \"m\"}",
+          "text": null
+        },
+        {
+          "id": "g",
+          "parent": "r1",
+          "type": "ModuleGrid",
+          "props": "{\"columns\": \"1fr 1fr\", \"open\": true}",
+          "text": null
+        },
+        {
+          "id": "m1",
+          "parent": "g",
+          "type": "Module",
+          "props": "{\"span\": 2, \"padding\": 32, \"gap\": 26}",
+          "text": null
+        },
+        {
+          "id": "e1",
+          "parent": "m1",
+          "type": "Eyebrow",
+          "props": "{\"size\": 30, \"weight\": \"regular\", \"tone\": \"accent\"}",
+          "text": "12 de diciembre · Día Internacional de la Cobertura Sanitaria Universal"
+        },
+        {
+          "id": "h1",
+          "parent": "m1",
+          "type": "Headline",
+          "props": "{\"px\": 80, \"weight\": \"light\", \"as\": \"h1\"}",
+          "text": "Tu paciente no\ndebería salir de\n**tu consulta**\npara un estudio."
+        },
+        {
+          "id": "m2",
+          "parent": "g",
+          "type": "Module",
+          "props": "{\"padding\": 28, \"height\": 330, \"align\": \"center\"}",
+          "text": null
+        },
+        {
+          "id": "il",
+          "parent": "m2",
+          "type": "Illustration",
+          "props": "{\"svg\": \"<path d=\\\"M100,150 L500,150\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"2.5\\\" stroke-dasharray=\\\"6 10\\\" fill=\\\"none\\\"/><g fill=\\\"#ffffff\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"3\\\"><circle cx=\\\"100\\\" cy=\\\"150\\\" r=\\\"84\\\"/><circle cx=\\\"300\\\" cy=\\\"150\\\" r=\\\"84\\\"/><circle cx=\\\"500\\\" cy=\\\"150\\\" r=\\\"84\\\"/></g><g fill=\\\"#96d2ff\\\" fill-opacity=\\\"0.35\\\"><circle cx=\\\"100\\\" cy=\\\"150\\\" r=\\\"70\\\"/><circle cx=\\\"300\\\" cy=\\\"150\\\" r=\\\"70\\\"/><circle cx=\\\"500\\\" cy=\\\"150\\\" r=\\\"70\\\"/></g><g transform=\\\"translate(40,92) scale(0.3)\\\"><path d=\\\"M200,350 C150,315 70,255 62,180 C56,120 96,82 142,82 C170,82 190,98 200,120 C210,98 230,82 258,82 C304,82 344,120 338,180 C330,255 250,315 200,350 Z\\\" fill=\\\"#ffffff\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"10\\\" stroke-linejoin=\\\"round\\\"/></g><path d=\\\"M244,150 L268,150 C276,150 278,118 288,118 C298,118 298,182 308,182 C318,182 320,150 330,150 L356,150\\\" fill=\\\"none\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"3.5\\\" stroke-linecap=\\\"round\\\" stroke-linejoin=\\\"round\\\"/><g transform=\\\"translate(500,154)\\\" fill=\\\"#ffffff\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"3\\\" stroke-linejoin=\\\"round\\\"><path d=\\\"M0,-34 C-20,-40 -40,-18 -40,10 C-40,32 -24,40 -8,32 C-4,12 -4,-14 0,-34 Z\\\" transform=\\\"translate(-6,0)\\\"/><path d=\\\"M0,-34 C20,-40 40,-18 40,10 C40,32 24,40 8,32 C4,12 4,-14 0,-34 Z\\\" transform=\\\"translate(6,0)\\\"/><path d=\\\"M0,-52 L0,-30\\\" fill=\\\"none\\\" stroke-linecap=\\\"round\\\"/></g>\", \"viewBox\": \"0 0 600 300\", \"width\": 400, \"height\": 200, \"title\": \"Tres estudios unidos por una línea: corazón, onda de presión y pulmones\"}",
+          "text": null
+        },
+        {
+          "id": "m3",
+          "parent": "g",
+          "type": "Module",
+          "props": "{\"padding\": 32, \"height\": 330, \"surface\": \"enterprise\", \"align\": \"center\"}",
+          "text": null
+        },
+        {
+          "id": "b1",
+          "parent": "m3",
+          "type": "Body",
+          "props": "{\"size\": \"l\", \"weight\": \"light\"}",
+          "text": "Hay otra forma de atenderlo."
+        },
+        {
+          "id": "sw",
+          "parent": null,
+          "type": "SwipeCue",
+          "props": "{\"placement\": \"bottom-right\"}",
+          "text": "Desliza"
+        }
+      ]
+    },
+    {
+      "purpose": "Equipo 1: ficha del ECG portátil en retícula.",
+      "background": "white",
+      "lightFrom": null,
+      "alt": "Fondo blanco con retícula. 1. El ECG que llega a donde está tu paciente Electrocardiograma inalámbrico y portátil con envío por WiFi, listo para tu consulta externa o atención domiciliar. Foto oficial del registrador ECG y un pequeño corazón con trazo de electrocardiograma.",
+      "nodes": [
+        {
+          "id": "logo",
+          "parent": null,
+          "type": "BtlLogo",
+          "props": "{\"placement\": \"top-right\"}",
+          "text": null
+        },
+        {
+          "id": "lb",
+          "parent": null,
+          "type": "LightBand",
+          "props": "{\"left\": -200, \"top\": 1110, \"width\": 1480, \"height\": 240, \"from\": \"left\", \"opacity\": 0.9}",
+          "text": null
+        },
+        {
+          "id": "r1",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\": 260, \"right\": \"m\"}",
+          "text": null
+        },
+        {
+          "id": "g",
+          "parent": "r1",
+          "type": "ModuleGrid",
+          "props": "{\"columns\": \"1fr 1fr\", \"open\": true}",
+          "text": null
+        },
+        {
+          "id": "m1",
+          "parent": "g",
+          "type": "Module",
+          "props": "{\"span\": 2, \"padding\": 30}",
+          "text": null
+        },
+        {
+          "id": "h1",
+          "parent": "m1",
+          "type": "Headline",
+          "props": "{\"px\": 64, \"weight\": \"light\", \"as\": \"h2\"}",
+          "text": "**1. El ECG que llega**\na donde está tu paciente"
+        },
+        {
+          "id": "m2",
+          "parent": "g",
+          "type": "Module",
+          "props": "{\"padding\": 24, \"height\": 560, \"align\": \"center\"}",
+          "text": null
+        },
+        {
+          "id": "img",
+          "parent": "m2",
+          "type": "ProductImage",
+          "props": "{\"src\": \"data/products/flexi-ecg/images (9).jpeg\", \"alt\": \"Registrador ECG portátil con sus cables\", \"width\": 400, \"height\": 460, \"fade\": [\"left\", \"right\", \"top\", \"bottom\"], \"fadeSize\": 60}",
+          "text": null
+        },
+        {
+          "id": "m3",
+          "parent": "g",
+          "type": "Module",
+          "props": "{\"padding\": 32, \"height\": 560, \"surface\": \"enterprise\", \"gap\": 28}",
+          "text": null
+        },
+        {
+          "id": "il",
+          "parent": "m3",
+          "type": "Illustration",
+          "props": "{\"svg\": \"<defs><filter id=\\\"hb\\\" x=\\\"-30%\\\" y=\\\"-30%\\\" width=\\\"160%\\\" height=\\\"160%\\\"><feGaussianBlur stdDeviation=\\\"10\\\"/></filter><filter id=\\\"ht\\\" x=\\\"-10%\\\" y=\\\"-50%\\\" width=\\\"120%\\\" height=\\\"200%\\\"><feGaussianBlur stdDeviation=\\\"5\\\"/></filter><radialGradient id=\\\"hg\\\" cx=\\\"0.5\\\" cy=\\\"0.5\\\" r=\\\"0.5\\\"><stop offset=\\\"0\\\" stop-color=\\\"#96d2ff\\\" stop-opacity=\\\"0.5\\\"/><stop offset=\\\"1\\\" stop-color=\\\"#96d2ff\\\" stop-opacity=\\\"0\\\"/></radialGradient></defs><circle cx=\\\"200\\\" cy=\\\"215\\\" r=\\\"185\\\" fill=\\\"url(#hg)\\\"/><g filter=\\\"url(#hb)\\\" opacity=\\\"0.7\\\"><path d=\\\"M200,350 C150,315 70,255 62,180 C56,120 96,82 142,82 C170,82 190,98 200,120 C210,98 230,82 258,82 C304,82 344,120 338,180 C330,255 250,315 200,350 Z\\\" fill=\\\"none\\\" stroke=\\\"#96d2ff\\\" stroke-width=\\\"10\\\"/></g><path d=\\\"M200,350 C150,315 70,255 62,180 C56,120 96,82 142,82 C170,82 190,98 200,120 C210,98 230,82 258,82 C304,82 344,120 338,180 C330,255 250,315 200,350 Z\\\" fill=\\\"#96d2ff\\\" fill-opacity=\\\"0.12\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"3.5\\\" stroke-linejoin=\\\"round\\\"/><g filter=\\\"url(#ht)\\\" opacity=\\\"0.9\\\"><path d=\\\"M0,215 L118,215 L136,192 L154,238 L172,215 L188,215 L204,112 L222,304 L240,215 L272,215 L292,194 L312,215 L400,215\\\" fill=\\\"none\\\" stroke=\\\"#96d2ff\\\" stroke-width=\\\"9\\\" stroke-linejoin=\\\"round\\\" stroke-linecap=\\\"round\\\"/></g><path d=\\\"M0,215 L118,215 L136,192 L154,238 L172,215 L188,215 L204,112 L222,304 L240,215 L272,215 L292,194 L312,215 L400,215\\\" fill=\\\"none\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"3.5\\\" stroke-linejoin=\\\"round\\\" stroke-linecap=\\\"round\\\"/>\", \"viewBox\": \"0 0 400 400\", \"width\": 130, \"height\": 130, \"title\": \"Corazón iluminado atravesado por un trazo de electrocardiograma\"}",
+          "text": null
+        },
+        {
+          "id": "b1",
+          "parent": "m3",
+          "type": "Body",
+          "props": "{\"size\": \"m\", \"weight\": \"light\"}",
+          "text": "Electrocardiograma inalámbrico y portátil con envío por WiFi, listo para tu consulta externa o atención domiciliar."
+        },
+        {
+          "id": "sw",
+          "parent": null,
+          "type": "SwipeCue",
+          "props": "{\"placement\": \"bottom-right\"}",
+          "text": "Desliza"
+        }
+      ]
+    },
+    {
+      "purpose": "Equipo 2: ficha del monitor de presión arterial en retícula.",
+      "background": "light",
+      "lightFrom": "bottom-right",
+      "alt": "Fondo claro con retícula. 2. Prevención cardiovascular exacta Monitoreo ambulatorio ultraligero, silencioso y con hasta 51 horas de registro. Datos clínicos confiables sin interrumpir la rutina de tus pacientes. Foto oficial del monitor con su manguito.",
+      "nodes": [
+        {
+          "id": "logo",
+          "parent": null,
+          "type": "BtlLogo",
+          "props": "{\"placement\": \"top-right\"}",
+          "text": null
+        },
+        {
+          "id": "lb",
+          "parent": null,
+          "type": "LightBand",
+          "props": "{\"left\": -200, \"top\": 1110, \"width\": 1480, \"height\": 240, \"from\": \"left\", \"opacity\": 0.9}",
+          "text": null
+        },
+        {
+          "id": "r1",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\": 260, \"right\": \"m\"}",
+          "text": null
+        },
+        {
+          "id": "g",
+          "parent": "r1",
+          "type": "ModuleGrid",
+          "props": "{\"columns\": \"1fr 1fr\", \"open\": true}",
+          "text": null
+        },
+        {
+          "id": "m1",
+          "parent": "g",
+          "type": "Module",
+          "props": "{\"span\": 2, \"padding\": 30}",
+          "text": null
+        },
+        {
+          "id": "h1",
+          "parent": "m1",
+          "type": "Headline",
+          "props": "{\"px\": 64, \"weight\": \"light\", \"as\": \"h2\"}",
+          "text": "**2. Prevención**\ncardiovascular exacta"
+        },
+        {
+          "id": "m2",
+          "parent": "g",
+          "type": "Module",
+          "props": "{\"padding\": 24, \"height\": 560, \"align\": \"center\"}",
+          "text": null
+        },
+        {
+          "id": "img",
+          "parent": "m2",
+          "type": "ProductImage",
+          "props": "{\"src\": \"data/products/mapa/images (11).jpeg\", \"alt\": \"Monitor de presión arterial ambulatorio con su manguito\", \"width\": 400, \"height\": 460, \"fade\": [\"left\", \"right\", \"top\", \"bottom\"], \"fadeSize\": 60}",
+          "text": null
+        },
+        {
+          "id": "m3",
+          "parent": "g",
+          "type": "Module",
+          "props": "{\"padding\": 32, \"height\": 560, \"surface\": \"enterprise\", \"gap\": 28}",
+          "text": null
+        },
+        {
+          "id": "b1",
+          "parent": "m3",
+          "type": "Body",
+          "props": "{\"size\": \"m\", \"weight\": \"light\"}",
+          "text": "Monitoreo ambulatorio ultraligero, silencioso y con hasta 51 horas de registro. Datos clínicos confiables sin interrumpir la rutina de tus pacientes."
+        },
+        {
+          "id": "sw",
+          "parent": null,
+          "type": "SwipeCue",
+          "props": "{\"placement\": \"bottom-right\"}",
+          "text": "Desliza"
+        }
+      ]
+    },
+    {
+      "purpose": "Equipo 3: ficha del espirómetro con los pulmones ilustrados.",
+      "background": "white",
+      "lightFrom": null,
+      "alt": "Fondo blanco con retícula. 3. Evaluación pulmonar inmediata Pruebas respiratorias ágiles con sensores de alta precisión y análisis automático. Resultados exactos desde la primera consulta. Foto oficial del espirómetro y unos pulmones ilustrados.",
+      "nodes": [
+        {
+          "id": "logo",
+          "parent": null,
+          "type": "BtlLogo",
+          "props": "{\"placement\": \"top-right\"}",
+          "text": null
+        },
+        {
+          "id": "lb",
+          "parent": null,
+          "type": "LightBand",
+          "props": "{\"left\": -200, \"top\": 1110, \"width\": 1480, \"height\": 240, \"from\": \"left\", \"opacity\": 0.9}",
+          "text": null
+        },
+        {
+          "id": "r1",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\": 260, \"right\": \"m\"}",
+          "text": null
+        },
+        {
+          "id": "g",
+          "parent": "r1",
+          "type": "ModuleGrid",
+          "props": "{\"columns\": \"1fr 1fr\", \"open\": true}",
+          "text": null
+        },
+        {
+          "id": "m1",
+          "parent": "g",
+          "type": "Module",
+          "props": "{\"span\": 2, \"padding\": 30}",
+          "text": null
+        },
+        {
+          "id": "h1",
+          "parent": "m1",
+          "type": "Headline",
+          "props": "{\"px\": 64, \"weight\": \"light\", \"as\": \"h2\"}",
+          "text": "**3. Evaluación**\npulmonar inmediata"
+        },
+        {
+          "id": "m2",
+          "parent": "g",
+          "type": "Module",
+          "props": "{\"padding\": 24, \"height\": 560, \"align\": \"center\"}",
+          "text": null
+        },
+        {
+          "id": "img",
+          "parent": "m2",
+          "type": "ProductImage",
+          "props": "{\"src\": \"data/products/spirometry/-1310576001.jpg\", \"alt\": \"Espirómetro sobre su soporte\", \"width\": 400, \"height\": 460, \"fade\": [\"left\", \"right\", \"top\", \"bottom\"], \"fadeSize\": 60}",
+          "text": null
+        },
+        {
+          "id": "m3",
+          "parent": "g",
+          "type": "Module",
+          "props": "{\"padding\": 32, \"height\": 560, \"surface\": \"enterprise\", \"gap\": 28}",
+          "text": null
+        },
+        {
+          "id": "il",
+          "parent": "m3",
+          "type": "Illustration",
+          "props": "{\"svg\": \"<defs><filter id=\\\"lb\\\" x=\\\"-30%\\\" y=\\\"-30%\\\" width=\\\"160%\\\" height=\\\"160%\\\"><feGaussianBlur stdDeviation=\\\"8\\\"/></filter><filter id=\\\"ls\\\" x=\\\"-50%\\\" y=\\\"-50%\\\" width=\\\"200%\\\" height=\\\"200%\\\"><feGaussianBlur stdDeviation=\\\"4\\\"/></filter><radialGradient id=\\\"lh\\\" cx=\\\"0.5\\\" cy=\\\"0.5\\\" r=\\\"0.5\\\"><stop offset=\\\"0\\\" stop-color=\\\"#96d2ff\\\" stop-opacity=\\\"0.55\\\"/><stop offset=\\\"1\\\" stop-color=\\\"#96d2ff\\\" stop-opacity=\\\"0\\\"/></radialGradient><clipPath id=\\\"lc\\\"><circle cx=\\\"486\\\" cy=\\\"520\\\" r=\\\"86\\\"/></clipPath></defs><ellipse cx=\\\"180\\\" cy=\\\"500\\\" rx=\\\"120\\\" ry=\\\"100\\\" fill=\\\"url(#lh)\\\"/><ellipse cx=\\\"420\\\" cy=\\\"500\\\" rx=\\\"120\\\" ry=\\\"100\\\" fill=\\\"url(#lh)\\\"/><g filter=\\\"url(#lb)\\\" opacity=\\\"0.7\\\" fill=\\\"none\\\" stroke=\\\"#96d2ff\\\" stroke-width=\\\"10\\\"><path d=\\\"M268,168 C206,140 122,206 92,322 C64,436 66,548 112,598 C156,634 232,612 266,566 C282,468 284,312 268,168 Z\\\"/><path d=\\\"M332,168 C394,140 478,206 508,322 C536,436 534,548 488,598 C444,634 368,614 334,576 C350,528 344,488 326,452 C326,340 326,256 332,168 Z\\\"/></g><path d=\\\"M268,168 C206,140 122,206 92,322 C64,436 66,548 112,598 C156,634 232,612 266,566 C282,468 284,312 268,168 Z\\\" fill=\\\"#96d2ff\\\" fill-opacity=\\\"0.1\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"3.5\\\" stroke-linejoin=\\\"round\\\"/><path d=\\\"M332,168 C394,140 478,206 508,322 C536,436 534,548 488,598 C444,634 368,614 334,576 C350,528 344,488 326,452 C326,340 326,256 332,168 Z\\\" fill=\\\"#96d2ff\\\" fill-opacity=\\\"0.1\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"3.5\\\" stroke-linejoin=\\\"round\\\"/><path d=\\\"M287,24 L287,196 M313,24 L313,196\\\" fill=\\\"none\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"3\\\" stroke-linecap=\\\"round\\\"/><g stroke=\\\"#ffffff\\\" stroke-width=\\\"2.5\\\" stroke-linecap=\\\"round\\\" opacity=\\\"0.7\\\"><line x1=\\\"287\\\" y1=\\\"44\\\" x2=\\\"313\\\" y2=\\\"44\\\"/><line x1=\\\"287\\\" y1=\\\"70\\\" x2=\\\"313\\\" y2=\\\"70\\\"/><line x1=\\\"287\\\" y1=\\\"96\\\" x2=\\\"313\\\" y2=\\\"96\\\"/><line x1=\\\"287\\\" y1=\\\"122\\\" x2=\\\"313\\\" y2=\\\"122\\\"/><line x1=\\\"287\\\" y1=\\\"148\\\" x2=\\\"313\\\" y2=\\\"148\\\"/><line x1=\\\"287\\\" y1=\\\"174\\\" x2=\\\"313\\\" y2=\\\"174\\\"/></g><g fill=\\\"none\\\" stroke=\\\"#96d2ff\\\" stroke-linecap=\\\"round\\\"><path d=\\\"M300,24 L300,200\\\" stroke-width=\\\"6.0\\\"/><path d=\\\"M300,200 C286,222 262,240 234,258\\\" stroke-width=\\\"5.0\\\"/><path d=\\\"M300,200 C314,222 338,240 366,258\\\" stroke-width=\\\"5.0\\\"/><path d=\\\"M234.0,258.0 L207.4,339.8\\\" stroke-width=\\\"4.6\\\"/><path d=\\\"M207.4,339.8 L214.1,403.1\\\" stroke-width=\\\"3.7\\\"/><path d=\\\"M214.1,403.1 L237.8,443.8\\\" stroke-width=\\\"2.8\\\"/><path d=\\\"M237.8,443.8 L252.3,454.2\\\" stroke-width=\\\"1.9\\\"/><path d=\\\"M252.3,454.2 L258.9,455.6\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M252.3,454.2 L255.6,460.1\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M237.8,443.8 L241.5,478.5\\\" stroke-width=\\\"1.9\\\"/><path d=\\\"M241.5,478.5 L248.1,489.9\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M241.5,478.5 L233.5,503.0\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M214.1,403.1 L199.6,447.9\\\" stroke-width=\\\"2.8\\\"/><path d=\\\"M199.6,447.9 L203.3,482.5\\\" stroke-width=\\\"1.9\\\"/><path d=\\\"M203.3,482.5 L216.2,504.8\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M203.3,482.5 L195.3,507.0\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M199.6,447.9 L176.2,473.7\\\" stroke-width=\\\"1.9\\\"/><path d=\\\"M176.2,473.7 L168.3,498.3\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M176.2,473.7 L152.7,484.2\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M207.4,339.8 L164.8,387.0\\\" stroke-width=\\\"3.7\\\"/><path d=\\\"M164.8,387.0 L150.2,431.8\\\" stroke-width=\\\"2.8\\\"/><path d=\\\"M150.2,431.8 L153.9,466.5\\\" stroke-width=\\\"1.9\\\"/><path d=\\\"M153.9,466.5 L166.9,488.8\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M153.9,466.5 L145.9,491.0\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M150.2,431.8 L126.9,457.7\\\" stroke-width=\\\"1.9\\\"/><path d=\\\"M126.9,457.7 L118.9,482.2\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M126.9,457.7 L111.8,464.4\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M164.8,387.0 L121.7,406.1\\\" stroke-width=\\\"2.8\\\"/><path d=\\\"M121.7,406.1 L109.8,419.3\\\" stroke-width=\\\"1.9\\\"/><path d=\\\"M109.8,419.3 L107.7,425.8\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M109.8,419.3 L103.6,422.1\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M121.7,406.1 L110.3,406.1\\\" stroke-width=\\\"1.9\\\"/><path d=\\\"M110.3,406.1 L104.1,408.8\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M110.3,406.1 L104.1,403.3\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M366.0,258.0 L392.6,339.8\\\" stroke-width=\\\"4.6\\\"/><path d=\\\"M392.6,339.8 L435.2,387.0\\\" stroke-width=\\\"3.7\\\"/><path d=\\\"M435.2,387.0 L478.3,406.1\\\" stroke-width=\\\"2.8\\\"/><path d=\\\"M478.3,406.1 L489.7,406.1\\\" stroke-width=\\\"1.9\\\"/><path d=\\\"M489.7,406.1 L495.9,403.3\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M489.7,406.1 L495.9,408.8\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M478.3,406.1 L490.2,419.3\\\" stroke-width=\\\"1.9\\\"/><path d=\\\"M490.2,419.3 L496.4,422.1\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M490.2,419.3 L492.3,425.8\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M435.2,387.0 L449.8,431.8\\\" stroke-width=\\\"2.8\\\"/><path d=\\\"M449.8,431.8 L473.1,457.7\\\" stroke-width=\\\"1.9\\\"/><path d=\\\"M473.1,457.7 L488.2,464.4\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M473.1,457.7 L481.1,482.2\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M449.8,431.8 L446.1,466.5\\\" stroke-width=\\\"1.9\\\"/><path d=\\\"M446.1,466.5 L454.1,491.0\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M446.1,466.5 L433.1,488.8\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M392.6,339.8 L385.9,403.1\\\" stroke-width=\\\"3.7\\\"/><path d=\\\"M385.9,403.1 L400.4,447.9\\\" stroke-width=\\\"2.8\\\"/><path d=\\\"M400.4,447.9 L423.8,473.7\\\" stroke-width=\\\"1.9\\\"/><path d=\\\"M423.8,473.7 L447.3,484.2\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M423.8,473.7 L431.7,498.3\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M400.4,447.9 L396.7,482.5\\\" stroke-width=\\\"1.9\\\"/><path d=\\\"M396.7,482.5 L404.7,507.0\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M396.7,482.5 L383.8,504.8\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M385.9,403.1 L362.2,443.8\\\" stroke-width=\\\"2.8\\\"/><path d=\\\"M362.2,443.8 L358.5,478.5\\\" stroke-width=\\\"1.9\\\"/><path d=\\\"M358.5,478.5 L366.5,503.0\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M358.5,478.5 L351.9,489.9\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M362.2,443.8 L347.7,454.2\\\" stroke-width=\\\"1.9\\\"/><path d=\\\"M347.7,454.2 L344.4,460.1\\\" stroke-width=\\\"1.0\\\"/><path d=\\\"M347.7,454.2 L341.1,455.6\\\" stroke-width=\\\"1.0\\\"/></g><g filter=\\\"url(#ls)\\\" fill=\\\"#96d2ff\\\" opacity=\\\"0.8\\\"><circle cx=\\\"258.9\\\" cy=\\\"455.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"253.1\\\" cy=\\\"450.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"264.6\\\" cy=\\\"450.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"250.8\\\" cy=\\\"457.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"267.0\\\" cy=\\\"457.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"256.0\\\" cy=\\\"462.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"262.3\\\" cy=\\\"462.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"255.6\\\" cy=\\\"460.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"249.9\\\" cy=\\\"454.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"261.4\\\" cy=\\\"454.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"247.6\\\" cy=\\\"462.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"263.7\\\" cy=\\\"462.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"252.8\\\" cy=\\\"467.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"259.1\\\" cy=\\\"467.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"248.1\\\" cy=\\\"489.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"242.3\\\" cy=\\\"484.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"253.9\\\" cy=\\\"484.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"240.0\\\" cy=\\\"492.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"256.2\\\" cy=\\\"492.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"245.2\\\" cy=\\\"496.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"251.6\\\" cy=\\\"496.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"233.5\\\" cy=\\\"503.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"227.7\\\" cy=\\\"497.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"239.3\\\" cy=\\\"497.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"225.4\\\" cy=\\\"505.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"241.6\\\" cy=\\\"505.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"230.6\\\" cy=\\\"509.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"237.0\\\" cy=\\\"509.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"216.2\\\" cy=\\\"504.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"210.4\\\" cy=\\\"499.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"222.0\\\" cy=\\\"499.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"208.1\\\" cy=\\\"507.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"224.3\\\" cy=\\\"507.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"213.3\\\" cy=\\\"511.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"219.7\\\" cy=\\\"511.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"195.3\\\" cy=\\\"507.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"189.5\\\" cy=\\\"501.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"201.1\\\" cy=\\\"501.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"187.2\\\" cy=\\\"509.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"203.4\\\" cy=\\\"509.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"192.4\\\" cy=\\\"514.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"198.8\\\" cy=\\\"514.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"168.3\\\" cy=\\\"498.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"162.5\\\" cy=\\\"493.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"174.1\\\" cy=\\\"493.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"160.2\\\" cy=\\\"500.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"176.4\\\" cy=\\\"500.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"165.4\\\" cy=\\\"505.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"171.7\\\" cy=\\\"505.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"152.7\\\" cy=\\\"484.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"146.9\\\" cy=\\\"479.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"158.4\\\" cy=\\\"479.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"144.6\\\" cy=\\\"486.5\\\" r=\\\"5.5\\\"/><circle cx=\\\"160.7\\\" cy=\\\"486.5\\\" r=\\\"5.5\\\"/><circle cx=\\\"149.8\\\" cy=\\\"491.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"156.1\\\" cy=\\\"491.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"166.9\\\" cy=\\\"488.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"161.1\\\" cy=\\\"483.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"172.6\\\" cy=\\\"483.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"158.8\\\" cy=\\\"491.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"174.9\\\" cy=\\\"491.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"164.0\\\" cy=\\\"495.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"170.3\\\" cy=\\\"495.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"145.9\\\" cy=\\\"491.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"140.2\\\" cy=\\\"485.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"151.7\\\" cy=\\\"485.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"137.9\\\" cy=\\\"493.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"154.0\\\" cy=\\\"493.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"143.1\\\" cy=\\\"497.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"149.4\\\" cy=\\\"497.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"118.9\\\" cy=\\\"482.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"113.1\\\" cy=\\\"477.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"124.7\\\" cy=\\\"477.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"110.8\\\" cy=\\\"484.5\\\" r=\\\"5.5\\\"/><circle cx=\\\"127.0\\\" cy=\\\"484.5\\\" r=\\\"5.5\\\"/><circle cx=\\\"116.0\\\" cy=\\\"489.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"122.4\\\" cy=\\\"489.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"111.8\\\" cy=\\\"464.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"106.0\\\" cy=\\\"459.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"117.6\\\" cy=\\\"459.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"103.7\\\" cy=\\\"466.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"119.9\\\" cy=\\\"466.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"108.9\\\" cy=\\\"471.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"115.3\\\" cy=\\\"471.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"107.7\\\" cy=\\\"425.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"101.9\\\" cy=\\\"420.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"113.5\\\" cy=\\\"420.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"99.6\\\" cy=\\\"428.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"115.8\\\" cy=\\\"428.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"104.8\\\" cy=\\\"432.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"111.1\\\" cy=\\\"432.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"103.6\\\" cy=\\\"422.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"97.8\\\" cy=\\\"416.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"109.4\\\" cy=\\\"416.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"95.5\\\" cy=\\\"424.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"111.7\\\" cy=\\\"424.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"100.7\\\" cy=\\\"429.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"107.1\\\" cy=\\\"429.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"104.1\\\" cy=\\\"408.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"98.3\\\" cy=\\\"403.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"109.9\\\" cy=\\\"403.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"96.0\\\" cy=\\\"411.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"112.2\\\" cy=\\\"411.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"101.2\\\" cy=\\\"415.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"107.6\\\" cy=\\\"415.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"104.1\\\" cy=\\\"403.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"98.4\\\" cy=\\\"398.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"109.9\\\" cy=\\\"398.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"96.1\\\" cy=\\\"405.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"112.2\\\" cy=\\\"405.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"101.3\\\" cy=\\\"410.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"107.6\\\" cy=\\\"410.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"495.9\\\" cy=\\\"403.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"490.1\\\" cy=\\\"398.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"501.6\\\" cy=\\\"398.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"487.8\\\" cy=\\\"405.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"503.9\\\" cy=\\\"405.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"493.0\\\" cy=\\\"410.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"499.3\\\" cy=\\\"410.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"495.9\\\" cy=\\\"408.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"490.1\\\" cy=\\\"403.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"501.7\\\" cy=\\\"403.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"487.8\\\" cy=\\\"411.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"504.0\\\" cy=\\\"411.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"493.0\\\" cy=\\\"415.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"499.3\\\" cy=\\\"415.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"496.4\\\" cy=\\\"422.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"490.6\\\" cy=\\\"416.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"502.2\\\" cy=\\\"416.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"488.3\\\" cy=\\\"424.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"504.5\\\" cy=\\\"424.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"493.5\\\" cy=\\\"429.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"499.9\\\" cy=\\\"429.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"492.3\\\" cy=\\\"425.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"486.5\\\" cy=\\\"420.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"498.1\\\" cy=\\\"420.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"484.2\\\" cy=\\\"428.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"500.4\\\" cy=\\\"428.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"489.4\\\" cy=\\\"432.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"495.8\\\" cy=\\\"432.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"488.2\\\" cy=\\\"464.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"482.4\\\" cy=\\\"459.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"494.0\\\" cy=\\\"459.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"480.1\\\" cy=\\\"466.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"496.3\\\" cy=\\\"466.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"485.3\\\" cy=\\\"471.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"491.7\\\" cy=\\\"471.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"481.1\\\" cy=\\\"482.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"475.3\\\" cy=\\\"477.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"486.9\\\" cy=\\\"477.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"473.0\\\" cy=\\\"484.5\\\" r=\\\"5.5\\\"/><circle cx=\\\"489.2\\\" cy=\\\"484.5\\\" r=\\\"5.5\\\"/><circle cx=\\\"478.2\\\" cy=\\\"489.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"484.5\\\" cy=\\\"489.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"454.1\\\" cy=\\\"491.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"448.3\\\" cy=\\\"485.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"459.8\\\" cy=\\\"485.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"446.0\\\" cy=\\\"493.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"462.1\\\" cy=\\\"493.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"451.2\\\" cy=\\\"497.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"457.5\\\" cy=\\\"497.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"433.1\\\" cy=\\\"488.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"427.4\\\" cy=\\\"483.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"438.9\\\" cy=\\\"483.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"425.1\\\" cy=\\\"491.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"441.2\\\" cy=\\\"491.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"430.3\\\" cy=\\\"495.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"436.6\\\" cy=\\\"495.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"447.3\\\" cy=\\\"484.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"441.6\\\" cy=\\\"479.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"453.1\\\" cy=\\\"479.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"439.3\\\" cy=\\\"486.5\\\" r=\\\"5.5\\\"/><circle cx=\\\"455.4\\\" cy=\\\"486.5\\\" r=\\\"5.5\\\"/><circle cx=\\\"444.4\\\" cy=\\\"491.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"450.8\\\" cy=\\\"491.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"431.7\\\" cy=\\\"498.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"425.9\\\" cy=\\\"493.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"437.5\\\" cy=\\\"493.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"423.6\\\" cy=\\\"500.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"439.8\\\" cy=\\\"500.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"428.8\\\" cy=\\\"505.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"435.2\\\" cy=\\\"505.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"404.7\\\" cy=\\\"507.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"398.9\\\" cy=\\\"501.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"410.5\\\" cy=\\\"501.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"396.6\\\" cy=\\\"509.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"412.8\\\" cy=\\\"509.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"401.8\\\" cy=\\\"514.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"408.2\\\" cy=\\\"514.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"383.8\\\" cy=\\\"504.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"378.0\\\" cy=\\\"499.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"389.6\\\" cy=\\\"499.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"375.7\\\" cy=\\\"507.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"391.9\\\" cy=\\\"507.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"380.9\\\" cy=\\\"511.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"387.2\\\" cy=\\\"511.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"366.5\\\" cy=\\\"503.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"360.7\\\" cy=\\\"497.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"372.3\\\" cy=\\\"497.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"358.4\\\" cy=\\\"505.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"374.6\\\" cy=\\\"505.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"363.6\\\" cy=\\\"509.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"370.0\\\" cy=\\\"509.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"351.9\\\" cy=\\\"489.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"346.1\\\" cy=\\\"484.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"357.7\\\" cy=\\\"484.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"343.8\\\" cy=\\\"492.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"360.0\\\" cy=\\\"492.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"349.0\\\" cy=\\\"496.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"355.4\\\" cy=\\\"496.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"344.4\\\" cy=\\\"460.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"338.6\\\" cy=\\\"454.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"350.1\\\" cy=\\\"454.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"336.3\\\" cy=\\\"462.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"352.4\\\" cy=\\\"462.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"341.5\\\" cy=\\\"467.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"347.8\\\" cy=\\\"467.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"341.1\\\" cy=\\\"455.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"335.4\\\" cy=\\\"450.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"346.9\\\" cy=\\\"450.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"333.0\\\" cy=\\\"457.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"349.2\\\" cy=\\\"457.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"338.2\\\" cy=\\\"462.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"344.6\\\" cy=\\\"462.6\\\" r=\\\"5.5\\\"/></g><g fill=\\\"#96d2ff\\\" fill-opacity=\\\"0.35\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"1.6\\\"><circle cx=\\\"258.9\\\" cy=\\\"455.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"253.1\\\" cy=\\\"450.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"264.6\\\" cy=\\\"450.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"250.8\\\" cy=\\\"457.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"267.0\\\" cy=\\\"457.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"256.0\\\" cy=\\\"462.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"262.3\\\" cy=\\\"462.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"255.6\\\" cy=\\\"460.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"249.9\\\" cy=\\\"454.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"261.4\\\" cy=\\\"454.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"247.6\\\" cy=\\\"462.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"263.7\\\" cy=\\\"462.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"252.8\\\" cy=\\\"467.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"259.1\\\" cy=\\\"467.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"248.1\\\" cy=\\\"489.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"242.3\\\" cy=\\\"484.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"253.9\\\" cy=\\\"484.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"240.0\\\" cy=\\\"492.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"256.2\\\" cy=\\\"492.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"245.2\\\" cy=\\\"496.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"251.6\\\" cy=\\\"496.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"233.5\\\" cy=\\\"503.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"227.7\\\" cy=\\\"497.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"239.3\\\" cy=\\\"497.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"225.4\\\" cy=\\\"505.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"241.6\\\" cy=\\\"505.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"230.6\\\" cy=\\\"509.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"237.0\\\" cy=\\\"509.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"216.2\\\" cy=\\\"504.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"210.4\\\" cy=\\\"499.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"222.0\\\" cy=\\\"499.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"208.1\\\" cy=\\\"507.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"224.3\\\" cy=\\\"507.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"213.3\\\" cy=\\\"511.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"219.7\\\" cy=\\\"511.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"195.3\\\" cy=\\\"507.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"189.5\\\" cy=\\\"501.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"201.1\\\" cy=\\\"501.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"187.2\\\" cy=\\\"509.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"203.4\\\" cy=\\\"509.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"192.4\\\" cy=\\\"514.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"198.8\\\" cy=\\\"514.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"168.3\\\" cy=\\\"498.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"162.5\\\" cy=\\\"493.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"174.1\\\" cy=\\\"493.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"160.2\\\" cy=\\\"500.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"176.4\\\" cy=\\\"500.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"165.4\\\" cy=\\\"505.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"171.7\\\" cy=\\\"505.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"152.7\\\" cy=\\\"484.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"146.9\\\" cy=\\\"479.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"158.4\\\" cy=\\\"479.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"144.6\\\" cy=\\\"486.5\\\" r=\\\"5.5\\\"/><circle cx=\\\"160.7\\\" cy=\\\"486.5\\\" r=\\\"5.5\\\"/><circle cx=\\\"149.8\\\" cy=\\\"491.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"156.1\\\" cy=\\\"491.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"166.9\\\" cy=\\\"488.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"161.1\\\" cy=\\\"483.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"172.6\\\" cy=\\\"483.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"158.8\\\" cy=\\\"491.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"174.9\\\" cy=\\\"491.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"164.0\\\" cy=\\\"495.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"170.3\\\" cy=\\\"495.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"145.9\\\" cy=\\\"491.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"140.2\\\" cy=\\\"485.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"151.7\\\" cy=\\\"485.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"137.9\\\" cy=\\\"493.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"154.0\\\" cy=\\\"493.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"143.1\\\" cy=\\\"497.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"149.4\\\" cy=\\\"497.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"118.9\\\" cy=\\\"482.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"113.1\\\" cy=\\\"477.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"124.7\\\" cy=\\\"477.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"110.8\\\" cy=\\\"484.5\\\" r=\\\"5.5\\\"/><circle cx=\\\"127.0\\\" cy=\\\"484.5\\\" r=\\\"5.5\\\"/><circle cx=\\\"116.0\\\" cy=\\\"489.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"122.4\\\" cy=\\\"489.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"111.8\\\" cy=\\\"464.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"106.0\\\" cy=\\\"459.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"117.6\\\" cy=\\\"459.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"103.7\\\" cy=\\\"466.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"119.9\\\" cy=\\\"466.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"108.9\\\" cy=\\\"471.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"115.3\\\" cy=\\\"471.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"107.7\\\" cy=\\\"425.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"101.9\\\" cy=\\\"420.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"113.5\\\" cy=\\\"420.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"99.6\\\" cy=\\\"428.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"115.8\\\" cy=\\\"428.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"104.8\\\" cy=\\\"432.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"111.1\\\" cy=\\\"432.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"103.6\\\" cy=\\\"422.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"97.8\\\" cy=\\\"416.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"109.4\\\" cy=\\\"416.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"95.5\\\" cy=\\\"424.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"111.7\\\" cy=\\\"424.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"100.7\\\" cy=\\\"429.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"107.1\\\" cy=\\\"429.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"104.1\\\" cy=\\\"408.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"98.3\\\" cy=\\\"403.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"109.9\\\" cy=\\\"403.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"96.0\\\" cy=\\\"411.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"112.2\\\" cy=\\\"411.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"101.2\\\" cy=\\\"415.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"107.6\\\" cy=\\\"415.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"104.1\\\" cy=\\\"403.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"98.4\\\" cy=\\\"398.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"109.9\\\" cy=\\\"398.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"96.1\\\" cy=\\\"405.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"112.2\\\" cy=\\\"405.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"101.3\\\" cy=\\\"410.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"107.6\\\" cy=\\\"410.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"495.9\\\" cy=\\\"403.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"490.1\\\" cy=\\\"398.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"501.6\\\" cy=\\\"398.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"487.8\\\" cy=\\\"405.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"503.9\\\" cy=\\\"405.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"493.0\\\" cy=\\\"410.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"499.3\\\" cy=\\\"410.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"495.9\\\" cy=\\\"408.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"490.1\\\" cy=\\\"403.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"501.7\\\" cy=\\\"403.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"487.8\\\" cy=\\\"411.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"504.0\\\" cy=\\\"411.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"493.0\\\" cy=\\\"415.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"499.3\\\" cy=\\\"415.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"496.4\\\" cy=\\\"422.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"490.6\\\" cy=\\\"416.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"502.2\\\" cy=\\\"416.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"488.3\\\" cy=\\\"424.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"504.5\\\" cy=\\\"424.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"493.5\\\" cy=\\\"429.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"499.9\\\" cy=\\\"429.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"492.3\\\" cy=\\\"425.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"486.5\\\" cy=\\\"420.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"498.1\\\" cy=\\\"420.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"484.2\\\" cy=\\\"428.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"500.4\\\" cy=\\\"428.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"489.4\\\" cy=\\\"432.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"495.8\\\" cy=\\\"432.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"488.2\\\" cy=\\\"464.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"482.4\\\" cy=\\\"459.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"494.0\\\" cy=\\\"459.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"480.1\\\" cy=\\\"466.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"496.3\\\" cy=\\\"466.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"485.3\\\" cy=\\\"471.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"491.7\\\" cy=\\\"471.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"481.1\\\" cy=\\\"482.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"475.3\\\" cy=\\\"477.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"486.9\\\" cy=\\\"477.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"473.0\\\" cy=\\\"484.5\\\" r=\\\"5.5\\\"/><circle cx=\\\"489.2\\\" cy=\\\"484.5\\\" r=\\\"5.5\\\"/><circle cx=\\\"478.2\\\" cy=\\\"489.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"484.5\\\" cy=\\\"489.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"454.1\\\" cy=\\\"491.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"448.3\\\" cy=\\\"485.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"459.8\\\" cy=\\\"485.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"446.0\\\" cy=\\\"493.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"462.1\\\" cy=\\\"493.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"451.2\\\" cy=\\\"497.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"457.5\\\" cy=\\\"497.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"433.1\\\" cy=\\\"488.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"427.4\\\" cy=\\\"483.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"438.9\\\" cy=\\\"483.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"425.1\\\" cy=\\\"491.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"441.2\\\" cy=\\\"491.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"430.3\\\" cy=\\\"495.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"436.6\\\" cy=\\\"495.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"447.3\\\" cy=\\\"484.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"441.6\\\" cy=\\\"479.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"453.1\\\" cy=\\\"479.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"439.3\\\" cy=\\\"486.5\\\" r=\\\"5.5\\\"/><circle cx=\\\"455.4\\\" cy=\\\"486.5\\\" r=\\\"5.5\\\"/><circle cx=\\\"444.4\\\" cy=\\\"491.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"450.8\\\" cy=\\\"491.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"431.7\\\" cy=\\\"498.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"425.9\\\" cy=\\\"493.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"437.5\\\" cy=\\\"493.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"423.6\\\" cy=\\\"500.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"439.8\\\" cy=\\\"500.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"428.8\\\" cy=\\\"505.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"435.2\\\" cy=\\\"505.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"404.7\\\" cy=\\\"507.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"398.9\\\" cy=\\\"501.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"410.5\\\" cy=\\\"501.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"396.6\\\" cy=\\\"509.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"412.8\\\" cy=\\\"509.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"401.8\\\" cy=\\\"514.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"408.2\\\" cy=\\\"514.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"383.8\\\" cy=\\\"504.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"378.0\\\" cy=\\\"499.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"389.6\\\" cy=\\\"499.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"375.7\\\" cy=\\\"507.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"391.9\\\" cy=\\\"507.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"380.9\\\" cy=\\\"511.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"387.2\\\" cy=\\\"511.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"366.5\\\" cy=\\\"503.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"360.7\\\" cy=\\\"497.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"372.3\\\" cy=\\\"497.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"358.4\\\" cy=\\\"505.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"374.6\\\" cy=\\\"505.3\\\" r=\\\"5.5\\\"/><circle cx=\\\"363.6\\\" cy=\\\"509.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"370.0\\\" cy=\\\"509.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"351.9\\\" cy=\\\"489.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"346.1\\\" cy=\\\"484.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"357.7\\\" cy=\\\"484.7\\\" r=\\\"5.5\\\"/><circle cx=\\\"343.8\\\" cy=\\\"492.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"360.0\\\" cy=\\\"492.2\\\" r=\\\"5.5\\\"/><circle cx=\\\"349.0\\\" cy=\\\"496.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"355.4\\\" cy=\\\"496.8\\\" r=\\\"5.5\\\"/><circle cx=\\\"344.4\\\" cy=\\\"460.1\\\" r=\\\"5.5\\\"/><circle cx=\\\"338.6\\\" cy=\\\"454.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"350.1\\\" cy=\\\"454.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"336.3\\\" cy=\\\"462.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"352.4\\\" cy=\\\"462.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"341.5\\\" cy=\\\"467.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"347.8\\\" cy=\\\"467.0\\\" r=\\\"5.5\\\"/><circle cx=\\\"341.1\\\" cy=\\\"455.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"335.4\\\" cy=\\\"450.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"346.9\\\" cy=\\\"450.4\\\" r=\\\"5.5\\\"/><circle cx=\\\"333.0\\\" cy=\\\"457.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"349.2\\\" cy=\\\"457.9\\\" r=\\\"5.5\\\"/><circle cx=\\\"338.2\\\" cy=\\\"462.6\\\" r=\\\"5.5\\\"/><circle cx=\\\"344.6\\\" cy=\\\"462.6\\\" r=\\\"5.5\\\"/></g><path d=\\\"M412.7,513.0 L424.08,459.8\\\" fill=\\\"none\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"2\\\" stroke-dasharray=\\\"3 6\\\" stroke-linecap=\\\"round\\\"/><circle cx=\\\"486\\\" cy=\\\"520\\\" r=\\\"86\\\" fill=\\\"#000a32\\\" fill-opacity=\\\"0.55\\\"/><g clip-path=\\\"url(#lc)\\\"><g filter=\\\"url(#ls)\\\" fill=\\\"#96d2ff\\\" opacity=\\\"0.7\\\"><circle cx=\\\"486.0\\\" cy=\\\"520.0\\\" r=\\\"22\\\"/><circle cx=\\\"460.0\\\" cy=\\\"495.3\\\" r=\\\"22\\\"/><circle cx=\\\"512.0\\\" cy=\\\"495.3\\\" r=\\\"22\\\"/><circle cx=\\\"445.7\\\" cy=\\\"526.5\\\" r=\\\"22\\\"/><circle cx=\\\"526.3\\\" cy=\\\"526.5\\\" r=\\\"22\\\"/><circle cx=\\\"470.4\\\" cy=\\\"551.2\\\" r=\\\"22\\\"/><circle cx=\\\"504.2\\\" cy=\\\"551.2\\\" r=\\\"22\\\"/></g><g fill=\\\"#96d2ff\\\" fill-opacity=\\\"0.3\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"2.5\\\"><circle cx=\\\"486.0\\\" cy=\\\"520.0\\\" r=\\\"22\\\"/><circle cx=\\\"460.0\\\" cy=\\\"495.3\\\" r=\\\"22\\\"/><circle cx=\\\"512.0\\\" cy=\\\"495.3\\\" r=\\\"22\\\"/><circle cx=\\\"445.7\\\" cy=\\\"526.5\\\" r=\\\"22\\\"/><circle cx=\\\"526.3\\\" cy=\\\"526.5\\\" r=\\\"22\\\"/><circle cx=\\\"470.4\\\" cy=\\\"551.2\\\" r=\\\"22\\\"/><circle cx=\\\"504.2\\\" cy=\\\"551.2\\\" r=\\\"22\\\"/></g><path d=\\\"M457.2,491.2 q8,-6 16,0 M511.2,487.6 q8,-6 16,0 M520.2,538.0 q8,-6 16,0 M451.8,539.8 q8,-6 16,0 M486.0,561.4 q8,-6 16,0\\\" fill=\\\"none\\\" stroke=\\\"#96d2ff\\\" stroke-width=\\\"2\\\" stroke-linecap=\\\"round\\\" opacity=\\\"0.8\\\"/></g><circle cx=\\\"486\\\" cy=\\\"520\\\" r=\\\"86\\\" fill=\\\"none\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"3\\\"/><g filter=\\\"url(#ls)\\\" opacity=\\\"0.6\\\"><circle cx=\\\"486\\\" cy=\\\"520\\\" r=\\\"86\\\" fill=\\\"none\\\" stroke=\\\"#96d2ff\\\" stroke-width=\\\"6\\\"/></g>\", \"viewBox\": \"0 0 600 620\", \"width\": 130, \"height\": 134, \"title\": \"Pulmones con el árbol bronquial y los alvéolos iluminados, con una lupa sobre un grupo de alvéolos\"}",
+          "text": null
+        },
+        {
+          "id": "b1",
+          "parent": "m3",
+          "type": "Body",
+          "props": "{\"size\": \"m\", \"weight\": \"light\"}",
+          "text": "Pruebas respiratorias ágiles con sensores de alta precisión y análisis automático. Resultados exactos desde la primera consulta."
+        },
+        {
+          "id": "sw",
+          "parent": null,
+          "type": "SwipeCue",
+          "props": "{\"placement\": \"bottom-right\"}",
+          "text": "Desliza"
+        }
+      ]
+    },
+    {
+      "purpose": "Ventajas para la clínica en tres módulos y CTA.",
+      "background": "light",
+      "lightFrom": "top-left",
+      "alt": "Fondo claro con retícula. Eleva la capacidad diagnóstica de tu clínica Atención integral: Sin derivar pacientes. Flujo digital ágil: Y resultados inmediatos. Tecnología europea: Que respalda tu prestigio médico. Solicita tu demo.",
+      "nodes": [
+        {
+          "id": "logo",
+          "parent": null,
+          "type": "BtlLogo",
+          "props": "{\"placement\": \"top-right\"}",
+          "text": null
+        },
+        {
+          "id": "lb",
+          "parent": null,
+          "type": "LightBand",
+          "props": "{\"left\": -200, \"top\": 1110, \"width\": 1300, \"height\": 240, \"from\": \"left\", \"fade\": [\"right\"], \"opacity\": 0.9}",
+          "text": null
+        },
+        {
+          "id": "r1",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\": 260, \"right\": \"m\"}",
+          "text": null
+        },
+        {
+          "id": "g",
+          "parent": "r1",
+          "type": "ModuleGrid",
+          "props": "{\"columns\": 3, \"open\": true}",
+          "text": null
+        },
+        {
+          "id": "m1",
+          "parent": "g",
+          "type": "Module",
+          "props": "{\"span\": 3, \"padding\": 30}",
+          "text": null
+        },
+        {
+          "id": "h1",
+          "parent": "m1",
+          "type": "Headline",
+          "props": "{\"px\": 64, \"weight\": \"light\", \"as\": \"h2\"}",
+          "text": "**Eleva la capacidad**\ndiagnóstica de tu clínica"
+        },
+        {
+          "id": "m2",
+          "parent": "g",
+          "type": "Module",
+          "props": "{\"span\": 3, \"padding\": 36, \"surface\": \"enterprise\", \"gap\": 30}",
+          "text": null
+        },
+        {
+          "id": "pt1",
+          "parent": "m2",
+          "type": "Stack",
+          "props": "{\"direction\": \"row\", \"gap\": 28, \"crossAlign\": \"start\"}",
+          "text": null
+        },
+        {
+          "id": "nu1",
+          "parent": "pt1",
+          "type": "Body",
+          "props": "{\"px\": 44, \"weight\": \"thin\", \"tone\": \"accent\"}",
+          "text": "01"
+        },
+        {
+          "id": "pc1",
+          "parent": "pt1",
+          "type": "Stack",
+          "props": "{\"direction\": \"column\", \"gap\": 4}",
+          "text": null
+        },
+        {
+          "id": "pa1",
+          "parent": "pc1",
+          "type": "Body",
+          "props": "{\"size\": \"l\", \"weight\": \"semibold\", \"tone\": \"strong\"}",
+          "text": "Atención integral"
+        },
+        {
+          "id": "pb1",
+          "parent": "pc1",
+          "type": "Body",
+          "props": "{\"size\": \"m\", \"weight\": \"light\"}",
+          "text": "Sin derivar pacientes."
+        },
+        {
+          "id": "pt2",
+          "parent": "m2",
+          "type": "Stack",
+          "props": "{\"direction\": \"row\", \"gap\": 28, \"crossAlign\": \"start\"}",
+          "text": null
+        },
+        {
+          "id": "nu2",
+          "parent": "pt2",
+          "type": "Body",
+          "props": "{\"px\": 44, \"weight\": \"thin\", \"tone\": \"accent\"}",
+          "text": "02"
+        },
+        {
+          "id": "pc2",
+          "parent": "pt2",
+          "type": "Stack",
+          "props": "{\"direction\": \"column\", \"gap\": 4}",
+          "text": null
+        },
+        {
+          "id": "pa2",
+          "parent": "pc2",
+          "type": "Body",
+          "props": "{\"size\": \"l\", \"weight\": \"semibold\", \"tone\": \"strong\"}",
+          "text": "Flujo digital ágil"
+        },
+        {
+          "id": "pb2",
+          "parent": "pc2",
+          "type": "Body",
+          "props": "{\"size\": \"m\", \"weight\": \"light\"}",
+          "text": "Y resultados inmediatos."
+        },
+        {
+          "id": "pt3",
+          "parent": "m2",
+          "type": "Stack",
+          "props": "{\"direction\": \"row\", \"gap\": 28, \"crossAlign\": \"start\"}",
+          "text": null
+        },
+        {
+          "id": "nu3",
+          "parent": "pt3",
+          "type": "Body",
+          "props": "{\"px\": 44, \"weight\": \"thin\", \"tone\": \"accent\"}",
+          "text": "03"
+        },
+        {
+          "id": "pc3",
+          "parent": "pt3",
+          "type": "Stack",
+          "props": "{\"direction\": \"column\", \"gap\": 4}",
+          "text": null
+        },
+        {
+          "id": "pa3",
+          "parent": "pc3",
+          "type": "Body",
+          "props": "{\"size\": \"l\", \"weight\": \"semibold\", \"tone\": \"strong\"}",
+          "text": "Tecnología europea"
+        },
+        {
+          "id": "pb3",
+          "parent": "pc3",
+          "type": "Body",
+          "props": "{\"size\": \"m\", \"weight\": \"light\"}",
+          "text": "Que respalda tu prestigio médico."
+        },
+        {
+          "id": "rc",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"left\": \"m\", \"bottom\": \"m\", \"width\": 600}",
+          "text": null
+        },
+        {
+          "id": "cta",
+          "parent": "rc",
+          "type": "CtaBlock",
+          "props": "{\"title\": \"Solicita tu demo\", \"detail\": \"\", \"signature\": \"\", \"variant\": \"stacked\", \"size\": 64}",
+          "text": null
+        }
+      ]
+    }
+  ],
+  "caption": "En el Día Internacional de la Cobertura Sanitaria Universal, pensemos en algo concreto: cuántos estudios podrías resolver sin enviar a tu paciente a otro lugar.\n\nBTL Flexi ECG, BTL MAPA y BTL Spirometry llevan a tu consulta el electrocardiograma portátil e inalámbrico, el monitoreo ambulatorio de presión arterial de hasta 51 horas y la espirometría con interpretación automática.\n\n¿Quieres verlos en tu clínica? Escríbenos \"DEMO\" por mensaje directo y coordinamos tu demostración con BTL El Salvador.\n\n#CoberturaSanitariaUniversal #Cardiología #Espirometría #ClínicasElSalvador #BTLElSalvador",
+  "sources": [
+    "data/web/flexi-ecg.md",
+    "data/web/mapa.md",
+    "data/web/spirometry.md",
+    "knowledge/brand-guidelines/btl-corporate-identity.md",
+    "data/illustrations/pulmones-con-el-arbol-bronquial-y-los-alveolos-iluminados-co.json"
+  ],
+  "claims": [
+    {
+      "claim": "Electrocardiograma inalámbrico y portátil con envío por WiFi",
+      "location": "diapositiva 2",
+      "source": "data/web/flexi-ecg.md · \"El ECG inalámbrico y más pequeño\", \"Your Portable ECG Machine\", \"Flexible WiFi connectivity\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "listo para tu consulta externa o atención domiciliar",
+      "location": "diapositiva 2",
+      "source": "data/web/flexi-ecg.md · \"easy use in the clinic or during home visits\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "Prevención cardiovascular exacta",
+      "location": "diapositiva 3",
+      "source": "Sin fuente en el encargo (la página oficial no habla de prevención ni de exactitud)",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "Monitoreo ambulatorio ultraligero, silencioso",
+      "location": "diapositiva 3",
+      "source": "data/web/mapa.md · \"registrador ligero\", \"funcionamiento muy silencioso, su bajo peso\" (\"ultra\" no figura)",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "hasta 51 horas de registro",
+      "location": "diapositiva 3",
+      "source": "data/web/mapa.md · \"hasta 51 horas de tiempo de registro\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "Datos clínicos confiables",
+      "location": "diapositiva 3",
+      "source": "data/web/mapa.md · \"garantizan resultados clínicos fiables que cumplen con … BHS, AAMI e IEC\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "sin interrumpir la rutina de tus pacientes",
+      "location": "diapositiva 3",
+      "source": "data/web/mapa.md · \"permiten a sus pacientes realizar todas sus actividades diarias casi sin limitaciones\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "sensores de alta precisión",
+      "location": "diapositiva 4",
+      "source": "data/web/spirometry.md · \"accurate results\", \"reusable sensors\" (\"alta precisión\" no figura)",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "análisis automático",
+      "location": "diapositiva 4",
+      "source": "data/web/spirometry.md · \"Interpretación automática\", \"Evaluación automática\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "Resultados exactos desde la primera consulta",
+      "location": "diapositiva 4",
+      "source": "Sin fuente en el encargo",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "Atención integral sin derivar pacientes",
+      "location": "diapositiva 5",
+      "source": "Ventaja operativa deducida de los tres equipos (data/web/flexi-ecg.md, mapa.md, spirometry.md); no figura así en las fuentes",
+      "approval": "general_statement"
+    },
+    {
+      "claim": "Flujo digital ágil y resultados inmediatos",
+      "location": "diapositiva 5",
+      "source": "data/web/flexi-ecg.md · \"secure, paperless workflow\", \"ECG results immediately available\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "Tecnología europea",
+      "location": "diapositiva 5",
+      "source": "Sin fuente en el encargo",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "electrocardiograma portátil e inalámbrico",
+      "location": "caption",
+      "source": "data/web/flexi-ecg.md · \"El ECG inalámbrico y más pequeño\", \"Your Portable ECG Machine\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "monitoreo ambulatorio de presión arterial de hasta 51 horas",
+      "location": "caption",
+      "source": "data/web/mapa.md · \"hasta 51 horas de tiempo de registro\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "espirometría con interpretación automática",
+      "location": "caption",
+      "source": "data/web/spirometry.md · \"Interpretación automática\"",
+      "approval": "manufacturer_description"
+    }
+  ],
+  "direction_id": "cientifica-educativa"
+}

@@ -1,0 +1,553 @@
+{
+  "direction": "A",
+  "direction_name": "Editorial minimalista",
+  "concept": "La consulta como un espacio completo: mucho aire blanco, titulares grandes en ligero y un solo trazo azul que recorre el carrusel como el hilo de la atención que no sale de la clínica.",
+  "differentiation": "Fondos blancos y claros con un cierre en azul; la tipografía manda y las fotos son acentos pequeños sin recuadro. El hilo es una sola Curve fina en la parte baja; el protagonista de portada es el titular, no la imagen ni la estructura modular.",
+  "slides": [
+    {
+      "purpose": "Gancho: la consulta que no tiene que derivar, con la fecha en segundo plano.",
+      "background": "white",
+      "lightFrom": null,
+      "alt": "Portada blanca con mucho aire. Tu paciente no debería salir de tu consulta para un estudio. Hay otra forma de atenderlo. Un consultorio en trazo fino con un latido dentro y una línea azul que cruza hacia la siguiente diapositiva.",
+      "nodes": [
+        {
+          "id": "logo",
+          "parent": null,
+          "type": "BtlLogo",
+          "props": "{\"placement\": \"top-right\"}",
+          "text": null
+        },
+        {
+          "id": "cv",
+          "parent": null,
+          "type": "Curve",
+          "props": "{\"points\": [[-120, 1116], [250, 1151], [540, 1162], [830, 1151], [1200, 1116]], \"width\": 3, \"tone\": \"enterprise\", \"glow\": 0.15}",
+          "text": null
+        },
+        {
+          "id": "r1",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\": 270, \"right\": \"m\", \"gap\": 34}",
+          "text": null
+        },
+        {
+          "id": "e1",
+          "parent": "r1",
+          "type": "Eyebrow",
+          "props": "{\"size\": 30, \"weight\": \"regular\", \"tone\": \"accent\"}",
+          "text": "12 de diciembre · Día Internacional de la Cobertura Sanitaria Universal"
+        },
+        {
+          "id": "h1",
+          "parent": "r1",
+          "type": "Headline",
+          "props": "{\"px\": 92, \"weight\": \"light\", \"as\": \"h1\"}",
+          "text": "Tu paciente no\ndebería salir de\n**tu consulta**\npara un estudio."
+        },
+        {
+          "id": "ru",
+          "parent": "r1",
+          "type": "Rule",
+          "props": "{\"orientation\": \"horizontal\", \"length\": 120, \"thickness\": 4, \"emphasis\": \"strong\"}",
+          "text": null
+        },
+        {
+          "id": "b1",
+          "parent": "r1",
+          "type": "Body",
+          "props": "{\"size\": \"l\", \"weight\": \"light\"}",
+          "text": "Hay otra forma de atenderlo."
+        },
+        {
+          "id": "ri",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"left\": 700, \"top\": 880, \"width\": 286, \"height\": 210}",
+          "text": null
+        },
+        {
+          "id": "il",
+          "parent": "ri",
+          "type": "Illustration",
+          "props": "{\"svg\": \"<path d=\\\"M40,104 L40,206 L260,206 L260,104 Z\\\" fill=\\\"#96d2ff\\\" fill-opacity=\\\"0.25\\\"/><g fill=\\\"none\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"3\\\" stroke-linecap=\\\"round\\\" stroke-linejoin=\\\"round\\\"><path d=\\\"M18,118 L150,22 L282,118\\\"/><path d=\\\"M40,102 L40,206 L260,206 L260,102\\\"/><path d=\\\"M58,156 L112,156 L126,132 L142,184 L158,124 L172,156 L242,156\\\"/></g>\", \"viewBox\": \"0 0 300 220\", \"width\": 286, \"height\": 210, \"title\": \"Consultorio en trazo fino con un latido dentro: el estudio se queda en la consulta\"}",
+          "text": null
+        },
+        {
+          "id": "sw",
+          "parent": null,
+          "type": "SwipeCue",
+          "props": "{\"placement\": \"bottom-right\"}",
+          "text": "Desliza"
+        }
+      ]
+    },
+    {
+      "purpose": "Equipo 1: el ECG portátil que va donde está el paciente.",
+      "background": "light",
+      "lightFrom": null,
+      "alt": "Fondo claro. 1. El ECG que llega a donde está tu paciente Electrocardiograma inalámbrico y portátil con envío por WiFi, listo para tu consulta externa o atención domiciliar. Foto oficial del registrador ECG con sus cables abajo a la derecha.",
+      "nodes": [
+        {
+          "id": "logo",
+          "parent": null,
+          "type": "BtlLogo",
+          "props": "{\"placement\": \"top-right\"}",
+          "text": null
+        },
+        {
+          "id": "cv",
+          "parent": null,
+          "type": "Curve",
+          "props": "{\"points\": [[-120, 1140], [250, 1105], [540, 1094], [830, 1105], [1200, 1140]], \"width\": 3, \"tone\": \"enterprise\", \"glow\": 0.15}",
+          "text": null
+        },
+        {
+          "id": "r1",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\": 280, \"left\": \"m\", \"width\": 700, \"gap\": 30}",
+          "text": null
+        },
+        {
+          "id": "h1",
+          "parent": "r1",
+          "type": "Headline",
+          "props": "{\"px\": 60, \"weight\": \"light\", \"as\": \"h2\"}",
+          "text": "**1. El ECG que llega**\na donde está tu paciente"
+        },
+        {
+          "id": "ru",
+          "parent": "r1",
+          "type": "Rule",
+          "props": "{\"orientation\": \"horizontal\", \"length\": 120, \"thickness\": 4, \"emphasis\": \"strong\"}",
+          "text": null
+        },
+        {
+          "id": "b1",
+          "parent": "r1",
+          "type": "Body",
+          "props": "{\"size\": \"m\", \"weight\": \"light\", \"maxWidth\": 640}",
+          "text": "Electrocardiograma inalámbrico y portátil con envío por WiFi, listo para tu consulta externa o atención domiciliar."
+        },
+        {
+          "id": "img",
+          "parent": null,
+          "type": "ProductImage",
+          "props": "{\"src\": \"data/products/flexi-ecg/images (9).jpeg\", \"alt\": \"Registrador ECG portátil con sus cables\", \"left\": 420, \"top\": 640, \"width\": 580, \"height\": 470, \"objectPosition\": \"center\", \"fade\": [\"top\", \"right\", \"bottom\"], \"fadeSize\": 70}",
+          "text": null
+        },
+        {
+          "id": "sw",
+          "parent": null,
+          "type": "SwipeCue",
+          "props": "{\"placement\": \"bottom-right\"}",
+          "text": "Desliza"
+        }
+      ]
+    },
+    {
+      "purpose": "Equipo 2: el monitoreo de presión arterial que no detiene la rutina del paciente.",
+      "background": "white",
+      "lightFrom": null,
+      "alt": "Fondo blanco con un 51 enorme en trazo fino. 2. Prevención cardiovascular exacta Monitoreo ambulatorio ultraligero, silencioso y con hasta 51 horas de registro. Datos clínicos confiables sin interrumpir la rutina de tus pacientes. Foto oficial del monitor con su manguito.",
+      "nodes": [
+        {
+          "id": "logo",
+          "parent": null,
+          "type": "BtlLogo",
+          "props": "{\"placement\": \"top-right\"}",
+          "text": null
+        },
+        {
+          "id": "cv",
+          "parent": null,
+          "type": "Curve",
+          "props": "{\"points\": [[-120, 1116], [250, 1151], [540, 1162], [830, 1151], [1200, 1116]], \"width\": 3, \"tone\": \"enterprise\", \"glow\": 0.15}",
+          "text": null
+        },
+        {
+          "id": "rn",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\": 250, \"left\": \"m\", \"width\": 420}",
+          "text": null
+        },
+        {
+          "id": "bn",
+          "parent": "rn",
+          "type": "BigNumber",
+          "props": "{\"value\": \"51\", \"size\": 340, \"weight\": \"thin\", \"tone\": \"accent\"}",
+          "text": null
+        },
+        {
+          "id": "img",
+          "parent": null,
+          "type": "ProductImage",
+          "props": "{\"src\": \"data/products/mapa/images (11).jpeg\", \"alt\": \"Monitor de presión arterial ambulatorio con su manguito\", \"left\": 540, \"top\": 290, \"width\": 446, \"height\": 420, \"fade\": [\"left\", \"right\", \"top\", \"bottom\"], \"fadeSize\": 90}",
+          "text": null
+        },
+        {
+          "id": "r1",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\": 760, \"right\": \"m\", \"gap\": 26}",
+          "text": null
+        },
+        {
+          "id": "h1",
+          "parent": "r1",
+          "type": "Headline",
+          "props": "{\"px\": 60, \"weight\": \"light\", \"as\": \"h2\"}",
+          "text": "**2. Prevención**\ncardiovascular exacta"
+        },
+        {
+          "id": "b1",
+          "parent": "r1",
+          "type": "Body",
+          "props": "{\"size\": \"m\", \"weight\": \"light\"}",
+          "text": "Monitoreo ambulatorio ultraligero, silencioso y con hasta 51 horas de registro. Datos clínicos confiables sin interrumpir la rutina de tus pacientes."
+        },
+        {
+          "id": "sw",
+          "parent": null,
+          "type": "SwipeCue",
+          "props": "{\"placement\": \"bottom-right\"}",
+          "text": "Desliza"
+        }
+      ]
+    },
+    {
+      "purpose": "Equipo 3: la espirometría que se resuelve en la misma consulta.",
+      "background": "light",
+      "lightFrom": null,
+      "alt": "Fondo claro. 3. Evaluación pulmonar inmediata Pruebas respiratorias ágiles con sensores de alta precisión y análisis automático. Resultados exactos desde la primera consulta. Foto oficial del espirómetro que sale por la izquierda.",
+      "nodes": [
+        {
+          "id": "logo",
+          "parent": null,
+          "type": "BtlLogo",
+          "props": "{\"placement\": \"top-right\"}",
+          "text": null
+        },
+        {
+          "id": "cv",
+          "parent": null,
+          "type": "Curve",
+          "props": "{\"points\": [[-120, 1140], [250, 1105], [540, 1094], [830, 1105], [1200, 1140]], \"width\": 3, \"tone\": \"enterprise\", \"glow\": 0.15}",
+          "text": null
+        },
+        {
+          "id": "r1",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\": 280, \"right\": \"m\", \"gap\": 26}",
+          "text": null
+        },
+        {
+          "id": "h1",
+          "parent": "r1",
+          "type": "Headline",
+          "props": "{\"px\": 60, \"weight\": \"light\", \"as\": \"h2\"}",
+          "text": "**3. Evaluación**\npulmonar inmediata"
+        },
+        {
+          "id": "b1",
+          "parent": "r1",
+          "type": "Body",
+          "props": "{\"size\": \"m\", \"weight\": \"light\"}",
+          "text": "Pruebas respiratorias ágiles con sensores de alta precisión y análisis automático. Resultados exactos desde la primera consulta."
+        },
+        {
+          "id": "img",
+          "parent": null,
+          "type": "ProductImage",
+          "props": "{\"src\": \"data/products/spirometry/-1310576001.jpg\", \"alt\": \"Espirómetro sobre su soporte\", \"left\": -40, \"top\": 580, \"width\": 580, \"height\": 540, \"objectPosition\": \"center\"}",
+          "text": null
+        },
+        {
+          "id": "sw",
+          "parent": null,
+          "type": "SwipeCue",
+          "props": "{\"placement\": \"bottom-right\"}",
+          "text": "Desliza"
+        }
+      ]
+    },
+    {
+      "purpose": "Ventajas para la clínica y CTA.",
+      "background": "enterprise",
+      "lightFrom": "top-left",
+      "alt": "Fondo azul BTL. Eleva la capacidad diagnóstica de tu clínica Atención integral: Sin derivar pacientes. Flujo digital ágil: Y resultados inmediatos. Tecnología europea: Que respalda tu prestigio médico. Solicita tu demo.",
+      "nodes": [
+        {
+          "id": "logo",
+          "parent": null,
+          "type": "BtlLogo",
+          "props": "{\"placement\": \"top-right\"}",
+          "text": null
+        },
+        {
+          "id": "cv",
+          "parent": null,
+          "type": "Curve",
+          "props": "{\"points\": [[-120, 1116], [180, 1145], [420, 1420]], \"width\": 3, \"tone\": \"sky\", \"glow\": 0.3}",
+          "text": null
+        },
+        {
+          "id": "r1",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\": 280, \"right\": \"m\", \"gap\": 56}",
+          "text": null
+        },
+        {
+          "id": "h1",
+          "parent": "r1",
+          "type": "Headline",
+          "props": "{\"px\": 66, \"weight\": \"light\", \"as\": \"h2\"}",
+          "text": "**Eleva la capacidad**\ndiagnóstica de tu clínica"
+        },
+        {
+          "id": "lst",
+          "parent": "r1",
+          "type": "Stack",
+          "props": "{\"direction\": \"column\", \"gap\": 34}",
+          "text": null
+        },
+        {
+          "id": "pt1",
+          "parent": "lst",
+          "type": "Stack",
+          "props": "{\"direction\": \"row\", \"gap\": 28, \"crossAlign\": \"start\"}",
+          "text": null
+        },
+        {
+          "id": "nu1",
+          "parent": "pt1",
+          "type": "Body",
+          "props": "{\"px\": 44, \"weight\": \"thin\", \"tone\": \"accent\"}",
+          "text": "01"
+        },
+        {
+          "id": "pc1",
+          "parent": "pt1",
+          "type": "Stack",
+          "props": "{\"direction\": \"column\", \"gap\": 4}",
+          "text": null
+        },
+        {
+          "id": "pa1",
+          "parent": "pc1",
+          "type": "Body",
+          "props": "{\"size\": \"l\", \"weight\": \"semibold\", \"tone\": \"strong\"}",
+          "text": "Atención integral"
+        },
+        {
+          "id": "pb1",
+          "parent": "pc1",
+          "type": "Body",
+          "props": "{\"size\": \"m\", \"weight\": \"light\"}",
+          "text": "Sin derivar pacientes."
+        },
+        {
+          "id": "pt2",
+          "parent": "lst",
+          "type": "Stack",
+          "props": "{\"direction\": \"row\", \"gap\": 28, \"crossAlign\": \"start\"}",
+          "text": null
+        },
+        {
+          "id": "nu2",
+          "parent": "pt2",
+          "type": "Body",
+          "props": "{\"px\": 44, \"weight\": \"thin\", \"tone\": \"accent\"}",
+          "text": "02"
+        },
+        {
+          "id": "pc2",
+          "parent": "pt2",
+          "type": "Stack",
+          "props": "{\"direction\": \"column\", \"gap\": 4}",
+          "text": null
+        },
+        {
+          "id": "pa2",
+          "parent": "pc2",
+          "type": "Body",
+          "props": "{\"size\": \"l\", \"weight\": \"semibold\", \"tone\": \"strong\"}",
+          "text": "Flujo digital ágil"
+        },
+        {
+          "id": "pb2",
+          "parent": "pc2",
+          "type": "Body",
+          "props": "{\"size\": \"m\", \"weight\": \"light\"}",
+          "text": "Y resultados inmediatos."
+        },
+        {
+          "id": "pt3",
+          "parent": "lst",
+          "type": "Stack",
+          "props": "{\"direction\": \"row\", \"gap\": 28, \"crossAlign\": \"start\"}",
+          "text": null
+        },
+        {
+          "id": "nu3",
+          "parent": "pt3",
+          "type": "Body",
+          "props": "{\"px\": 44, \"weight\": \"thin\", \"tone\": \"accent\"}",
+          "text": "03"
+        },
+        {
+          "id": "pc3",
+          "parent": "pt3",
+          "type": "Stack",
+          "props": "{\"direction\": \"column\", \"gap\": 4}",
+          "text": null
+        },
+        {
+          "id": "pa3",
+          "parent": "pc3",
+          "type": "Body",
+          "props": "{\"size\": \"l\", \"weight\": \"semibold\", \"tone\": \"strong\"}",
+          "text": "Tecnología europea"
+        },
+        {
+          "id": "pb3",
+          "parent": "pc3",
+          "type": "Body",
+          "props": "{\"size\": \"m\", \"weight\": \"light\"}",
+          "text": "Que respalda tu prestigio médico."
+        },
+        {
+          "id": "rc",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"left\": 540, \"bottom\": \"m\", \"width\": 446}",
+          "text": null
+        },
+        {
+          "id": "cta",
+          "parent": "rc",
+          "type": "CtaBlock",
+          "props": "{\"title\": \"Solicita tu demo\", \"detail\": \"\", \"signature\": \"\", \"variant\": \"stacked\", \"size\": 60}",
+          "text": null
+        }
+      ]
+    }
+  ],
+  "caption": "En el Día Internacional de la Cobertura Sanitaria Universal, pensemos en algo concreto: cuántos estudios podrías resolver sin enviar a tu paciente a otro lugar.\n\nBTL Flexi ECG, BTL MAPA y BTL Spirometry llevan a tu consulta el electrocardiograma portátil e inalámbrico, el monitoreo ambulatorio de presión arterial de hasta 51 horas y la espirometría con interpretación automática.\n\n¿Quieres verlos en tu clínica? Escríbenos \"DEMO\" por mensaje directo y coordinamos tu demostración con BTL El Salvador.\n\n#CoberturaSanitariaUniversal #Cardiología #Espirometría #ClínicasElSalvador #BTLElSalvador",
+  "sources": [
+    "data/web/flexi-ecg.md",
+    "data/web/mapa.md",
+    "data/web/spirometry.md",
+    "knowledge/brand-guidelines/btl-corporate-identity.md",
+    "data/illustrations/pulmones-con-el-arbol-bronquial-y-los-alveolos-iluminados-co.json"
+  ],
+  "claims": [
+    {
+      "claim": "Electrocardiograma inalámbrico y portátil con envío por WiFi",
+      "location": "diapositiva 2",
+      "source": "data/web/flexi-ecg.md · \"El ECG inalámbrico y más pequeño\", \"Your Portable ECG Machine\", \"Flexible WiFi connectivity\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "listo para tu consulta externa o atención domiciliar",
+      "location": "diapositiva 2",
+      "source": "data/web/flexi-ecg.md · \"easy use in the clinic or during home visits\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "Prevención cardiovascular exacta",
+      "location": "diapositiva 3",
+      "source": "Sin fuente en el encargo (la página oficial no habla de prevención ni de exactitud)",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "Monitoreo ambulatorio ultraligero, silencioso",
+      "location": "diapositiva 3",
+      "source": "data/web/mapa.md · \"registrador ligero\", \"funcionamiento muy silencioso, su bajo peso\" (\"ultra\" no figura)",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "hasta 51 horas de registro",
+      "location": "diapositiva 3",
+      "source": "data/web/mapa.md · \"hasta 51 horas de tiempo de registro\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "Datos clínicos confiables",
+      "location": "diapositiva 3",
+      "source": "data/web/mapa.md · \"garantizan resultados clínicos fiables que cumplen con … BHS, AAMI e IEC\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "sin interrumpir la rutina de tus pacientes",
+      "location": "diapositiva 3",
+      "source": "data/web/mapa.md · \"permiten a sus pacientes realizar todas sus actividades diarias casi sin limitaciones\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "sensores de alta precisión",
+      "location": "diapositiva 4",
+      "source": "data/web/spirometry.md · \"accurate results\", \"reusable sensors\" (\"alta precisión\" no figura)",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "análisis automático",
+      "location": "diapositiva 4",
+      "source": "data/web/spirometry.md · \"Interpretación automática\", \"Evaluación automática\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "Resultados exactos desde la primera consulta",
+      "location": "diapositiva 4",
+      "source": "Sin fuente en el encargo",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "Atención integral sin derivar pacientes",
+      "location": "diapositiva 5",
+      "source": "Ventaja operativa deducida de los tres equipos (data/web/flexi-ecg.md, mapa.md, spirometry.md); no figura así en las fuentes",
+      "approval": "general_statement"
+    },
+    {
+      "claim": "Flujo digital ágil y resultados inmediatos",
+      "location": "diapositiva 5",
+      "source": "data/web/flexi-ecg.md · \"secure, paperless workflow\", \"ECG results immediately available\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "Tecnología europea",
+      "location": "diapositiva 5",
+      "source": "Sin fuente en el encargo",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "electrocardiograma portátil e inalámbrico",
+      "location": "caption",
+      "source": "data/web/flexi-ecg.md · \"El ECG inalámbrico y más pequeño\", \"Your Portable ECG Machine\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "monitoreo ambulatorio de presión arterial de hasta 51 horas",
+      "location": "caption",
+      "source": "data/web/mapa.md · \"hasta 51 horas de tiempo de registro\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "espirometría con interpretación automática",
+      "location": "caption",
+      "source": "data/web/spirometry.md · \"Interpretación automática\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "51 (numeral de la diapositiva 3, propuesta A)",
+      "location": "slide 3",
+      "source": "data/web/mapa.md · \"hasta 51 horas de tiempo de registro\"",
+      "approval": "manufacturer_description"
+    }
+  ],
+  "direction_id": "editorial-minimalista"
+}

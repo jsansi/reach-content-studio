@@ -1,0 +1,140 @@
+{
+  "slides": [
+    {
+      "slide": 1,
+      "role": "hook",
+      "headline": "Tu paciente no\ndebería salir de\ntu consulta\npara un estudio.",
+      "support": "Hay otra forma de atenderlo.",
+      "points": [],
+      "claims": []
+    },
+    {
+      "slide": 2,
+      "role": "equipo",
+      "headline": "1. El ECG que llega a donde está tu paciente",
+      "support": "Electrocardiograma inalámbrico y portátil con envío por WiFi, listo para tu consulta externa o atención domiciliar.",
+      "points": [],
+      "claims": [
+        {
+          "claim": "Electrocardiograma inalámbrico y portátil con envío por WiFi",
+          "location": "diapositiva 2",
+          "source": "data/web/flexi-ecg.md · \"El ECG inalámbrico y más pequeño\", \"Your Portable ECG Machine\", \"Flexible WiFi connectivity\"",
+          "approval": "manufacturer_description"
+        },
+        {
+          "claim": "listo para tu consulta externa o atención domiciliar",
+          "location": "diapositiva 2",
+          "source": "data/web/flexi-ecg.md · \"easy use in the clinic or during home visits\"",
+          "approval": "manufacturer_description"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "role": "equipo",
+      "headline": "2. Prevención cardiovascular exacta",
+      "support": "Monitoreo ambulatorio ultraligero, silencioso y con hasta 51 horas de registro. Datos clínicos confiables sin interrumpir la rutina de tus pacientes.",
+      "points": [],
+      "claims": [
+        {
+          "claim": "Prevención cardiovascular exacta",
+          "location": "diapositiva 3",
+          "source": "Sin fuente en el encargo (la página oficial no habla de prevención ni de exactitud)",
+          "approval": "manufacturer_description"
+        },
+        {
+          "claim": "Monitoreo ambulatorio ultraligero, silencioso",
+          "location": "diapositiva 3",
+          "source": "data/web/mapa.md · \"registrador ligero\", \"funcionamiento muy silencioso, su bajo peso\" (\"ultra\" no figura)",
+          "approval": "manufacturer_description"
+        },
+        {
+          "claim": "hasta 51 horas de registro",
+          "location": "diapositiva 3",
+          "source": "data/web/mapa.md · \"hasta 51 horas de tiempo de registro\"",
+          "approval": "manufacturer_description"
+        },
+        {
+          "claim": "Datos clínicos confiables",
+          "location": "diapositiva 3",
+          "source": "data/web/mapa.md · \"garantizan resultados clínicos fiables que cumplen con … BHS, AAMI e IEC\"",
+          "approval": "manufacturer_description"
+        },
+        {
+          "claim": "sin interrumpir la rutina de tus pacientes",
+          "location": "diapositiva 3",
+          "source": "data/web/mapa.md · \"permiten a sus pacientes realizar todas sus actividades diarias casi sin limitaciones\"",
+          "approval": "manufacturer_description"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "role": "equipo",
+      "headline": "3. Evaluación pulmonar inmediata",
+      "support": "Pruebas respiratorias ágiles con sensores de alta precisión y análisis automático. Resultados exactos desde la primera consulta.",
+      "points": [],
+      "claims": [
+        {
+          "claim": "sensores de alta precisión",
+          "location": "diapositiva 4",
+          "source": "data/web/spirometry.md · \"accurate results\", \"reusable sensors\" (\"alta precisión\" no figura)",
+          "approval": "manufacturer_description"
+        },
+        {
+          "claim": "análisis automático",
+          "location": "diapositiva 4",
+          "source": "data/web/spirometry.md · \"Interpretación automática\", \"Evaluación automática\"",
+          "approval": "manufacturer_description"
+        },
+        {
+          "claim": "Resultados exactos desde la primera consulta",
+          "location": "diapositiva 4",
+          "source": "Sin fuente en el encargo",
+          "approval": "manufacturer_description"
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "role": "ventajas",
+      "headline": "Eleva la capacidad diagnóstica de tu clínica",
+      "support": null,
+      "points": [
+        {
+          "title": "Atención integral",
+          "text": "Sin derivar pacientes."
+        },
+        {
+          "title": "Flujo digital ágil",
+          "text": "Y resultados inmediatos."
+        },
+        {
+          "title": "Tecnología europea",
+          "text": "Que respalda tu prestigio médico."
+        }
+      ],
+      "claims": [
+        {
+          "claim": "Atención integral sin derivar pacientes",
+          "location": "diapositiva 5",
+          "source": "Ventaja operativa deducida de los tres equipos (data/web/flexi-ecg.md, mapa.md, spirometry.md); no figura así en las fuentes",
+          "approval": "general_statement"
+        },
+        {
+          "claim": "Flujo digital ágil y resultados inmediatos",
+          "location": "diapositiva 5",
+          "source": "data/web/flexi-ecg.md · \"secure, paperless workflow\", \"ECG results immediately available\"",
+          "approval": "manufacturer_description"
+        },
+        {
+          "claim": "Tecnología europea",
+          "location": "diapositiva 5",
+          "source": "Sin fuente en el encargo",
+          "approval": "manufacturer_description"
+        }
+      ]
+    }
+  ],
+  "approved_at": "2026-12-10T17:04:57.366Z"
+}

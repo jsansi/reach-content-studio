@@ -234,6 +234,15 @@ Schema in `shared/schema.ts`, documentation for the model in `prompts/system/car
 every layout in `content/layout-gallery.json` → `npm run render -- content/layout-gallery.json`
 (`output/layout-gallery/`). Adding a layout means updating all four plus `EditTexts.tsx` and the tests.
 
+## General Claude Code plugins/skills
+
+Jaime has general-purpose plugins installed (design: Taste, Impeccable, UI UX Pro Max, frontend-design; writing:
+Humanizer, marketing-skills; video: HyperFrames). In this repo they never override the rules above:
+`design-system/btl`, BTL Corporate Identity, the editorial/claim rules, the fixed carousel structure and approved
+texts win. Never restyle carousels with a general design skill, never rewrite approved copy with Humanizer or
+copy-editing, and never touch `studio/` POC output. Impeccable and Taste are disabled here locally
+(`.claude/settings.local.json`) because their automatic hooks check every edit.
+
 ## Known limitations
 
 See `docs/PROGRESS.md` → Pending / limitations. Main ones: text inside images isn't validated; 8 icons (Material Symbols Sharp 100, `public/assets/icons`, mirrored in `design-system/btl/src/context.ts` and `catalog.mjs`); no product data for BTL Estética in the

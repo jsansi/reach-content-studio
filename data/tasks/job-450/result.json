@@ -1,0 +1,286 @@
+{
+  "angle": "La cobertura sanitaria universal también se construye desde la consulta: equipos portátiles y digitales que acercan el diagnóstico cardíaco, de presión arterial y pulmonar al paciente, sin derivarlo.",
+  "slides": [
+    {
+      "slide": 1,
+      "options": [
+        {
+          "headline": "Que la distancia\na un hospital\nno limite tu\nalcance diagnóstico.",
+          "support": "Tecnología de alta precisión para llevar tu práctica médica a más pacientes.",
+          "points": [],
+          "rationale": "Texto de Jaime tal cual (solo saltos de línea): une la fecha con el alcance diagnóstico de la consulta, que las diapositivas 2–4 resuelven.",
+          "claims": [
+            { "claim": "Tecnología de alta precisión", "location": "diapositiva 1", "source": "data/web/mapa.md · \"Fácil, rápida y precisa\"; data/web/spirometry.md · \"accurate results\" (\"alta\" no figura en las fuentes)", "approval": "manufacturer_description" }
+          ]
+        },
+        {
+          "headline": "Que la distancia\nno limite tu\nalcance diagnóstico.",
+          "support": "Tecnología portátil y digital para llevar tu práctica médica a más pacientes.",
+          "points": [],
+          "rationale": "Gancho de Jaime más corto, con un subtítulo que evita \"alta precisión\" (sin respaldo literal) y usa lo que sí dicen las fuentes.",
+          "claims": [
+            { "claim": "Tecnología portátil y digital", "location": "diapositiva 1", "source": "data/web/flexi-ecg.md · \"Your Portable ECG Machine\", \"solución completamente digital\"", "approval": "manufacturer_description" }
+          ]
+        },
+        {
+          "headline": "¿Cuántos pacientes\nderivas solo\npor un estudio?",
+          "support": "La cobertura también empieza en tu consulta.",
+          "points": [],
+          "rationale": "Pregunta incómoda de la práctica diaria; las diapositivas 2–4 muestran los estudios que la clínica puede hacer sin derivar.",
+          "claims": []
+        },
+        {
+          "headline": "El estudio que\nfalta no debería\nestar a horas\nde distancia.",
+          "support": "¿Y si lo haces tú?",
+          "points": [],
+          "rationale": "Lleva la distancia (tema del día) a una tensión concreta del médico; el equipo responde en la diapositiva 2.",
+          "claims": []
+        },
+        {
+          "headline": "La salud universal\nempieza en\nconsultas\ncomo la tuya.",
+          "support": "Desliza y mira cómo ampliarla.",
+          "points": [],
+          "rationale": "Giro sobre la fecha que pone al profesional como protagonista; tono inspirador pedido en el brief.",
+          "claims": [
+            { "claim": "La salud universal empieza en consultas como la tuya", "location": "diapositiva 1", "source": "Afirmación general sobre la fecha (Día Internacional de la Cobertura Sanitaria Universal)", "approval": "general_statement" }
+          ]
+        },
+        {
+          "headline": "Tu paciente no\ndebería salir de\ntu consulta\npara un estudio.",
+          "support": "Hay otra forma de atenderlo.",
+          "points": [],
+          "rationale": "Mirada del paciente que llega a la clínica; abre la brecha que cierran los tres equipos.",
+          "claims": []
+        },
+        {
+          "headline": "Tres estudios.\nUna sola\nconsulta.",
+          "support": "¿Qué cabe hoy en la tuya?",
+          "points": [],
+          "rationale": "Anticipa la estructura (corazón, presión, pulmón) sin nombrar equipos; la curiosidad se resuelve deslizando.",
+          "claims": []
+        },
+        {
+          "headline": "Cobertura no es\nsolo llegar.\nEs poder\ndiagnosticar.",
+          "support": "Mira qué puedes sumar a tu práctica.",
+          "points": [],
+          "rationale": "Redefine la cobertura desde la capacidad diagnóstica, que es la ventaja para la clínica en la diapositiva 5.",
+          "claims": [
+            { "claim": "Cobertura no es solo llegar. Es poder diagnosticar.", "location": "diapositiva 1", "source": "Afirmación general sobre la fecha", "approval": "general_statement" }
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "options": [
+        {
+          "headline": "1. Diagnóstico cardíaco sin límites",
+          "support": "Electrocardiograma de 12 canales, inalámbrico y portátil con envío por WiFi. Precisión hospitalaria lista para tu consulta externa o atención domiciliar.",
+          "points": [],
+          "rationale": "Texto de Jaime tal cual: primer equipo (ECG) que responde a la distancia del gancho con la atención domiciliar.",
+          "claims": [
+            { "claim": "Electrocardiograma de 12 canales", "location": "diapositiva 2", "source": "data/web/flexi-ecg.md · btlnet.es \"Las 12 derivaciones en un solo lugar\" (se refiere a los mapas ST de BTL CardioPoint, no a \"12 canales\" del registrador)", "approval": "manufacturer_description" },
+            { "claim": "inalámbrico y portátil con envío por WiFi", "location": "diapositiva 2", "source": "data/web/flexi-ecg.md · \"El ECG inalámbrico y más pequeño\", \"Your Portable ECG Machine\", \"Flexible WiFi connectivity\"", "approval": "manufacturer_description" },
+            { "claim": "Precisión hospitalaria", "location": "diapositiva 2", "source": "Sin fuente en el encargo", "approval": "manufacturer_description" },
+            { "claim": "lista para tu consulta externa o atención domiciliar", "location": "diapositiva 2", "source": "data/web/flexi-ecg.md · \"easy use in the clinic or during home visits\"", "approval": "manufacturer_description" }
+          ]
+        },
+        {
+          "headline": "1. El ECG que llega a donde está tu paciente",
+          "support": "Electrocardiograma inalámbrico y portátil con envío por WiFi, listo para tu consulta externa o atención domiciliar.",
+          "points": [],
+          "rationale": "Versión del texto de Jaime solo con lo que respaldan las fuentes (sin \"12 canales\" ni \"precisión hospitalaria\").",
+          "claims": [
+            { "claim": "Electrocardiograma inalámbrico y portátil con envío por WiFi", "location": "diapositiva 2", "source": "data/web/flexi-ecg.md · \"El ECG inalámbrico y más pequeño\", \"Your Portable ECG Machine\", \"Flexible WiFi connectivity\"", "approval": "manufacturer_description" },
+            { "claim": "listo para tu consulta externa o atención domiciliar", "location": "diapositiva 2", "source": "data/web/flexi-ecg.md · \"easy use in the clinic or during home visits\"", "approval": "manufacturer_description" }
+          ]
+        },
+        {
+          "headline": "1. El ECG va a la visita",
+          "support": "Tan compacto que lo llevas a domicilio, y el informe digital queda listo al terminar el registro.",
+          "points": [],
+          "rationale": "Imagen concreta de la cobertura: el estudio viaja con el médico; enlaza con \"atención fuera de la clínica\".",
+          "claims": [
+            { "claim": "Tan compacto que lo llevas a domicilio", "location": "diapositiva 2", "source": "data/web/flexi-ecg.md · \"Its compact size allows easy use in the clinic or during home visits\"", "approval": "manufacturer_description" },
+            { "claim": "el informe digital queda listo al terminar el registro", "location": "diapositiva 2", "source": "data/web/flexi-ecg.md · \"generate a complete digital ECG report immediately after recording\"", "approval": "manufacturer_description" }
+          ]
+        },
+        {
+          "headline": "1. Un ECG para toda la clínica",
+          "support": "Se conecta al WiFi y se comparte entre consultorios. Los informes se imprimen en tu impresora de oficina.",
+          "points": [],
+          "rationale": "Ángulo operativo: un equipo que sirve a todo el equipo médico y reduce gastos de papel térmico.",
+          "claims": [
+            { "claim": "Se conecta al WiFi y se comparte entre consultorios", "location": "diapositiva 2", "source": "data/web/flexi-ecg.md · \"works as a shared device across your clinic … moving easily between examination rooms\"", "approval": "manufacturer_description" },
+            { "claim": "Los informes se imprimen en tu impresora de oficina", "location": "diapositiva 2", "source": "data/web/flexi-ecg.md · \"print reports on standard office printers\"", "approval": "manufacturer_description" }
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "options": [
+        {
+          "headline": "2. Prevención cardiovascular exacta",
+          "support": "Monitoreo ambulatorio ultraligero, silencioso y con hasta 51 horas de registro. Datos clínicos confiables sin interrumpir la rutina de tus pacientes.",
+          "points": [],
+          "rationale": "Texto de Jaime tal cual: segundo estudio (presión arterial ambulatoria) que el paciente hace sin dejar su rutina.",
+          "claims": [
+            { "claim": "Prevención cardiovascular exacta", "location": "diapositiva 3", "source": "Sin fuente en el encargo (la página oficial no habla de prevención ni de exactitud)", "approval": "manufacturer_description" },
+            { "claim": "Monitoreo ambulatorio ultraligero, silencioso", "location": "diapositiva 3", "source": "data/web/mapa.md · \"registrador ligero\", \"funcionamiento muy silencioso, su bajo peso\" (\"ultra\" no figura)", "approval": "manufacturer_description" },
+            { "claim": "hasta 51 horas de registro", "location": "diapositiva 3", "source": "data/web/mapa.md · \"hasta 51 horas de tiempo de registro\"", "approval": "manufacturer_description" },
+            { "claim": "Datos clínicos confiables", "location": "diapositiva 3", "source": "data/web/mapa.md · \"garantizan resultados clínicos fiables que cumplen con … BHS, AAMI e IEC\"", "approval": "manufacturer_description" },
+            { "claim": "sin interrumpir la rutina de tus pacientes", "location": "diapositiva 3", "source": "data/web/mapa.md · \"permiten a sus pacientes realizar todas sus actividades diarias casi sin limitaciones\"", "approval": "manufacturer_description" }
+          ]
+        },
+        {
+          "headline": "2. La presión arterial, en la vida real",
+          "support": "Monitoreo ambulatorio ligero y silencioso, con hasta 51 horas de registro y casi sin limitar la rutina de tus pacientes.",
+          "points": [],
+          "rationale": "Versión del texto de Jaime solo con lo que respaldan las fuentes (sin \"exacta\" ni \"ultraligero\").",
+          "claims": [
+            { "claim": "Monitoreo ambulatorio ligero y silencioso", "location": "diapositiva 3", "source": "data/web/mapa.md · \"registrador ligero\", \"funcionamiento muy silencioso\"", "approval": "manufacturer_description" },
+            { "claim": "hasta 51 horas de registro", "location": "diapositiva 3", "source": "data/web/mapa.md · \"hasta 51 horas de tiempo de registro\"", "approval": "manufacturer_description" },
+            { "claim": "casi sin limitar la rutina de tus pacientes", "location": "diapositiva 3", "source": "data/web/mapa.md · \"realizar todas sus actividades diarias casi sin limitaciones\"", "approval": "manufacturer_description" }
+          ]
+        },
+        {
+          "headline": "2. Más allá de la bata blanca",
+          "support": "Registros de hasta 51 horas para que el síndrome de bata blanca no afecte a todas las mediciones.",
+          "points": [],
+          "rationale": "Tensión que todo médico reconoce; la medición fuera de la consulta amplía lo que ve la clínica.",
+          "claims": [
+            { "claim": "Registros de hasta 51 horas para que el síndrome de bata blanca no afecte a todas las mediciones", "location": "diapositiva 3", "source": "data/web/mapa.md · \"puede medir hasta 51 horas para garantizar … que el síndrome de bata blanca no afecte a todas las mediciones\"", "approval": "manufacturer_description" }
+          ]
+        },
+        {
+          "headline": "2. Un estudio que se adapta al día del paciente",
+          "support": "Programable sin PC, con modos de medición de día, noche y mañana, y validación de la BHS y la AAMI.",
+          "points": [],
+          "rationale": "Ángulo de flexibilidad de protocolo para el profesional; mantiene el foco en la práctica, no en la técnica.",
+          "claims": [
+            { "claim": "Programable sin PC", "location": "diapositiva 3", "source": "data/web/mapa.md · \"Programable sin PC\"", "approval": "manufacturer_description" },
+            { "claim": "modos de medición de día, noche y mañana", "location": "diapositiva 3", "source": "data/web/mapa.md · \"Diversos modos de medición (día, noche, mañana,...)\"", "approval": "manufacturer_description" },
+            { "claim": "validación de la BHS y la AAMI", "location": "diapositiva 3", "source": "data/web/mapa.md · \"Validación de la BHS y la AAMI\"", "approval": "manufacturer_description" }
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "options": [
+        {
+          "headline": "3. Evaluación pulmonar inmediata",
+          "support": "Pruebas respiratorias ágiles con sensores de alta precisión y análisis automático. Resultados exactos desde la primera consulta.",
+          "points": [],
+          "rationale": "Texto de Jaime tal cual: tercer estudio (función pulmonar) que completa la capacidad diagnóstica de la clínica.",
+          "claims": [
+            { "claim": "sensores de alta precisión", "location": "diapositiva 4", "source": "data/web/spirometry.md · \"accurate results\", \"reusable sensors\" (\"alta precisión\" no figura)", "approval": "manufacturer_description" },
+            { "claim": "análisis automático", "location": "diapositiva 4", "source": "data/web/spirometry.md · \"Interpretación automática\", \"Evaluación automática\"", "approval": "manufacturer_description" },
+            { "claim": "Resultados exactos desde la primera consulta", "location": "diapositiva 4", "source": "Sin fuente en el encargo", "approval": "manufacturer_description" }
+          ]
+        },
+        {
+          "headline": "3. La espirometría, en tu propia consulta",
+          "support": "Pruebas respiratorias ágiles con interpretación automática, listas para hacerse en tu consultorio.",
+          "points": [],
+          "rationale": "Versión del texto de Jaime solo con lo que respaldan las fuentes (sin \"alta precisión\" ni \"resultados exactos\").",
+          "claims": [
+            { "claim": "interpretación automática", "location": "diapositiva 4", "source": "data/web/spirometry.md · \"Interpretación automática\"", "approval": "manufacturer_description" },
+            { "claim": "listas para hacerse en tu consultorio", "location": "diapositiva 4", "source": "data/web/spirometry.md · \"ideal choice for clinics, hospitals, and occupational health providers\"", "approval": "manufacturer_description" }
+          ]
+        },
+        {
+          "headline": "3. Un espirómetro para todos tus pacientes",
+          "support": "Interpreta cada prueba según edad, género y grupo étnico, con normas predictivas internacionales.",
+          "points": [],
+          "rationale": "Conecta con lo universal del día: el mismo equipo sirve a cualquier paciente que llega a la consulta.",
+          "claims": [
+            { "claim": "Interpreta cada prueba según edad, género y grupo étnico", "location": "diapositiva 4", "source": "data/web/spirometry.md · \"evalúa de manera instantánea a cada paciente según su edad, género y grupo étnico\"", "approval": "manufacturer_description" },
+            { "claim": "normas predictivas internacionales", "location": "diapositiva 4", "source": "data/web/spirometry.md · \"globally-renowned guidelines such as ATS, BTS, GOLD, and Enright\"", "approval": "manufacturer_description" }
+          ]
+        },
+        {
+          "headline": "3. Menos desechables, más estudios",
+          "support": "Sensores y boquillas reutilizables que reducen los costos de cada prueba a largo plazo.",
+          "points": [],
+          "rationale": "Ventaja económica que hace sostenible ofrecer el estudio a más pacientes; prepara la diapositiva 5.",
+          "claims": [
+            { "claim": "Sensores y boquillas reutilizables que reducen los costos a largo plazo", "location": "diapositiva 4", "source": "data/web/spirometry.md · \"reusable sensors and mouthpieces, significantly reducing long-term expenses\"", "approval": "manufacturer_description" }
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "options": [
+        {
+          "headline": "Eleva la capacidad diagnóstica de tu clínica",
+          "support": null,
+          "points": [
+            { "title": "Atención integral", "text": "Sin derivar pacientes." },
+            { "title": "Flujo digital ágil", "text": "Y resultados inmediatos." },
+            { "title": "Tecnología europea", "text": "Que respalda tu prestigio médico." }
+          ],
+          "rationale": "Texto de Jaime: cada viñeta se partió en título y texto porque el formato pide {título ≤ 30, texto ≤ 70}; el CTA \"Solicita tu demo\" se añade solo.",
+          "claims": [
+            { "claim": "Atención integral sin derivar pacientes", "location": "diapositiva 5", "source": "Ventaja operativa deducida de los tres equipos (data/web/flexi-ecg.md, mapa.md, spirometry.md); no figura así en las fuentes", "approval": "general_statement" },
+            { "claim": "Flujo digital ágil y resultados inmediatos", "location": "diapositiva 5", "source": "data/web/flexi-ecg.md · \"secure, paperless workflow\", \"ECG results immediately available\"", "approval": "manufacturer_description" },
+            { "claim": "Tecnología europea", "location": "diapositiva 5", "source": "Sin fuente en el encargo", "approval": "manufacturer_description" }
+          ]
+        },
+        {
+          "headline": "Amplía lo que tu clínica puede diagnosticar",
+          "support": null,
+          "points": [
+            { "title": "Menos derivaciones", "text": "ECG, presión arterial y función pulmonar en tu consulta." },
+            { "title": "Todo en una plataforma", "text": "Integra tus estudios y reduce el papeleo a cero." },
+            { "title": "Atención a domicilio", "text": "El ECG portátil te acompaña a donde está el paciente." }
+          ],
+          "rationale": "Cierre que resume los tres equipos y devuelve la idea de alcance del gancho.",
+          "claims": [
+            { "claim": "ECG, presión arterial y función pulmonar en tu consulta", "location": "diapositiva 5", "source": "data/web/flexi-ecg.md, mapa.md, spirometry.md (equipos seleccionados)", "approval": "manufacturer_description" },
+            { "claim": "Integra tus estudios y reduce el papeleo a cero", "location": "diapositiva 5", "source": "data/web/mapa.md · \"Integre ECG, prueba de esfuerzo, CPET, Holter, ABPM y espirometría en una sola plataforma … reduzca a cero el uso de papel\" (BTL CardioPoint)", "approval": "manufacturer_description" },
+            { "claim": "El ECG portátil te acompaña a donde está el paciente", "location": "diapositiva 5", "source": "data/web/flexi-ecg.md · \"during home visits\", \"wherever the patient is\"", "approval": "manufacturer_description" }
+          ]
+        },
+        {
+          "headline": "Tu consulta, con más alcance",
+          "support": null,
+          "points": [
+            { "title": "Nueva línea de servicio", "text": "Suma estudios cardiológicos y respiratorios a tu oferta." },
+            { "title": "Costos bajo control", "text": "Informes en impresora de oficina y sensores reutilizables." },
+            { "title": "Datos respaldados", "text": "Los ECG se guardan y respaldan al instante." }
+          ],
+          "rationale": "Ángulo de negocio: nuevos servicios con costos contenidos; conecta con el \"alcance diagnóstico\" del gancho.",
+          "claims": [
+            { "claim": "Informes en impresora de oficina y sensores reutilizables", "location": "diapositiva 5", "source": "data/web/flexi-ecg.md · \"print reports on standard office printers\"; data/web/spirometry.md · \"reusable sensors and mouthpieces\"", "approval": "manufacturer_description" },
+            { "claim": "Los ECG se guardan y respaldan al instante", "location": "diapositiva 5", "source": "data/web/flexi-ecg.md · \"patient ECG examinations are instantly saved and backed up\"", "approval": "manufacturer_description" }
+          ]
+        },
+        {
+          "headline": "Que el diagnóstico llegue más lejos",
+          "support": null,
+          "points": [
+            { "title": "Pacientes que se quedan", "text": "Resuelve más estudios sin enviarlos a otro centro." },
+            { "title": "Seguimiento en el tiempo", "text": "Compara estudios actuales y anteriores lado a lado." },
+            { "title": "Un ECG compartido", "text": "Disponible en cualquier consultorio de tu clínica." }
+          ],
+          "rationale": "Cierre inspirador ligado a la fecha y a la continuidad de la atención del paciente en la misma clínica.",
+          "claims": [
+            { "claim": "Compara estudios actuales y anteriores lado a lado", "location": "diapositiva 5", "source": "data/web/flexi-ecg.md · \"ECG Comparison … current and historical ECGs side by side\"; data/web/spirometry.md · \"Spirometry Trends Comparison\"", "approval": "manufacturer_description" },
+            { "claim": "Disponible en cualquier consultorio de tu clínica", "location": "diapositiva 5", "source": "data/web/flexi-ecg.md · \"works as a shared device across your clinic\"", "approval": "manufacturer_description" }
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "La opción 1 de cada diapositiva es el texto de Jaime tal cual. Algunas frases no tienen respaldo en las fuentes oficiales del encargo: \"precisión hospitalaria\" y \"12 canales\" (diapositiva 2; la web habla de 12 derivaciones en los mapas ST de CardioPoint), \"prevención cardiovascular exacta\" y \"ultraligero\" (diapositiva 3; la web dice \"ligero\"), \"sensores de alta precisión\" y \"resultados exactos desde la primera consulta\" (diapositiva 4) y \"tecnología europea\" (diapositiva 5). Confírmalas con BTL o elige la opción 2, que las quita.",
+    "Diapositiva 5: el formato pide cada ventaja como título (≤ 30 caracteres) + texto (≤ 70), así que las viñetas de Jaime se partieron en dos sin cambiar palabras.",
+    "El CTA de Jaime \"Escríbenos para equipar tu clínica con BTL\" no se incluye: la preferencia activa fija \"Solicita tu demo\" como único CTA en la pieza (se añade solo) y la invitación a escribir \"DEMO\" va en el caption.",
+    "La etiqueta \"12 DE DICIEMBRE | DÍA DE LA SALUD UNIVERSAL\" la pone el diseño con la fecha; el nombre oficial del día es \"Día Internacional de la Cobertura Sanitaria Universal\". Además, las mayúsculas sostenidas van contra el sentence case del manual de BTL.",
+    "Los tres productos (BTL FLEXI ECG, BTL MAPA, BTL SPIROMETRY) están pendientes de revisión, sin approved_claims y sin logos ni fotos oficiales en el repositorio: las propuestas visuales necesitarán imágenes de la web oficial o adjuntas.",
+    "Ningún texto nombra los equipos, como pidió Jaime: irán con su logo."
+  ]
+}

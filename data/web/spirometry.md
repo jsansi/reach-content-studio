@@ -1,10 +1,12 @@
 ---
 id: web-spirometry
-source: https://www.btlnet.com/spirometry
-retrieved: 2026-11-18
+sources: https://www.btlnet.com/spirometry https://www.btlnet.es/spirometry
+retrieved: 2026-12-10
 ---
 
-# BTL SPIROMETRY · página oficial (www.btlnet.com, consultada 2026-11-18)
+# BTL SPIROMETRY · páginas oficiales (www.btlnet.com, www.btlnet.es, consultadas 2026-12-10)
+
+## https://www.btlnet.com/spirometry
 
 Professional Spirometer
 for Pulmonary Function Tests
@@ -52,3 +54,48 @@ BTL 4 ECG
 Learn More
 BTL CPET
 Learn More
+
+## https://www.btlnet.es/spirometry
+
+Espirometría BTL
+Soluciones profesionales para espirometría
+bajo coste
+de funcionamiento
+evaluación
+automática
+predicción para
+todos
+Bajos costes de funcionamiento
+La espirometría BTL reduce la cantidad de elementos desechables y consumibles mediante el uso de sensores y boquillas reutilizables. Utilice el software BTL CardioPoint para crear informes finales o compartir datos de exámenes y asi optimizar totalmente el flujo de trabajo de consultorio medico.
+Evaluación automática
+La espirometría BTL ofrece el rango más amplio de las normas predictivas. Seleccionando la norma predictiva deseada le proporciona una interpretación automática de ATS, BTS, Enright y GOLD.
+Amplio rango de uso
+El espirómetro de BTL ofrece un uso universal para todos los pacientes. El sistema evalúa de manera instantánea a cada paciente según su edad, género y grupo étnico.
+Todos los productos de cardiología en un solo catálogo!
+¿Necesita especificaciones del producto, una lista de modelos disponibles o una hoja de datos para ayudarlo a tomar una decisión informada sobre los mejores tratamientos?
+Descarga el catálogo
+Maniobras de CVF, CVL y VVM
+Incentiva pediátrica
+prueba de broncoprovocación PRE/POST
+Interpretación automática
+Reducción de costes
+Normas predictivas
+Solicite cotización
+BTL CARDIOPOINT
+HERRAMIENTA ÚTIL EN LA PANDEMIA DE COVID-19
+más
+MÓDULO QT
+Proporciona datos de QT/QTc durante todo el periodo de monitorización. Dispone de interpretación automática de datos, así como para la configuración del método de QTc según Bazett, Hodges, Fridericia y Framingham.
+más
+MÓDULO SDS
+Proporciona tanto detección automática como herramientas manuales que pueden utilizarse para la evaluación de muerte súbita.
+más
+Todos los detalles
+Estudio siguiente
+Estudio anterior
+Descarga la documentación técnica
+Unifique todos sus estudios de cardiología
+Integre ECG, prueba de esfuerzo, CPET, Holter, ABPM y espirometría en una sola plataforma.Incremente su comodidad en el consultorio médico y reduzca a cero el uso de papel.
+Descubre BTL CardioPoint
+MÓDULO QT Proporciona datos de QT/QTc durante todo el periodo de monitorización. Dispone de interpretación automática de datos, así como para la configuración del método de QTc según Bazett, Hodges, Fridericia y Framingham.
+MÓDULO SDS Proporciona tanto detección automática como herramientas manuales que pueden utilizarse para la evaluación de muerte súbita.

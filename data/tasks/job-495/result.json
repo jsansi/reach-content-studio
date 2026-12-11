@@ -1,0 +1,595 @@
+{
+ "proposal": {
+  "direction": "A",
+  "direction_name": "Revista editorial",
+  "concept": "Un número especial de revista sobre la cobertura sanitaria: apertura con columna estrecha y una lámina del tórax, y después un artículo por equipo, con su logotipo como cabecera, un filete, el titular y la columna de texto junto a una foto grande sin fondo.",
+  "differentiation": "Maquetación editorial de revista: el logotipo de cada equipo como rótulo pequeño en el azul de los titulares, filete fino, titular ligero y columna estrecha frente a una foto sin bordes que alterna de lado; fondos blancos y claros. La portada combina columna tipográfica y lámina ilustrada; el cierre usa íconos discretos.",
+  "slides": [
+   {
+    "purpose": "Apertura: la pregunta y una ilustración que muestra la cobertura completa dentro de la consulta (estetoscopio que rodea corazón y pulmones).",
+    "background": "white",
+    "lightFrom": null,
+    "alt": "Fondo blanco. Fecha en pastilla: 12 de diciembre. Día Internacional de la Cobertura Sanitaria Universal. Tu paciente no debería salir de tu consulta para un estudio. Hay otra forma de atenderlo. Abajo a la derecha, ilustración: el tubo de un estetoscopio rodea los pulmones y un corazón azul con un trazo de ECG que sigue hacia la derecha.",
+    "nodes": [
+     {
+      "id": "logo",
+      "parent": null,
+      "type": "BtlLogo",
+      "props": "{\"placement\": \"top-right\"}",
+      "text": null
+     },
+     {
+      "id": "r1",
+      "parent": null,
+      "type": "Region",
+      "props": "{\"top\": 240, \"left\": \"m\", \"width\": 600, \"gap\": 26}",
+      "text": null
+     },
+     {
+      "id": "ds",
+      "parent": "r1",
+      "type": "Stack",
+      "props": "{\"direction\": \"row\"}",
+      "text": null
+     },
+     {
+      "id": "dp",
+      "parent": "ds",
+      "type": "DatePill",
+      "props": "{}",
+      "text": "12 de diciembre"
+     },
+     {
+      "id": "de",
+      "parent": "r1",
+      "type": "Eyebrow",
+      "props": "{\"size\": 30, \"weight\": \"regular\", \"tone\": \"accent\"}",
+      "text": "Día Internacional de la \nCobertura Sanitaria Universal"
+     },
+     {
+      "id": "h1",
+      "parent": "r1",
+      "type": "Headline",
+      "props": "{\"px\":60,\"weight\":\"light\",\"as\":\"h1\"}",
+      "text": "**¿Cuántos pacientes\nrefieres** solo\npor un estudio?"
+     },
+     {
+      "id": "b1",
+      "parent": "r1",
+      "type": "Body",
+      "props": "{\"size\":\"l\",\"weight\":\"light\"}",
+      "text": "La cobertura también empieza en tu consultorio."
+     },
+     {
+      "id": "ri",
+      "parent": null,
+      "type": "Region",
+      "props": "{\"left\": 470, \"top\": 600, \"width\": 620, \"height\": 620}",
+      "text": null
+     },
+     {
+      "id": "il",
+      "parent": "ri",
+      "type": "Illustration",
+      "props": "{\"svg\": \"<defs><radialGradient id=\\\"sg\\\" cx=\\\"0.5\\\" cy=\\\"0.5\\\" r=\\\"0.5\\\"><stop offset=\\\"0\\\" stop-color=\\\"#96d2ff\\\" stop-opacity=\\\"0.6\\\"/><stop offset=\\\"0.65\\\" stop-color=\\\"#96d2ff\\\" stop-opacity=\\\"0.18\\\"/><stop offset=\\\"1\\\" stop-color=\\\"#96d2ff\\\" stop-opacity=\\\"0\\\"/></radialGradient><linearGradient id=\\\"tg\\\" x1=\\\"0\\\" y1=\\\"0\\\" x2=\\\"1\\\" y2=\\\"1\\\"><stop offset=\\\"0\\\" stop-color=\\\"#00508c\\\"/><stop offset=\\\"1\\\" stop-color=\\\"#000a32\\\"/></linearGradient><linearGradient id=\\\"hg\\\" x1=\\\"0\\\" y1=\\\"0\\\" x2=\\\"0\\\" y2=\\\"1\\\"><stop offset=\\\"0\\\" stop-color=\\\"#00508c\\\"/><stop offset=\\\"1\\\" stop-color=\\\"#000a32\\\"/></linearGradient><linearGradient id=\\\"lg\\\" x1=\\\"0\\\" y1=\\\"0\\\" x2=\\\"0\\\" y2=\\\"1\\\"><stop offset=\\\"0\\\" stop-color=\\\"#ffffff\\\"/><stop offset=\\\"1\\\" stop-color=\\\"#96d2ff\\\" stop-opacity=\\\"0.55\\\"/></linearGradient><radialGradient id=\\\"cp\\\" cx=\\\"0.38\\\" cy=\\\"0.35\\\" r=\\\"0.7\\\"><stop offset=\\\"0\\\" stop-color=\\\"#ffffff\\\"/><stop offset=\\\"0.55\\\" stop-color=\\\"#96d2ff\\\"/><stop offset=\\\"1\\\" stop-color=\\\"#00508c\\\"/></radialGradient><clipPath id=\\\"hc\\\"><path d=\\\"M330,398 C300,376 258,346 254,306 C251,276 271,256 295,256 C310,256 322,265 330,278 C338,265 350,256 365,256 C389,256 409,276 406,306 C402,346 360,376 330,398 Z\\\"/></clipPath><filter id=\\\"gl\\\" x=\\\"-30%\\\" y=\\\"-30%\\\" width=\\\"160%\\\" height=\\\"160%\\\"><feGaussianBlur stdDeviation=\\\"10\\\"/></filter></defs><circle cx=\\\"330\\\" cy=\\\"300\\\" r=\\\"300\\\" fill=\\\"url(#sg)\\\"/><g stroke=\\\"#00508c\\\" stroke-width=\\\"3.5\\\" stroke-linejoin=\\\"round\\\" fill=\\\"url(#lg)\\\"><path d=\\\"M318,190 C276,168 214,214 206,300 C200,372 222,424 268,424 C296,424 314,400 316,364 Z\\\"/><path d=\\\"M342,190 C384,168 446,214 454,300 C460,372 438,424 392,424 C364,424 346,400 344,364 Z\\\"/></g><path d=\\\"M330,120 L330,196 M330,196 C322,212 308,224 294,236 M330,196 C338,212 352,224 366,236 M300,232 C282,256 270,286 266,320 M290,262 C270,270 254,288 246,310 M360,232 C378,256 390,286 394,320 M370,262 C390,270 406,288 414,310\\\" fill=\\\"none\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"3\\\" stroke-linecap=\\\"round\\\"/><path d=\\\"M330,398 C300,376 258,346 254,306 C251,276 271,256 295,256 C310,256 322,265 330,278 C338,265 350,256 365,256 C389,256 409,276 406,306 C402,346 360,376 330,398 Z\\\" fill=\\\"#96d2ff\\\" opacity=\\\"0.7\\\" filter=\\\"url(#gl)\\\"/><path d=\\\"M330,398 C300,376 258,346 254,306 C251,276 271,256 295,256 C310,256 322,265 330,278 C338,265 350,256 365,256 C389,256 409,276 406,306 C402,346 360,376 330,398 Z\\\" fill=\\\"url(#hg)\\\"/><path d=\\\"M210,330 L262,330 L274,312 L286,350 L298,330 L310,330 L322,262 L338,384 L350,330 L380,330 L392,318 L404,330 L470,330\\\" fill=\\\"none\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"5\\\" stroke-linejoin=\\\"round\\\" stroke-linecap=\\\"round\\\"/><g clip-path=\\\"url(#hc)\\\"><path d=\\\"M210,330 L262,330 L274,312 L286,350 L298,330 L310,330 L322,262 L338,384 L350,330 L380,330 L392,318 L404,330 L470,330\\\" fill=\\\"none\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"5\\\" stroke-linejoin=\\\"round\\\" stroke-linecap=\\\"round\\\"/></g><path d=\\\"M470,330 L640,330\\\" fill=\\\"none\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"3\\\" stroke-linecap=\\\"round\\\" stroke-dasharray=\\\"2 10\\\"/><path d=\\\"M290,24 C290,48 304,62 330,62 C356,62 370,48 370,24\\\" fill=\\\"none\\\" stroke=\\\"url(#tg)\\\" stroke-width=\\\"10\\\" stroke-linecap=\\\"round\\\"/><circle cx=\\\"290\\\" cy=\\\"22\\\" r=\\\"9\\\" fill=\\\"#000a32\\\"/><circle cx=\\\"370\\\" cy=\\\"22\\\" r=\\\"9\\\" fill=\\\"#000a32\\\"/><path d=\\\"M330,62 C520,66 584,210 566,320 C548,440 450,536 330,540 C222,544 140,488 108,410\\\" fill=\\\"none\\\" stroke=\\\"url(#tg)\\\" stroke-width=\\\"16\\\" stroke-linecap=\\\"round\\\"/><path d=\\\"M352,70 C512,84 566,212 552,318\\\" fill=\\\"none\\\" stroke=\\\"#ffffff\\\" stroke-opacity=\\\"0.45\\\" stroke-width=\\\"4\\\" stroke-linecap=\\\"round\\\"/><circle cx=\\\"96\\\" cy=\\\"372\\\" r=\\\"58\\\" fill=\\\"#96d2ff\\\" opacity=\\\"0.6\\\" filter=\\\"url(#gl)\\\"/><circle cx=\\\"96\\\" cy=\\\"372\\\" r=\\\"52\\\" fill=\\\"url(#cp)\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"5\\\"/><circle cx=\\\"96\\\" cy=\\\"372\\\" r=\\\"34\\\" fill=\\\"none\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"3\\\" stroke-opacity=\\\"0.9\\\"/><circle cx=\\\"96\\\" cy=\\\"372\\\" r=\\\"8\\\" fill=\\\"#00508c\\\"/>\", \"viewBox\": \"0 0 640 640\", \"width\": 620, \"height\": 620, \"title\": \"Estetoscopio cuyo tubo rodea como un círculo de cobertura a los pulmones y a un corazón azul atravesado por un trazo de ECG que continúa hacia la derecha\"}",
+      "text": null
+     },
+     {
+      "id": "sw",
+      "parent": null,
+      "type": "SwipeCue",
+      "props": "{\"placement\": \"bottom-right\"}",
+      "text": "Desliza"
+     }
+    ]
+   },
+   {
+    "purpose": "Artículo 1: el ECG portátil; columna a la izquierda, foto grande a la derecha.",
+    "background": "light",
+    "lightFrom": "top-left",
+    "alt": "El ECG que llega a donde está tu paciente Electrocardiograma inalámbrico y portátil con envío por WiFi, listo para tu consulta externa o atención domiciliar. El logotipo del equipo abre la página; texto en columna junto a la foto oficial.",
+    "nodes": [
+     {
+      "id": "logo",
+      "parent": null,
+      "type": "BtlLogo",
+      "props": "{\"placement\": \"top-right\"}",
+      "text": null
+     },
+     {
+      "id": "hd",
+      "parent": null,
+      "type": "Region",
+      "props": "{\"top\": 250, \"right\": \"m\", \"gap\": 30}",
+      "text": null
+     },
+     {
+      "id": "pl",
+      "parent": "hd",
+      "type": "ProductLogo",
+      "props": "{\"src\": \"data/products/flexi-ecg/btl-flexi-ecg-logo-hd.png\", \"alt\": \"BTL Flexi ECG\", \"width\": 342}",
+      "text": null
+     },
+     {
+      "id": "ru",
+      "parent": "hd",
+      "type": "Rule",
+      "props": "{\"orientation\": \"horizontal\", \"length\": 892, \"thickness\": 1, \"emphasis\": \"subtle\"}",
+      "text": null
+     },
+     {
+      "id": "h1",
+      "parent": "hd",
+      "type": "Headline",
+      "props": "{\"px\": 56, \"weight\": \"light\", \"as\": \"h2\", \"tone\": \"accent\"}",
+      "text": "El ECG inalámbrico **más pequeño del mercado**"
+     },
+     {
+      "id": "img",
+      "parent": null,
+      "type": "ProductImage",
+      "props": "{\"src\": \"data/products/flexi-ecg/images (9).jpeg\", \"alt\": \"Registrador ECG portátil con sus cables\", \"left\": 500, \"top\": 600, \"width\": 540, \"height\": 480, \"objectPosition\": \"center 60%\", \"fade\": [\"top\", \"bottom\", \"left\", \"right\"], \"fadeSize\": 70}",
+      "text": null
+     },
+     {
+      "id": "cl",
+      "parent": null,
+      "type": "Region",
+      "props": "{\"top\": 620, \"left\": 94, \"width\": 400, \"gap\": 18}",
+      "text": null
+     },
+     {
+      "id": "b1",
+      "parent": "cl",
+      "type": "Body",
+      "props": "{\"size\":\"m\",\"weight\":\"light\",\"maxWidth\":400}",
+      "text": "**12 derivaciones inalámbricas, pantalla táctil y grabación sin internet**. \n\nSincroniza por WiFi para obtener reportes digitales al instante."
+     },
+     {
+      "id": "sw",
+      "parent": null,
+      "type": "SwipeCue",
+      "props": "{\"placement\": \"bottom-right\"}",
+      "text": "Desliza"
+     }
+    ]
+   },
+   {
+    "purpose": "Artículo 2: el monitor de presión arterial; foto a la izquierda y columna a la derecha.",
+    "background": "white",
+    "lightFrom": null,
+    "alt": "Prevención cardiovascular exacta Monitoreo ambulatorio ultraligero, silencioso y con hasta 51 horas de registro. Datos clínicos confiables sin interrumpir la rutina de tus pacientes. El logotipo del equipo abre la página; texto en columna junto a la foto oficial.",
+    "nodes": [
+     {
+      "id": "logo",
+      "parent": null,
+      "type": "BtlLogo",
+      "props": "{\"placement\": \"top-right\"}",
+      "text": null
+     },
+     {
+      "id": "hd",
+      "parent": null,
+      "type": "Region",
+      "props": "{\"top\": 250, \"right\": \"m\", \"gap\": 30}",
+      "text": null
+     },
+     {
+      "id": "pl",
+      "parent": "hd",
+      "type": "ProductLogo",
+      "props": "{\"src\": \"data/products/mapa/btl-abpm-logo-hd.png\", \"alt\": \"BTL ABPM (MAPA)\", \"width\": 240}",
+      "text": null
+     },
+     {
+      "id": "ru",
+      "parent": "hd",
+      "type": "Rule",
+      "props": "{\"orientation\": \"horizontal\", \"length\": 892, \"thickness\": 1, \"emphasis\": \"subtle\"}",
+      "text": null
+     },
+     {
+      "id": "h1",
+      "parent": "hd",
+      "type": "Headline",
+      "props": "{\"px\": 56, \"weight\": \"light\", \"as\": \"h2\", \"tone\": \"accent\"}",
+      "text": "**Prevención cardiovascular** antes de una emergencia"
+     },
+     {
+      "id": "img",
+      "parent": null,
+      "type": "ProductImage",
+      "props": "{\"src\": \"data/products/mapa/btl-mapa-oficial-sin-fondo.png\", \"alt\": \"Monitor de presión arterial ambulatorio con su manguito\", \"left\": 70, \"top\": 630, \"width\": 470, \"blend\": \"normal\"}",
+      "text": null
+     },
+     {
+      "id": "cl",
+      "parent": null,
+      "type": "Region",
+      "props": "{\"top\": 620, \"left\": 600, \"width\": 400, \"gap\": 18}",
+      "text": null
+     },
+     {
+      "id": "b1",
+      "parent": "cl",
+      "type": "Body",
+      "props": "{\"size\":\"m\",\"weight\":\"light\",\"maxWidth\":400}",
+      "text": "Sistema MAPA **ultraligero y ultrasilencioso con hasta 51 horas de registro** e inflado inteligente.\n\nDetecta riesgos hipertensivos a tiempo."
+     },
+     {
+      "id": "sw",
+      "parent": null,
+      "type": "SwipeCue",
+      "props": "{\"placement\": \"bottom-right\"}",
+      "text": "Desliza"
+     }
+    ]
+   },
+   {
+    "purpose": "Artículo 3: el espirómetro; columna a la izquierda, foto a la derecha.",
+    "background": "white",
+    "lightFrom": null,
+    "alt": "Evaluación pulmonar inmediata Pruebas respiratorias ágiles con sensores de alta precisión y análisis automático. Resultados exactos desde la primera consulta. El logotipo del equipo abre la página; texto en columna junto a la foto oficial.",
+    "nodes": [
+     {
+      "id": "logo",
+      "parent": null,
+      "type": "BtlLogo",
+      "props": "{\"placement\": \"top-right\"}",
+      "text": null
+     },
+     {
+      "id": "hd",
+      "parent": null,
+      "type": "Region",
+      "props": "{\"top\": 250, \"right\": \"m\", \"gap\": 30}",
+      "text": null
+     },
+     {
+      "id": "pl",
+      "parent": "hd",
+      "type": "ProductLogo",
+      "props": "{\"src\": \"data/products/spirometry/btl-spirometry-logo-hd.png\", \"alt\": \"BTL Spirometry\", \"width\": 419}",
+      "text": null
+     },
+     {
+      "id": "ru",
+      "parent": "hd",
+      "type": "Rule",
+      "props": "{\"orientation\": \"horizontal\", \"length\": 892, \"thickness\": 1, \"emphasis\": \"subtle\"}",
+      "text": null
+     },
+     {
+      "id": "h1",
+      "parent": "hd",
+      "type": "Headline",
+      "props": "{\"px\": 56, \"weight\": \"light\", \"as\": \"h2\", \"tone\": \"accent\"}",
+      "text": "Evaluación pulmonar **en cualquier computadora**"
+     },
+     {
+      "id": "img",
+      "parent": null,
+      "type": "ProductImage",
+      "props": "{\"src\": \"data/products/spirometry/btl-spirometry-sin-fondo.png\", \"alt\": \"Espirómetro sobre su soporte\", \"left\": 600, \"top\": 600, \"width\": 410, \"blend\": \"normal\"}",
+      "text": null
+     },
+     {
+      "id": "cl",
+      "parent": null,
+      "type": "Region",
+      "props": "{\"top\": 620, \"left\": 94, \"width\": 400, \"gap\": 18}",
+      "text": null
+     },
+     {
+      "id": "b1",
+      "parent": "cl",
+      "type": "Body",
+      "props": "{\"size\": \"m\", \"weight\": \"light\", \"maxWidth\": 400}",
+      "text": "Neumotacógrafo digital con **conexión directa por USB a tu PC o laptop.**\n\nPruebas respiratorias precisas con análisis automático e informes inmediatos."
+     },
+     {
+      "id": "sw",
+      "parent": null,
+      "type": "SwipeCue",
+      "props": "{\"placement\": \"bottom-right\"}",
+      "text": "Desliza"
+     }
+    ]
+   },
+   {
+    "purpose": "Cierre: las tres ventajas, cada una con su ícono, y el CTA.",
+    "background": "light",
+    "lightFrom": "bottom-right",
+    "alt": "Fondo claro. Eleva la capacidad diagnóstica de tu clínica Atención integral: Sin derivar pacientes. Flujo digital ágil: Y resultados inmediatos. Tecnología europea: Que respalda tu prestigio médico. Solicita tu demo. Íconos de línea: calendario con verificación, equipo conectado por cable a una computadora y un centro unido a tres puntos.",
+    "nodes": [
+     {
+      "id": "logo",
+      "parent": null,
+      "type": "BtlLogo",
+      "props": "{\"placement\": \"top-right\"}",
+      "text": null
+     },
+     {
+      "id": "hd",
+      "parent": null,
+      "type": "Region",
+      "props": "{\"top\": 250, \"right\": \"m\", \"gap\": 0}",
+      "text": null
+     },
+     {
+      "id": "h1",
+      "parent": "hd",
+      "type": "Headline",
+      "props": "{\"px\": 52, \"weight\": \"light\", \"as\": \"h2\"}",
+      "text": "**Más estudios por jornada**, mayor alcance médico"
+     },
+     {
+      "id": "cl",
+      "parent": null,
+      "type": "Region",
+      "props": "{\"top\": 440, \"left\": \"m\", \"width\": 892, \"gap\": 24}",
+      "text": null
+     },
+     {
+      "id": "pt1",
+      "parent": "cl",
+      "type": "Stack",
+      "props": "{\"direction\": \"row\", \"gap\": 28, \"crossAlign\": \"center\"}",
+      "text": null
+     },
+     {
+      "id": "ic1",
+      "parent": "pt1",
+      "type": "Illustration",
+      "props": "{\"svg\": \"<rect x=\\\"9\\\" y=\\\"13\\\" width=\\\"46\\\" height=\\\"42\\\" rx=\\\"3\\\" fill=\\\"none\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"2.4\\\"/><path d=\\\"M9,24 L55,24 M21,8 L21,17 M43,8 L43,17\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"2.4\\\" stroke-linecap=\\\"round\\\"/><path d=\\\"M22,39 L29,46 L43,32\\\" fill=\\\"none\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"2.6\\\" stroke-linecap=\\\"round\\\" stroke-linejoin=\\\"round\\\"/>\", \"viewBox\": \"0 0 64 64\", \"width\": 60, \"height\": 60, \"title\": \"Calendario con una marca de verificación: diagnóstico en la primera cita\"}",
+      "text": null
+     },
+     {
+      "id": "pc1",
+      "parent": "pt1",
+      "type": "Stack",
+      "props": "{\"direction\": \"column\", \"gap\": 4}",
+      "text": null
+     },
+     {
+      "id": "pa1",
+      "parent": "pc1",
+      "type": "Body",
+      "props": "{\"size\": \"m\", \"weight\": \"semibold\", \"tone\": \"accent\"}",
+      "text": "Diagnóstico en primera cita"
+     },
+     {
+      "id": "pb1",
+      "parent": "pc1",
+      "type": "Body",
+      "props": "{\"size\":\"m\",\"weight\":\"light\"}",
+      "text": "Detecta riesgos a tiempo y agiliza tratamientos \npara atender más pacientes."
+     },
+     {
+      "id": "ru2",
+      "parent": "cl",
+      "type": "Rule",
+      "props": "{\"orientation\": \"horizontal\", \"length\": 892, \"thickness\": 1, \"emphasis\": \"subtle\"}",
+      "text": null
+     },
+     {
+      "id": "pt2",
+      "parent": "cl",
+      "type": "Stack",
+      "props": "{\"direction\": \"row\", \"gap\": 28, \"crossAlign\": \"center\"}",
+      "text": null
+     },
+     {
+      "id": "ic2",
+      "parent": "pt2",
+      "type": "Illustration",
+      "props": "{\"svg\": \"<rect x=\\\"20\\\" y=\\\"8\\\" width=\\\"38\\\" height=\\\"28\\\" rx=\\\"2\\\" fill=\\\"none\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"2.4\\\"/><path d=\\\"M39,36 L39,43 M31,44 L47,44\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"2.4\\\" stroke-linecap=\\\"round\\\"/><rect x=\\\"5\\\" y=\\\"40\\\" width=\\\"14\\\" height=\\\"18\\\" rx=\\\"2\\\" fill=\\\"none\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"2.4\\\"/><path d=\\\"M12,40 L12,30 C12,24 16,22 20,22\\\" fill=\\\"none\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"2.4\\\" stroke-linecap=\\\"round\\\"/><path d=\\\"M9,46 L15,46\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"2\\\" stroke-linecap=\\\"round\\\"/>\", \"viewBox\": \"0 0 64 64\", \"width\": 60, \"height\": 60, \"title\": \"Equipo conectado por cable directamente a una computadora: conexión directa a tu PC\"}",
+      "text": null
+     },
+     {
+      "id": "pc2",
+      "parent": "pt2",
+      "type": "Stack",
+      "props": "{\"direction\": \"column\", \"gap\": 4}",
+      "text": null
+     },
+     {
+      "id": "pa2",
+      "parent": "pc2",
+      "type": "Body",
+      "props": "{\"size\": \"m\", \"weight\": \"semibold\", \"tone\": \"accent\"}",
+      "text": "Integración inmediata"
+     },
+     {
+      "id": "pb2",
+      "parent": "pc2",
+      "type": "Body",
+      "props": "{\"size\":\"m\",\"weight\":\"light\"}",
+      "text": "Conexión directa a tu PC sin equipo adicional o instalaciones complejas."
+     },
+     {
+      "id": "ru3",
+      "parent": "cl",
+      "type": "Rule",
+      "props": "{\"orientation\": \"horizontal\", \"length\": 892, \"thickness\": 1, \"emphasis\": \"subtle\"}",
+      "text": null
+     },
+     {
+      "id": "pt3",
+      "parent": "cl",
+      "type": "Stack",
+      "props": "{\"direction\": \"row\", \"gap\": 28, \"crossAlign\": \"center\"}",
+      "text": null
+     },
+     {
+      "id": "ic3",
+      "parent": "pt3",
+      "type": "Illustration",
+      "props": "{\"svg\": \"<rect x=\\\"22\\\" y=\\\"22\\\" width=\\\"20\\\" height=\\\"20\\\" rx=\\\"3\\\" fill=\\\"none\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"2.4\\\"/><path d=\\\"M32,22 L32,12 M22,37 L13,46 M42,37 L51,46\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"2.4\\\" stroke-linecap=\\\"round\\\"/><circle cx=\\\"32\\\" cy=\\\"8\\\" r=\\\"5\\\" fill=\\\"none\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"2.4\\\"/><circle cx=\\\"10\\\" cy=\\\"49\\\" r=\\\"5\\\" fill=\\\"none\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"2.4\\\"/><circle cx=\\\"54\\\" cy=\\\"49\\\" r=\\\"5\\\" fill=\\\"none\\\" stroke=\\\"#00508c\\\" stroke-width=\\\"2.4\\\"/>\", \"viewBox\": \"0 0 64 64\", \"width\": 60, \"height\": 60, \"title\": \"Un centro conectado con tres puntos: ECG, MAPA y espirometría en un solo software\"}",
+      "text": null
+     },
+     {
+      "id": "pc3",
+      "parent": "pt3",
+      "type": "Stack",
+      "props": "{\"direction\": \"column\", \"gap\": 4}",
+      "text": null
+     },
+     {
+      "id": "pa3",
+      "parent": "pc3",
+      "type": "Body",
+      "props": "{\"size\":\"m\",\"weight\":\"semibold\",\"tone\":\"accent\"}",
+      "text": "Ecosistema CardioPoint"
+     },
+     {
+      "id": "pb3",
+      "parent": "pc3",
+      "type": "Body",
+      "props": "{\"size\":\"m\",\"weight\":\"light\"}",
+      "text": "ECG, MAPA y espirometría unificados en un solo software de fácil visualización."
+     },
+     {
+      "id": "rc",
+      "parent": null,
+      "type": "Region",
+      "props": "{\"left\": \"m\", \"bottom\": \"m\", \"width\": 600}",
+      "text": null
+     },
+     {
+      "id": "cta",
+      "parent": "rc",
+      "type": "CtaBlock",
+      "props": "{\"title\": \"Solicita tu demo\", \"detail\": \"\", \"signature\": \"\", \"variant\": \"stacked\", \"size\": 48}",
+      "text": null
+     }
+    ]
+   }
+  ],
+  "caption": "12 de diciembre, Día Internacional de la Cobertura Sanitaria Universal: la cobertura también empieza en consultas como la tuya.\n\nCon BTL Flexi ECG, BTL MAPA y BTL Spirometry, tu clínica suma el electrocardiograma portátil con envío por WiFi, el monitoreo de presión arterial de hasta 51 horas y la espirometría con análisis automático, sin enviar al paciente a otro lugar.\n\nEscríbenos \"DEMO\" por mensaje directo y coordinamos tu demostración con BTL El Salvador.\n\n#CoberturaSanitariaUniversal #SaludUniversal #Cardiología #Espirometría #BTLElSalvador",
+  "sources": [
+   "data/web/flexi-ecg.md",
+   "data/web/mapa.md",
+   "data/web/spirometry.md",
+   "knowledge/brand-guidelines/btl-corporate-identity.md"
+  ],
+  "claims": [
+   {
+    "claim": "Electrocardiograma inalámbrico y portátil con envío por WiFi",
+    "location": "diapositiva 2",
+    "source": "data/web/flexi-ecg.md · \"El ECG inalámbrico y más pequeño\", \"Your Portable ECG Machine\", \"Flexible WiFi connectivity\"",
+    "approval": "manufacturer_description"
+   },
+   {
+    "claim": "listo para tu consulta externa o atención domiciliar",
+    "location": "diapositiva 2",
+    "source": "data/web/flexi-ecg.md · \"easy use in the clinic or during home visits\"",
+    "approval": "manufacturer_description"
+   },
+   {
+    "claim": "Prevención cardiovascular exacta",
+    "location": "diapositiva 3",
+    "source": "Sin fuente en el encargo (la página oficial no habla de prevención ni de exactitud)",
+    "approval": "manufacturer_description"
+   },
+   {
+    "claim": "Monitoreo ambulatorio ultraligero, silencioso",
+    "location": "diapositiva 3",
+    "source": "data/web/mapa.md · \"registrador ligero\", \"funcionamiento muy silencioso, su bajo peso\" (\"ultra\" no figura)",
+    "approval": "manufacturer_description"
+   },
+   {
+    "claim": "hasta 51 horas de registro",
+    "location": "diapositiva 3",
+    "source": "data/web/mapa.md · \"hasta 51 horas de tiempo de registro\"",
+    "approval": "manufacturer_description"
+   },
+   {
+    "claim": "Datos clínicos confiables",
+    "location": "diapositiva 3",
+    "source": "data/web/mapa.md · \"garantizan resultados clínicos fiables que cumplen con … BHS, AAMI e IEC\"",
+    "approval": "manufacturer_description"
+   },
+   {
+    "claim": "sin interrumpir la rutina de tus pacientes",
+    "location": "diapositiva 3",
+    "source": "data/web/mapa.md · \"permiten a sus pacientes realizar todas sus actividades diarias casi sin limitaciones\"",
+    "approval": "manufacturer_description"
+   },
+   {
+    "claim": "sensores de alta precisión",
+    "location": "diapositiva 4",
+    "source": "data/web/spirometry.md · \"accurate results\", \"reusable sensors\" (\"alta precisión\" no figura)",
+    "approval": "manufacturer_description"
+   },
+   {
+    "claim": "análisis automático",
+    "location": "diapositiva 4",
+    "source": "data/web/spirometry.md · \"Interpretación automática\", \"Evaluación automática\"",
+    "approval": "manufacturer_description"
+   },
+   {
+    "claim": "Resultados exactos desde la primera consulta",
+    "location": "diapositiva 4",
+    "source": "Sin fuente en el encargo",
+    "approval": "manufacturer_description"
+   },
+   {
+    "claim": "Atención integral sin derivar pacientes",
+    "location": "diapositiva 5",
+    "source": "Ventaja operativa deducida de los tres equipos (data/web/flexi-ecg.md, mapa.md, spirometry.md); no figura así en las fuentes",
+    "approval": "general_statement"
+   },
+   {
+    "claim": "Flujo digital ágil y resultados inmediatos",
+    "location": "diapositiva 5",
+    "source": "data/web/flexi-ecg.md · \"secure, paperless workflow\", \"ECG results immediately available\"",
+    "approval": "manufacturer_description"
+   },
+   {
+    "claim": "electrocardiograma portátil con envío por WiFi",
+    "location": "caption",
+    "source": "data/web/flexi-ecg.md · \"Your Portable ECG Machine\", \"Flexible WiFi connectivity\"",
+    "approval": "manufacturer_description"
+   },
+   {
+    "claim": "monitoreo de presión arterial de hasta 51 horas",
+    "location": "caption",
+    "source": "data/web/mapa.md · \"hasta 51 horas de tiempo de registro\"",
+    "approval": "manufacturer_description"
+   },
+   {
+    "claim": "espirometría con análisis automático",
+    "location": "caption",
+    "source": "data/web/spirometry.md · \"Interpretación automática\"",
+    "approval": "manufacturer_description"
+   },
+   {
+    "claim": "Sensores reutilizables",
+    "location": "diapositiva 5",
+    "source": "data/web/spirometry.md · \"sensores y boquillas reutilizables\", \"reusable sensors and mouthpieces\"",
+    "approval": "manufacturer_description"
+   },
+   {
+    "claim": "informes en tu impresora habitual",
+    "location": "diapositiva 5",
+    "source": "data/web/flexi-ecg.md · \"informe digital que puede imprimirse fácilmente en la impresora de su consulta\", \"print reports on standard office printers… avoid costly thermal paper\"",
+    "approval": "manufacturer_description"
+   },
+   {
+    "claim": "ECG, MAPA y espirometría unificados en un solo software",
+    "location": "diapositiva 5",
+    "source": "data/web/mapa.md · \"Integre ECG, prueba de esfuerzo, CPET, Holter, ABPM y espirometría en una sola plataforma\" (BTL CardioPoint)",
+    "approval": "manufacturer_description"
+   }
+  ]
+ },
+ "summary": "Diapositiva 1: la foto se sustituyó por una ilustración clínica: el tubo de un estetoscopio forma un círculo de cobertura alrededor de los pulmones y de un corazón azul atravesado por un trazo de ECG, que continúa punteado hacia el borde derecho para invitar a deslizar. Volumen con degradados y brillo celeste, solo colores de BTL.",
+ "changed_slides": [
+  1
+ ],
+ "warnings": [
+  "Siguen sin respaldo en las fuentes oficiales \"12 canales\", \"inflado inteligente\" y \"Detecta riesgos hipertensivos a tiempo\".",
+  "Los tres productos están pendientes de revisión y sin approved_claims: ninguna frase es una afirmación clínica aprobada."
+ ]
+}

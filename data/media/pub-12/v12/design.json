@@ -1,0 +1,623 @@
+{
+  "direction": "C",
+  "direction_name": "Ilustración protagonista",
+  "concept": "Corazón y pulmones iluminados ocupan la portada como en la portada de la columna; después cada equipo toma el protagonismo y el órgano que evalúa queda a su lado, más pequeño: el corazón con el ECG, una onda de pulso con el monitor y los pulmones con el espirómetro.",
+  "differentiation": "Ilustración enorme con brillo y halo en la portada, que reaparece a menor escala junto a cada equipo; fondos dark y deep alternados. El protagonista es el dibujo, no la foto ni la tipografía; sin líneas de recorrido ni retículas.",
+  "slides": [
+    {
+      "purpose": "Portada con corazón y pulmones iluminados como protagonistas; el texto los rodea por la izquierda.",
+      "background": "deep",
+      "lightFrom": "bottom-right",
+      "alt": "Fondo azul oscuro. Fecha en pastilla: 12 de diciembre. Día Internacional de la Cobertura Sanitaria Universal. Tu paciente no debería salir de tu consulta para un estudio. Hay otra forma de atenderlo. A la derecha, corazón y pulmones iluminados en trazo blanco con un halo celeste.",
+      "nodes": [
+        {
+          "id": "logo",
+          "parent": null,
+          "type": "BtlLogo",
+          "props": "{\"placement\": \"top-right\"}",
+          "text": null
+        },
+        {
+          "id": "ha",
+          "parent": null,
+          "type": "Halo",
+          "props": "{\"cx\": 820, \"cy\": 720, \"r\": 330, \"thickness\": 4, \"tone\": \"sky\", \"glow\": 0.7}",
+          "text": null
+        },
+        {
+          "id": "ri",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"left\": 470, \"top\": 330, \"width\": 760, \"height\": 760}",
+          "text": null
+        },
+        {
+          "id": "il",
+          "parent": "ri",
+          "type": "Illustration",
+          "props": "{\"svg\": \"<defs><filter id=\\\"cb\\\" x=\\\"-30%\\\" y=\\\"-30%\\\" width=\\\"160%\\\" height=\\\"160%\\\"><feGaussianBlur stdDeviation=\\\"9\\\"/></filter><radialGradient id=\\\"cg\\\" cx=\\\"0.5\\\" cy=\\\"0.55\\\" r=\\\"0.5\\\"><stop offset=\\\"0\\\" stop-color=\\\"#96d2ff\\\" stop-opacity=\\\"0.42\\\"/><stop offset=\\\"1\\\" stop-color=\\\"#96d2ff\\\" stop-opacity=\\\"0\\\"/></radialGradient></defs><ellipse cx=\\\"200\\\" cy=\\\"240\\\" rx=\\\"200\\\" ry=\\\"195\\\" fill=\\\"url(#cg)\\\"/><g filter=\\\"url(#cb)\\\" opacity=\\\"0.6\\\" fill=\\\"none\\\" stroke=\\\"#96d2ff\\\" stroke-width=\\\"9\\\"><path d=\\\"M190,130 C150,108 104,150 98,232 C94,300 110,352 152,352 C176,352 188,332 190,300 Z\\\"/><path d=\\\"M210,130 C250,108 296,150 302,232 C306,300 290,352 248,352 C224,352 212,332 210,300 Z\\\"/></g><g fill=\\\"#96d2ff\\\" fill-opacity=\\\"0.1\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"2.6\\\" stroke-linejoin=\\\"round\\\"><path d=\\\"M190,130 C150,108 104,150 98,232 C94,300 110,352 152,352 C176,352 188,332 190,300 Z\\\"/><path d=\\\"M210,130 C250,108 296,150 302,232 C306,300 290,352 248,352 C224,352 212,332 210,300 Z\\\"/></g><g fill=\\\"none\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"2.2\\\" stroke-linecap=\\\"round\\\" opacity=\\\"0.85\\\"><path d=\\\"M200,30 L200,128 M200,128 C194,140 184,150 172,162 M200,128 C206,140 216,150 228,162\\\"/><path d=\\\"M184,148 C168,170 156,200 150,236 M166,176 C148,186 132,204 124,226 M156,214 C150,248 150,280 156,310\\\"/><path d=\\\"M216,148 C232,170 244,200 250,236 M234,176 C252,186 268,204 276,226 M244,214 C250,248 250,280 244,310\\\"/></g><g filter=\\\"url(#cb)\\\" opacity=\\\"0.95\\\"><g transform=\\\"translate(166,214) scale(0.34)\\\"><path d=\\\"M200,350 C150,315 70,255 62,180 C56,120 96,82 142,82 C170,82 190,98 200,120 C210,98 230,82 258,82 C304,82 344,120 338,180 C330,255 250,315 200,350 Z\\\" fill=\\\"none\\\" fill-opacity=\\\"0\\\" stroke=\\\"#96d2ff\\\" stroke-width=\\\"24\\\" stroke-linejoin=\\\"round\\\"/></g></g><g transform=\\\"translate(166,214) scale(0.34)\\\"><path d=\\\"M200,350 C150,315 70,255 62,180 C56,120 96,82 142,82 C170,82 190,98 200,120 C210,98 230,82 258,82 C304,82 344,120 338,180 C330,255 250,315 200,350 Z\\\" fill=\\\"#96d2ff\\\" fill-opacity=\\\"0.45\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"8\\\" stroke-linejoin=\\\"round\\\"/></g>\", \"viewBox\": \"0 0 400 400\", \"width\": 760, \"height\": 760, \"title\": \"Corazón y pulmones iluminados en trazo blanco con brillo celeste\"}",
+          "text": null
+        },
+        {
+          "id": "r1",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\": 260, \"left\": \"m\", \"width\": 420, \"gap\": 22}",
+          "text": null
+        },
+        {
+          "id": "ds",
+          "parent": "r1",
+          "type": "Stack",
+          "props": "{\"direction\": \"row\"}",
+          "text": null
+        },
+        {
+          "id": "dp",
+          "parent": "ds",
+          "type": "DatePill",
+          "props": "{}",
+          "text": "12 de diciembre"
+        },
+        {
+          "id": "de",
+          "parent": "r1",
+          "type": "Eyebrow",
+          "props": "{\"size\": 30, \"weight\": \"regular\", \"tone\": \"accent\"}",
+          "text": "Día Internacional de la Cobertura Sanitaria Universal"
+        },
+        {
+          "id": "h1",
+          "parent": "r1",
+          "type": "Headline",
+          "props": "{\"px\": 52, \"weight\": \"light\", \"as\": \"h1\", \"tone\": \"strong\"}",
+          "text": "Tu paciente no\ndebería salir de\n**tu consulta**\npara un estudio."
+        },
+        {
+          "id": "b1",
+          "parent": "r1",
+          "type": "Body",
+          "props": "{\"size\": \"l\", \"weight\": \"light\"}",
+          "text": "Hay otra forma de atenderlo."
+        },
+        {
+          "id": "sw",
+          "parent": null,
+          "type": "SwipeCue",
+          "props": "{\"placement\": \"bottom-right\"}",
+          "text": "Desliza"
+        }
+      ]
+    },
+    {
+      "purpose": "Equipo 1: el corazón ilustrado cede el sitio al ECG.",
+      "background": "dark",
+      "lightFrom": "bottom-left",
+      "alt": "Fondo azul oscuro. El ECG que llega a donde está tu paciente Electrocardiograma inalámbrico y portátil con envío por WiFi, listo para tu consulta externa o atención domiciliar. Foto oficial del equipo y, a su lado, una ilustración iluminada más pequeña.",
+      "nodes": [
+        {
+          "id": "logo",
+          "parent": null,
+          "type": "BtlLogo",
+          "props": "{\"placement\": \"top-right\"}",
+          "text": null
+        },
+        {
+          "id": "ha",
+          "parent": null,
+          "type": "Halo",
+          "props": "{\"cx\": 830, \"cy\": 880, \"r\": 170, \"thickness\": 3, \"tone\": \"sky\", \"glow\": 0.6}",
+          "text": null
+        },
+        {
+          "id": "ri",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"left\": 700, \"top\": 750, \"width\": 260, \"height\": 260}",
+          "text": null
+        },
+        {
+          "id": "il",
+          "parent": "ri",
+          "type": "Illustration",
+          "props": "{\"svg\": \"<defs><filter id=\\\"hb\\\" x=\\\"-30%\\\" y=\\\"-30%\\\" width=\\\"160%\\\" height=\\\"160%\\\"><feGaussianBlur stdDeviation=\\\"10\\\"/></filter><radialGradient id=\\\"hg\\\" cx=\\\"0.5\\\" cy=\\\"0.5\\\" r=\\\"0.5\\\"><stop offset=\\\"0\\\" stop-color=\\\"#96d2ff\\\" stop-opacity=\\\"0.45\\\"/><stop offset=\\\"1\\\" stop-color=\\\"#96d2ff\\\" stop-opacity=\\\"0\\\"/></radialGradient></defs><circle cx=\\\"200\\\" cy=\\\"215\\\" r=\\\"185\\\" fill=\\\"url(#hg)\\\"/><g filter=\\\"url(#hb)\\\" opacity=\\\"0.7\\\"><path d=\\\"M200,350 C150,315 70,255 62,180 C56,120 96,82 142,82 C170,82 190,98 200,120 C210,98 230,82 258,82 C304,82 344,120 338,180 C330,255 250,315 200,350 Z\\\" fill=\\\"none\\\" stroke=\\\"#96d2ff\\\" stroke-width=\\\"10\\\"/></g><path d=\\\"M200,350 C150,315 70,255 62,180 C56,120 96,82 142,82 C170,82 190,98 200,120 C210,98 230,82 258,82 C304,82 344,120 338,180 C330,255 250,315 200,350 Z\\\" fill=\\\"#96d2ff\\\" fill-opacity=\\\"0.12\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"3.5\\\" stroke-linejoin=\\\"round\\\"/><path d=\\\"M0,215 L118,215 L136,192 L154,238 L172,215 L188,215 L204,112 L222,304 L240,215 L272,215 L292,194 L312,215 L400,215\\\" fill=\\\"none\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"3.5\\\" stroke-linejoin=\\\"round\\\" stroke-linecap=\\\"round\\\"/>\", \"viewBox\": \"0 0 400 400\", \"width\": 260, \"height\": 260, \"title\": \"Corazón iluminado atravesado por un trazo de electrocardiograma\"}",
+          "text": null
+        },
+        {
+          "id": "img",
+          "parent": null,
+          "type": "ProductImage",
+          "props": "{\"src\": \"data/products/flexi-ecg/70ef3b84d21b63523990dfce533765a2.jpg\", \"alt\": \"Manos sosteniendo el registrador ECG portátil\", \"left\": 40, \"top\": 620, \"width\": 640, \"height\": 520, \"objectPosition\": \"32% center\", \"fade\": [\"left\", \"right\", \"top\", \"bottom\"], \"fadeSize\": 120}",
+          "text": null
+        },
+        {
+          "id": "r1",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\": 250, \"right\": \"m\", \"gap\": 22}",
+          "text": null
+        },
+        {
+          "id": "pl",
+          "parent": "r1",
+          "type": "ProductLogo",
+          "props": "{\"src\": \"data/products/flexi-ecg/btl-flexi-ecg-logo-blanco.png\", \"alt\": \"BTL Flexi ECG\", \"width\": 400}",
+          "text": null
+        },
+        {
+          "id": "h1",
+          "parent": "r1",
+          "type": "Headline",
+          "props": "{\"px\": 58, \"weight\": \"light\", \"as\": \"h2\", \"tone\": \"strong\"}",
+          "text": "**El ECG que llega**\na donde está tu paciente"
+        },
+        {
+          "id": "b1",
+          "parent": "r1",
+          "type": "Body",
+          "props": "{\"size\": \"m\", \"weight\": \"light\"}",
+          "text": "Electrocardiograma inalámbrico y portátil con envío por WiFi, listo para tu consulta externa o atención domiciliar."
+        },
+        {
+          "id": "sw",
+          "parent": null,
+          "type": "SwipeCue",
+          "props": "{\"placement\": \"bottom-right\"}",
+          "text": "Desliza"
+        }
+      ]
+    },
+    {
+      "purpose": "Equipo 2: la onda de pulso ilustrada acompaña al monitor de presión.",
+      "background": "deep",
+      "lightFrom": "top-left",
+      "alt": "Fondo azul oscuro. Prevención cardiovascular exacta Monitoreo ambulatorio ultraligero, silencioso y con hasta 51 horas de registro. Datos clínicos confiables sin interrumpir la rutina de tus pacientes. Foto oficial del equipo y, a su lado, una ilustración iluminada más pequeña.",
+      "nodes": [
+        {
+          "id": "logo",
+          "parent": null,
+          "type": "BtlLogo",
+          "props": "{\"placement\": \"top-right\"}",
+          "text": null
+        },
+        {
+          "id": "ha",
+          "parent": null,
+          "type": "Halo",
+          "props": "{\"cx\": 830, \"cy\": 880, \"r\": 170, \"thickness\": 3, \"tone\": \"sky\", \"glow\": 0.6}",
+          "text": null
+        },
+        {
+          "id": "ri",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"left\": 700, \"top\": 750, \"width\": 260, \"height\": 260}",
+          "text": null
+        },
+        {
+          "id": "il",
+          "parent": "ri",
+          "type": "Illustration",
+          "props": "{\"svg\": \"<defs><filter id=\\\"ab\\\" x=\\\"-20%\\\" y=\\\"-50%\\\" width=\\\"140%\\\" height=\\\"200%\\\"><feGaussianBlur stdDeviation=\\\"7\\\"/></filter></defs><path d=\\\"M10,150 C110,120 290,180 390,150\\\" fill=\\\"none\\\" stroke=\\\"#96d2ff\\\" stroke-width=\\\"64\\\" stroke-opacity=\\\"0.14\\\" stroke-linecap=\\\"round\\\"/><g fill=\\\"none\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"3\\\" stroke-linecap=\\\"round\\\"><path d=\\\"M10,118 C110,88 290,148 390,118\\\"/><path d=\\\"M10,182 C110,152 290,212 390,182\\\"/></g><g filter=\\\"url(#ab)\\\" opacity=\\\"0.9\\\"><path d=\\\"M30,150 L120,150 C140,150 146,110 162,110 C180,110 182,190 200,190 C216,190 220,150 236,150 L370,150\\\" fill=\\\"none\\\" stroke=\\\"#96d2ff\\\" stroke-width=\\\"9\\\" stroke-linecap=\\\"round\\\"/></g><path d=\\\"M30,150 L120,150 C140,150 146,110 162,110 C180,110 182,190 200,190 C216,190 220,150 236,150 L370,150\\\" fill=\\\"none\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"3\\\" stroke-linecap=\\\"round\\\"/>\", \"viewBox\": \"0 0 400 400\", \"width\": 260, \"height\": 260, \"title\": \"Arteria con una onda de pulso iluminada\"}",
+          "text": null
+        },
+        {
+          "id": "img",
+          "parent": null,
+          "type": "ProductImage",
+          "props": "{\"src\": \"data/products/mapa/btl-mapa-sin-fondo.png\", \"alt\": \"Monitor de presión arterial ambulatorio con su manguito\", \"left\": 60, \"top\": 660, \"width\": 580, \"blend\": \"normal\"}",
+          "text": null
+        },
+        {
+          "id": "r1",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\": 250, \"right\": \"m\", \"gap\": 22}",
+          "text": null
+        },
+        {
+          "id": "pl",
+          "parent": "r1",
+          "type": "ProductLogo",
+          "props": "{\"src\": \"data/products/mapa/btl-abpm-logo-blanco.png\", \"alt\": \"BTL ABPM (MAPA)\", \"width\": 380}",
+          "text": null
+        },
+        {
+          "id": "h1",
+          "parent": "r1",
+          "type": "Headline",
+          "props": "{\"px\": 58, \"weight\": \"light\", \"as\": \"h2\", \"tone\": \"strong\"}",
+          "text": "**Prevención**\ncardiovascular exacta"
+        },
+        {
+          "id": "b1",
+          "parent": "r1",
+          "type": "Body",
+          "props": "{\"size\": \"m\", \"weight\": \"light\"}",
+          "text": "Monitoreo ambulatorio ultraligero, silencioso y con hasta 51 horas de registro. Datos clínicos confiables sin interrumpir la rutina de tus pacientes."
+        },
+        {
+          "id": "sw",
+          "parent": null,
+          "type": "SwipeCue",
+          "props": "{\"placement\": \"bottom-right\"}",
+          "text": "Desliza"
+        }
+      ]
+    },
+    {
+      "purpose": "Equipo 3: los pulmones ilustrados acompañan al espirómetro.",
+      "background": "dark",
+      "lightFrom": "bottom-left",
+      "alt": "Fondo azul oscuro. Evaluación pulmonar inmediata Pruebas respiratorias ágiles con sensores de alta precisión y análisis automático. Resultados exactos desde la primera consulta. Foto oficial del equipo y, a su lado, una ilustración iluminada más pequeña.",
+      "nodes": [
+        {
+          "id": "logo",
+          "parent": null,
+          "type": "BtlLogo",
+          "props": "{\"placement\": \"top-right\"}",
+          "text": null
+        },
+        {
+          "id": "ha",
+          "parent": null,
+          "type": "Halo",
+          "props": "{\"cx\": 830, \"cy\": 880, \"r\": 170, \"thickness\": 3, \"tone\": \"sky\", \"glow\": 0.6}",
+          "text": null
+        },
+        {
+          "id": "ri",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"left\": 700, \"top\": 750, \"width\": 260, \"height\": 260}",
+          "text": null
+        },
+        {
+          "id": "il",
+          "parent": "ri",
+          "type": "Illustration",
+          "props": "{\"svg\": \"<defs><filter id=\\\"lb\\\" x=\\\"-30%\\\" y=\\\"-30%\\\" width=\\\"160%\\\" height=\\\"160%\\\"><feGaussianBlur stdDeviation=\\\"9\\\"/></filter></defs><g filter=\\\"url(#lb)\\\" opacity=\\\"0.6\\\" fill=\\\"none\\\" stroke=\\\"#96d2ff\\\" stroke-width=\\\"9\\\"><path d=\\\"M190,130 C150,108 104,150 98,232 C94,300 110,352 152,352 C176,352 188,332 190,300 Z\\\"/><path d=\\\"M210,130 C250,108 296,150 302,232 C306,300 290,352 248,352 C224,352 212,332 210,300 Z\\\"/></g><g fill=\\\"#96d2ff\\\" fill-opacity=\\\"0.1\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"3\\\" stroke-linejoin=\\\"round\\\"><path d=\\\"M190,130 C150,108 104,150 98,232 C94,300 110,352 152,352 C176,352 188,332 190,300 Z\\\"/><path d=\\\"M210,130 C250,108 296,150 302,232 C306,300 290,352 248,352 C224,352 212,332 210,300 Z\\\"/></g><g fill=\\\"none\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"2.5\\\" stroke-linecap=\\\"round\\\"><path d=\\\"M200,30 L200,128 M200,128 C194,140 184,150 172,162 M200,128 C206,140 216,150 228,162\\\"/><path d=\\\"M184,148 C168,170 156,200 150,236 M166,176 C148,186 132,204 124,226 M156,214 C150,248 150,280 156,310\\\"/><path d=\\\"M216,148 C232,170 244,200 250,236 M234,176 C252,186 268,204 276,226 M244,214 C250,248 250,280 244,310\\\"/></g>\", \"viewBox\": \"0 0 400 400\", \"width\": 260, \"height\": 260, \"title\": \"Pulmones con bronquios en trazo blanco iluminado\"}",
+          "text": null
+        },
+        {
+          "id": "img",
+          "parent": null,
+          "type": "ProductImage",
+          "props": "{\"src\": \"data/products/spirometry/btl-spirometry-sin-fondo.png\", \"alt\": \"Espirómetro sobre su soporte\", \"left\": 120, \"top\": 640, \"width\": 460, \"blend\": \"normal\"}",
+          "text": null
+        },
+        {
+          "id": "r1",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\": 250, \"right\": \"m\", \"gap\": 22}",
+          "text": null
+        },
+        {
+          "id": "pl",
+          "parent": "r1",
+          "type": "ProductLogo",
+          "props": "{\"src\": \"data/products/spirometry/btl-spirometry-logo-blanco.png\", \"alt\": \"BTL Spirometry\", \"width\": 400}",
+          "text": null
+        },
+        {
+          "id": "h1",
+          "parent": "r1",
+          "type": "Headline",
+          "props": "{\"px\": 58, \"weight\": \"light\", \"as\": \"h2\", \"tone\": \"strong\"}",
+          "text": "**Evaluación**\npulmonar inmediata"
+        },
+        {
+          "id": "b1",
+          "parent": "r1",
+          "type": "Body",
+          "props": "{\"size\": \"m\", \"weight\": \"light\"}",
+          "text": "Pruebas respiratorias ágiles con sensores de alta precisión y análisis automático. Resultados exactos desde la primera consulta."
+        },
+        {
+          "id": "sw",
+          "parent": null,
+          "type": "SwipeCue",
+          "props": "{\"placement\": \"bottom-right\"}",
+          "text": "Desliza"
+        }
+      ]
+    },
+    {
+      "purpose": "Cierre: la ilustración vuelve a escala media junto a las ventajas y el CTA.",
+      "background": "deep",
+      "lightFrom": "top-left",
+      "alt": "Fondo azul oscuro. Eleva la capacidad diagnóstica de tu clínica Atención integral: Sin derivar pacientes. Flujo digital ágil: Y resultados inmediatos. Tecnología europea: Que respalda tu prestigio médico. Solicita tu demo. Abajo a la derecha, corazón y pulmones iluminados.",
+      "nodes": [
+        {
+          "id": "logo",
+          "parent": null,
+          "type": "BtlLogo",
+          "props": "{\"placement\": \"top-right\"}",
+          "text": null
+        },
+        {
+          "id": "ha",
+          "parent": null,
+          "type": "Halo",
+          "props": "{\"cx\": 850, \"cy\": 1060, \"r\": 200, \"thickness\": 3, \"tone\": \"sky\", \"glow\": 0.6}",
+          "text": null
+        },
+        {
+          "id": "ri",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"left\": 690, \"top\": 900, \"width\": 320, \"height\": 320}",
+          "text": null
+        },
+        {
+          "id": "il",
+          "parent": "ri",
+          "type": "Illustration",
+          "props": "{\"svg\": \"<defs><filter id=\\\"cb\\\" x=\\\"-30%\\\" y=\\\"-30%\\\" width=\\\"160%\\\" height=\\\"160%\\\"><feGaussianBlur stdDeviation=\\\"9\\\"/></filter><radialGradient id=\\\"cg\\\" cx=\\\"0.5\\\" cy=\\\"0.55\\\" r=\\\"0.5\\\"><stop offset=\\\"0\\\" stop-color=\\\"#96d2ff\\\" stop-opacity=\\\"0.42\\\"/><stop offset=\\\"1\\\" stop-color=\\\"#96d2ff\\\" stop-opacity=\\\"0\\\"/></radialGradient></defs><ellipse cx=\\\"200\\\" cy=\\\"240\\\" rx=\\\"200\\\" ry=\\\"195\\\" fill=\\\"url(#cg)\\\"/><g filter=\\\"url(#cb)\\\" opacity=\\\"0.6\\\" fill=\\\"none\\\" stroke=\\\"#96d2ff\\\" stroke-width=\\\"9\\\"><path d=\\\"M190,130 C150,108 104,150 98,232 C94,300 110,352 152,352 C176,352 188,332 190,300 Z\\\"/><path d=\\\"M210,130 C250,108 296,150 302,232 C306,300 290,352 248,352 C224,352 212,332 210,300 Z\\\"/></g><g fill=\\\"#96d2ff\\\" fill-opacity=\\\"0.1\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"2.6\\\" stroke-linejoin=\\\"round\\\"><path d=\\\"M190,130 C150,108 104,150 98,232 C94,300 110,352 152,352 C176,352 188,332 190,300 Z\\\"/><path d=\\\"M210,130 C250,108 296,150 302,232 C306,300 290,352 248,352 C224,352 212,332 210,300 Z\\\"/></g><g fill=\\\"none\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"2.2\\\" stroke-linecap=\\\"round\\\" opacity=\\\"0.85\\\"><path d=\\\"M200,30 L200,128 M200,128 C194,140 184,150 172,162 M200,128 C206,140 216,150 228,162\\\"/><path d=\\\"M184,148 C168,170 156,200 150,236 M166,176 C148,186 132,204 124,226 M156,214 C150,248 150,280 156,310\\\"/><path d=\\\"M216,148 C232,170 244,200 250,236 M234,176 C252,186 268,204 276,226 M244,214 C250,248 250,280 244,310\\\"/></g><g filter=\\\"url(#cb)\\\" opacity=\\\"0.95\\\"><g transform=\\\"translate(166,214) scale(0.34)\\\"><path d=\\\"M200,350 C150,315 70,255 62,180 C56,120 96,82 142,82 C170,82 190,98 200,120 C210,98 230,82 258,82 C304,82 344,120 338,180 C330,255 250,315 200,350 Z\\\" fill=\\\"none\\\" fill-opacity=\\\"0\\\" stroke=\\\"#96d2ff\\\" stroke-width=\\\"24\\\" stroke-linejoin=\\\"round\\\"/></g></g><g transform=\\\"translate(166,214) scale(0.34)\\\"><path d=\\\"M200,350 C150,315 70,255 62,180 C56,120 96,82 142,82 C170,82 190,98 200,120 C210,98 230,82 258,82 C304,82 344,120 338,180 C330,255 250,315 200,350 Z\\\" fill=\\\"#96d2ff\\\" fill-opacity=\\\"0.45\\\" stroke=\\\"#ffffff\\\" stroke-width=\\\"8\\\" stroke-linejoin=\\\"round\\\"/></g>\", \"viewBox\": \"0 0 400 400\", \"width\": 320, \"height\": 320, \"title\": \"Corazón y pulmones iluminados en trazo blanco con brillo celeste\"}",
+          "text": null
+        },
+        {
+          "id": "r1",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"top\": 250, \"right\": \"m\", \"gap\": 24}",
+          "text": null
+        },
+        {
+          "id": "h1",
+          "parent": "r1",
+          "type": "Headline",
+          "props": "{\"px\": 64, \"weight\": \"light\", \"as\": \"h2\", \"tone\": \"strong\"}",
+          "text": "**Eleva la capacidad**\ndiagnóstica de tu clínica"
+        },
+        {
+          "id": "ru1",
+          "parent": "r1",
+          "type": "Rule",
+          "props": "{\"orientation\": \"horizontal\", \"length\": 892, \"thickness\": 1, \"emphasis\": \"subtle\"}",
+          "text": null
+        },
+        {
+          "id": "pt1",
+          "parent": "r1",
+          "type": "Stack",
+          "props": "{\"direction\": \"row\", \"gap\": 24, \"crossAlign\": \"start\"}",
+          "text": null
+        },
+        {
+          "id": "ic1",
+          "parent": "pt1",
+          "type": "Icon",
+          "props": "{\"name\": \"patient_list\", \"size\": 56, \"tone\": \"accent\"}",
+          "text": null
+        },
+        {
+          "id": "pc1",
+          "parent": "pt1",
+          "type": "Stack",
+          "props": "{\"direction\": \"column\", \"gap\": 4}",
+          "text": null
+        },
+        {
+          "id": "pa1",
+          "parent": "pc1",
+          "type": "Body",
+          "props": "{\"size\": \"l\", \"weight\": \"semibold\", \"tone\": \"strong\"}",
+          "text": "Atención integral"
+        },
+        {
+          "id": "pb1",
+          "parent": "pc1",
+          "type": "Body",
+          "props": "{\"size\": \"m\", \"weight\": \"light\"}",
+          "text": "Sin derivar pacientes."
+        },
+        {
+          "id": "ru2",
+          "parent": "r1",
+          "type": "Rule",
+          "props": "{\"orientation\": \"horizontal\", \"length\": 892, \"thickness\": 1, \"emphasis\": \"subtle\"}",
+          "text": null
+        },
+        {
+          "id": "pt2",
+          "parent": "r1",
+          "type": "Stack",
+          "props": "{\"direction\": \"row\", \"gap\": 24, \"crossAlign\": \"start\"}",
+          "text": null
+        },
+        {
+          "id": "ic2",
+          "parent": "pt2",
+          "type": "Icon",
+          "props": "{\"name\": \"checklist\", \"size\": 56, \"tone\": \"accent\"}",
+          "text": null
+        },
+        {
+          "id": "pc2",
+          "parent": "pt2",
+          "type": "Stack",
+          "props": "{\"direction\": \"column\", \"gap\": 4}",
+          "text": null
+        },
+        {
+          "id": "pa2",
+          "parent": "pc2",
+          "type": "Body",
+          "props": "{\"size\": \"l\", \"weight\": \"semibold\", \"tone\": \"strong\"}",
+          "text": "Flujo digital ágil"
+        },
+        {
+          "id": "pb2",
+          "parent": "pc2",
+          "type": "Body",
+          "props": "{\"size\": \"m\", \"weight\": \"light\"}",
+          "text": "Y resultados inmediatos."
+        },
+        {
+          "id": "ru3",
+          "parent": "r1",
+          "type": "Rule",
+          "props": "{\"orientation\": \"horizontal\", \"length\": 892, \"thickness\": 1, \"emphasis\": \"subtle\"}",
+          "text": null
+        },
+        {
+          "id": "pt3",
+          "parent": "r1",
+          "type": "Stack",
+          "props": "{\"direction\": \"row\", \"gap\": 24, \"crossAlign\": \"start\"}",
+          "text": null
+        },
+        {
+          "id": "ic3",
+          "parent": "pt3",
+          "type": "Icon",
+          "props": "{\"name\": \"shield_person\", \"size\": 56, \"tone\": \"accent\"}",
+          "text": null
+        },
+        {
+          "id": "pc3",
+          "parent": "pt3",
+          "type": "Stack",
+          "props": "{\"direction\": \"column\", \"gap\": 4}",
+          "text": null
+        },
+        {
+          "id": "pa3",
+          "parent": "pc3",
+          "type": "Body",
+          "props": "{\"size\": \"l\", \"weight\": \"semibold\", \"tone\": \"strong\"}",
+          "text": "Tecnología europea"
+        },
+        {
+          "id": "pb3",
+          "parent": "pc3",
+          "type": "Body",
+          "props": "{\"size\": \"m\", \"weight\": \"light\"}",
+          "text": "Que respalda tu prestigio médico."
+        },
+        {
+          "id": "rc",
+          "parent": null,
+          "type": "Region",
+          "props": "{\"left\": \"m\", \"bottom\": \"m\", \"width\": 560}",
+          "text": null
+        },
+        {
+          "id": "cta",
+          "parent": "rc",
+          "type": "CtaBlock",
+          "props": "{\"title\": \"Solicita tu demo\", \"detail\": \"\", \"signature\": \"\", \"variant\": \"stacked\", \"size\": 60}",
+          "text": null
+        }
+      ]
+    }
+  ],
+  "caption": "12 de diciembre, Día Internacional de la Cobertura Sanitaria Universal: la cobertura también empieza en consultas como la tuya.\n\nCon BTL Flexi ECG, BTL MAPA y BTL Spirometry, tu clínica suma el electrocardiograma portátil con envío por WiFi, el monitoreo de presión arterial de hasta 51 horas y la espirometría con análisis automático, sin enviar al paciente a otro lugar.\n\nEscríbenos \"DEMO\" por mensaje directo y coordinamos tu demostración con BTL El Salvador.\n\n#CoberturaSanitariaUniversal #SaludUniversal #Cardiología #Espirometría #BTLElSalvador",
+  "sources": [
+    "data/web/flexi-ecg.md",
+    "data/web/mapa.md",
+    "data/web/spirometry.md",
+    "knowledge/brand-guidelines/btl-corporate-identity.md"
+  ],
+  "claims": [
+    {
+      "claim": "Electrocardiograma inalámbrico y portátil con envío por WiFi",
+      "location": "diapositiva 2",
+      "source": "data/web/flexi-ecg.md · \"El ECG inalámbrico y más pequeño\", \"Your Portable ECG Machine\", \"Flexible WiFi connectivity\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "listo para tu consulta externa o atención domiciliar",
+      "location": "diapositiva 2",
+      "source": "data/web/flexi-ecg.md · \"easy use in the clinic or during home visits\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "Prevención cardiovascular exacta",
+      "location": "diapositiva 3",
+      "source": "Sin fuente en el encargo (la página oficial no habla de prevención ni de exactitud)",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "Monitoreo ambulatorio ultraligero, silencioso",
+      "location": "diapositiva 3",
+      "source": "data/web/mapa.md · \"registrador ligero\", \"funcionamiento muy silencioso, su bajo peso\" (\"ultra\" no figura)",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "hasta 51 horas de registro",
+      "location": "diapositiva 3",
+      "source": "data/web/mapa.md · \"hasta 51 horas de tiempo de registro\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "Datos clínicos confiables",
+      "location": "diapositiva 3",
+      "source": "data/web/mapa.md · \"garantizan resultados clínicos fiables que cumplen con … BHS, AAMI e IEC\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "sin interrumpir la rutina de tus pacientes",
+      "location": "diapositiva 3",
+      "source": "data/web/mapa.md · \"permiten a sus pacientes realizar todas sus actividades diarias casi sin limitaciones\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "sensores de alta precisión",
+      "location": "diapositiva 4",
+      "source": "data/web/spirometry.md · \"accurate results\", \"reusable sensors\" (\"alta precisión\" no figura)",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "análisis automático",
+      "location": "diapositiva 4",
+      "source": "data/web/spirometry.md · \"Interpretación automática\", \"Evaluación automática\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "Resultados exactos desde la primera consulta",
+      "location": "diapositiva 4",
+      "source": "Sin fuente en el encargo",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "Atención integral sin derivar pacientes",
+      "location": "diapositiva 5",
+      "source": "Ventaja operativa deducida de los tres equipos (data/web/flexi-ecg.md, mapa.md, spirometry.md); no figura así en las fuentes",
+      "approval": "general_statement"
+    },
+    {
+      "claim": "Flujo digital ágil y resultados inmediatos",
+      "location": "diapositiva 5",
+      "source": "data/web/flexi-ecg.md · \"secure, paperless workflow\", \"ECG results immediately available\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "Tecnología europea",
+      "location": "diapositiva 5",
+      "source": "Sin fuente en el encargo",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "electrocardiograma portátil con envío por WiFi",
+      "location": "caption",
+      "source": "data/web/flexi-ecg.md · \"Your Portable ECG Machine\", \"Flexible WiFi connectivity\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "monitoreo de presión arterial de hasta 51 horas",
+      "location": "caption",
+      "source": "data/web/mapa.md · \"hasta 51 horas de tiempo de registro\"",
+      "approval": "manufacturer_description"
+    },
+    {
+      "claim": "espirometría con análisis automático",
+      "location": "caption",
+      "source": "data/web/spirometry.md · \"Interpretación automática\"",
+      "approval": "manufacturer_description"
+    }
+  ],
+  "direction_id": "ilustracion-protagonista"
+}
